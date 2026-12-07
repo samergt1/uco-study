@@ -4,9 +4,10 @@
 
 @import "katex/dist/katex.min.css";
 
+/* Light mode default - system prefers-color-scheme will override */
 :root {
-  --background: #0f172a;
-  --foreground: #f8fafc;
+  --background: #f8fafc;
+  --foreground: #0f172a;
 }
 
 body {
@@ -15,31 +16,28 @@ body {
   font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
 
-/* Force dark mode on page load - no system light fallback */
-html {
-  dark-mode: class;
-}
-
-@media (prefers-color-scheme: light) {
+/* Enable dark mode via data attribute or system preference */
+@media (prefers-color-scheme: dark) {
   html {
-    dark-mode: class;
+    --background: #0f172a;
+    --foreground: #f8fafc;
   }
 }
 
 .rich-study-content h1 {
   font-size: 1.5rem;
   font-weight: 700;
-  color: #f8fafc;
+  color: #0f172a;
   margin-top: 1.25rem;
   margin-bottom: 0.75rem;
-  border-bottom: 1px solid #1e293b;
+  border-bottom: 1px solid #e2e8f0;
   padding-bottom: 0.35rem;
 }
 
 .rich-study-content h2 {
   font-size: 1.2rem;
   font-weight: 700;
-  color: #f8fafc;
+  color: #0f172a;
   margin-top: 1.25rem;
   margin-bottom: 0.5rem;
 }
@@ -47,7 +45,7 @@ html {
 .rich-study-content h3 {
   font-size: 1.05rem;
   font-weight: 600;
-  color: #f1f5f9;
+  color: #1e293b;
   margin-top: 1rem;
   margin-bottom: 0.4rem;
 }
@@ -55,7 +53,7 @@ html {
 .rich-study-content p {
   margin-bottom: 0.75rem;
   line-height: 1.65;
-  color: #cbd5e1;
+  color: #334155;
 }
 
 .rich-study-content ul,
@@ -65,49 +63,62 @@ html {
 }
 
 .rich-study-content li {
-  margin-bottom: 0.4rem;
+  margin-bottom: 0.3rem;
+  line-height: 1.6;
 }
 
-/* Test components dark mode overrides */
-.test-question {
-  background: #1e293b;
-  border: 1px solid #334155;
+.rich-study-content code {
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 0.875em;
+  background-color: #f1f5f9;
+  color: #0f766e;
+  padding: 0.12rem 0.35rem;
+  border-radius: 0.3rem;
+  border: 1px solid #e2e8f0;
+}
+
+.rich-study-content pre {
+  background-color: #0f172a;
   color: #f8fafc;
+  padding: 0.9rem 1rem;
+  border-radius: 0.6rem;
+  overflow-x: auto;
+  margin: 0.85rem 0;
+  font-size: 0.875rem;
+  line-height: 1.55;
 }
 
-.test-question:hover {
-  background: #334155;
+.rich-study-content pre code {
+  background-color: transparent;
+  color: inherit;
+  border: none;
+  padding: 0;
 }
 
-/* Button styles for dark mode */
-button {
-  background: #334155;
-  color: #f8fafc;
-  border: 1px solid #475569;
+.rich-study-content blockquote {
+  border-left: 4px solid #059669;
+  background-color: #ecfdf5;
+  padding: 0.65rem 1rem;
+  border-radius: 0 0.5rem 0.5rem 0;
+  margin: 0.85rem 0;
+  color: #065f46;
 }
 
-button:hover {
-  background: #475569;
+.rich-study-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.85rem 0;
+  font-size: 0.9rem;
 }
 
-/* Form inputs dark mode */
-input, select, textarea {
-  background: #0f172a;
-  color: #f8fafc;
-  border: 1px solid #334155;
+.rich-study-content th,
+.rich-study-content td {
+  border: 1px solid #cbd5e1;
+  padding: 0.45rem 0.7rem;
+  text-align: left;
 }
 
-input:hover, select:hover, textarea:hover {
-  border-color: #475569;
-}
-
-/* Score/progress bars dark mode */
-.progress-bar {
-  background: #334155;
-}
-
-/* Nav link active state dark mode */
-nav a.active, nav a:hover {
-  color: #f8fafc;
-  background: #1e293b;
+.rich-study-content th {
+  background-color: #f1f5f9;
+  font-weight: 600;
 }
