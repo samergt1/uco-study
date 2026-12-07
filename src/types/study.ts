@@ -48,6 +48,10 @@ export interface NoteDocument {
   content: string;
   sourceFile: string;
   kind: 'markdown';
+  /** Imagen/PDF original del examen o apunte (ruta pública, p. ej. /materiales/...). */
+  originalUrl?: string;
+  originalKind?: 'image' | 'pdf' | 'file';
+  originalFileName?: string;
 }
 
 export interface AttachmentFile {

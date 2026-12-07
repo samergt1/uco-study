@@ -62,6 +62,12 @@ function formatBytes(bytes: number): string {
   return `${(bytes / (1024 * 1024)).toFixed(2)} MB`;
 }
 
+const IMAGE_EXTENSIONS = new Set(['PNG', 'JPG', 'JPEG', 'WEBP', 'GIF', 'SVG', 'AVIF', 'BMP']);
+
+function isImageExtension(extension: string): boolean {
+  return IMAGE_EXTENSIONS.has(extension.toUpperCase());
+}
+
 export function ApuntesClient({ repository }: { repository: StudyRepository }) {
   const searchParams = useSearchParams();
   const [courseId, setCourseId] = useState<string>(() => searchParams.get('course') ?? '1-primero');
@@ -423,13 +429,13 @@ export function ApuntesClient({ repository }: { repository: StudyRepository }) {
                       </div>
 
                       <div className="flex items-center gap-2 shrink-0">
-                        {file.extension === 'PDF' && (
+                        {(file.extension === 'PDF' || isImageExtension(file.extension)) && (
                           <button
                             onClick={() => setActiveAttachment(file)}
                             className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-semibold cursor-pointer"
                           >
                             <ExternalLink className="w-3.5 h-3.5" />
-                            Ver PDF
+                            {isImageExtension(file.extension) ? 'Ver imagen' : 'Ver PDF'}
                           </button>
                         )}
                         <a
@@ -475,8 +481,65 @@ export function ApuntesClient({ repository }: { repository: StudyRepository }) {
                 <X className="w-5 h-5" />
               </button>
             </div>
-            <div className="p-6 overflow-y-auto">
-              <RichText content={activeNote.content} />
+            <div className="p-6 overflow-y-auto space-y-6">
+              {activeNote.originalUrl && (
+                <section className="rounded-xl border border-slate-200 bg-slate-50 overflow-hidden">
+                  <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-2.5 border-b border-slate-200 bg-white">
+                    <span className="text-xs font-bold uppercase tracking-wide text-slate-500">
+                      Documento original
+                    </span>
+                    <div className="flex items-center gap-2">
+                      <a
+                        href={activeNote.originalUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-semibold"
+                      >
+                        <ExternalLink className="w-3.5 h-3.5" />
+                        Ver
+                      </a>
+                      <a
+                        href={activeNote.originalUrl}
+                        download={activeNote.originalFileName}
+                        className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold"
+                      >
+                        <Download className="w-3.5 h-3.5" />
+                        Descargar original
+                      </a>
+                    </div>
+                  </div>
+                  <div className="p-3">
+                    {activeNote.originalKind === 'image' ? (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img
+                        src={activeNote.originalUrl}
+                        alt={`Original de ${activeNote.title}`}
+                        className="w-full h-auto max-h-[60vh] object-contain rounded-lg bg-white border border-slate-200"
+                      />
+                    ) : activeNote.originalKind === 'pdf' ? (
+                      <iframe
+                        src={activeNote.originalUrl}
+                        title={activeNote.title}
+                        className="w-full h-[55vh] rounded-lg bg-white border border-slate-200"
+                      />
+                    ) : (
+                      <p className="text-sm text-slate-600 p-2">
+                        El documento original no se puede previsualizar. Usa el botón
+                        «Descargar original».
+                      </p>
+                    )}
+                  </div>
+                </section>
+              )}
+
+              <section className="space-y-3">
+                {activeNote.originalUrl && (
+                  <h3 className="text-sm font-bold uppercase tracking-wide text-slate-500 border-b border-slate-200 pb-2">
+                    Transcripción y soluciones
+                  </h3>
+                )}
+                <RichText content={activeNote.content} />
+              </section>
             </div>
           </div>
         </div>
@@ -507,11 +570,22 @@ export function ApuntesClient({ repository }: { repository: StudyRepository }) {
                 </button>
               </div>
             </div>
-            <iframe
-              src={activeAttachment.publicUrl}
-              className="w-full flex-1 bg-slate-100"
-              title={activeAttachment.title}
-            />
+            {isImageExtension(activeAttachment.extension) ? (
+              <div className="flex-1 overflow-auto bg-slate-100 p-4 flex items-start justify-center">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={activeAttachment.publicUrl}
+                  alt={activeAttachment.title}
+                  className="max-w-full h-auto rounded-lg bg-white border border-slate-200"
+                />
+              </div>
+            ) : (
+              <iframe
+                src={activeAttachment.publicUrl}
+                className="w-full flex-1 bg-slate-100"
+                title={activeAttachment.title}
+              />
+            )}
           </div>
         </div>
       )}

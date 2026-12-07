@@ -22,6 +22,35 @@ Plataforma de estudio estática / sin backend pesado diseñada para estudiantes 
 4. **Apuntes Markdown**: crea un `.md` en:
    `content/<curso>/<asignatura>/apuntes/mi-apunte.md`
 
+## Exámenes con el original + transcripción
+
+Puedes subir la imagen o el PDF original del examen y, en el mismo apunte, la
+transcripción con las soluciones. La web mostrará el documento original arriba
+(con botón de descarga) y la transcripción debajo.
+
+1. Guarda el original en:
+   `public/materiales/<curso>/<asignatura>/examenes/Enero_2025.pdf` (o `.png`, `.jpg`...).
+2. Crea el apunte `.md` con el campo `original` en el frontmatter:
+
+```md
+---
+title: "Examen de Cálculo · Enero 2025 (resuelto)"
+type: "examen"
+tema: "Tema 3: Integrales"
+year: "2024-2025"
+convocatoria: "Enero 2025"
+original: "/materiales/1-primero/calculo/examenes/Enero_2025.pdf"
+---
+
+## Ejercicio 1
+$$\int_0^1 x^2\,dx = \frac{1}{3}$$
+
+**Solución:** ...
+```
+
+También puedes indicar solo el nombre del archivo (`original: "Enero_2025.pdf"`)
+si está dentro de `public/materiales/<curso>/<asignatura>/`.
+
 ## Desarrollo y Despliegue en Vercel
 
 ```bash

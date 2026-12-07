@@ -37,6 +37,65 @@ function normalizeMaterialType(raw?: string): MaterialType {
   return VALID_MATERIAL_TYPES[key] ?? 'temario';
 }
 
+const IMAGE_EXTENSIONS = new Set(['png', 'jpg', 'jpeg', 'webp', 'gif', 'svg', 'avif', 'bmp']);
+const PDF_EXTENSIONS = new Set(['pdf']);
+
+const MATERIAL_FOLDER_BY_TYPE: Record<MaterialType, string> = {
+  temario: 'temario',
+  examen: 'examenes',
+  ejercicios: 'ejercicios',
+  resumen: 'resumenes',
+  practica: 'practicas',
+};
+
+function extensionOf(url: string): string {
+  const clean = url.split(/[?#]/)[0];
+  return path.extname(clean).replace(/^\./, '').toLowerCase();
+}
+
+function resolveOriginalFile(
+  raw: string | undefined,
+  courseId: string,
+  subjectId: string,
+  materialType: MaterialType
+): { url: string; kind: 'image' | 'pdf' | 'file'; fileName: string } | undefined {
+  const value = raw?.trim();
+  if (!value) return undefined;
+
+  let url = value;
+  if (/^https?:\/\//i.test(url)) {
+    // External URL: keep as-is.
+  } else if (url.startsWith('/')) {
+    // Already a public path.
+  } else if (url.startsWith('materiales/')) {
+    url = `/${url}`;
+  } else {
+    // Bare file name: try to find it inside public/materiales/<course>/<subject>.
+    const subjectPublicDir = path.join(PUBLIC_MATERIALS_ROOT, courseId, subjectId);
+    const found = listFilesRecursive(subjectPublicDir).find(
+      (file) => path.basename(file).toLowerCase() === url.toLowerCase()
+    );
+    if (found) {
+      url = `/materiales/${path
+        .relative(PUBLIC_MATERIALS_ROOT, found)
+        .replace(/\\/g, '/')}`;
+    } else {
+      const folder = MATERIAL_FOLDER_BY_TYPE[materialType];
+      url = `/materiales/${courseId}/${subjectId}/${folder}/${url}`;
+    }
+  }
+
+  const ext = extensionOf(url);
+  const kind: 'image' | 'pdf' | 'file' = IMAGE_EXTENSIONS.has(ext)
+    ? 'image'
+    : PDF_EXTENSIONS.has(ext)
+      ? 'pdf'
+      : 'file';
+  const fileName = decodeURIComponent(url.split(/[?#]/)[0].split('/').pop() || value);
+
+  return { url, kind, fileName };
+}
+
 function listFilesRecursive(dir: string): string[] {
   if (!fs.existsSync(dir)) return [];
   const entries = fs.readdirSync(dir, { withFileTypes: true });
@@ -84,6 +143,13 @@ export function loadStudyRepository(): StudyRepository {
         const parentFolder = rel.includes('/') ? rel.split('/')[0] : undefined;
         const data = parsed.data as Record<string, string | undefined>;
         const fileSlug = rel.replace(/\.md$/i, '').replace(/\//g, '--');
+        const noteType = normalizeMaterialType(data.type ?? parentFolder);
+        const original = resolveOriginalFile(
+          data.original ?? data.imagen ?? data.image ?? data.pdf ?? data.archivo ?? data.file,
+          course.id,
+          subject.id,
+          noteType
+        );
 
         notes.push({
           id: `${course.id}--${subject.id}--${fileSlug}`,
@@ -91,7 +157,7 @@ export function loadStudyRepository(): StudyRepository {
           courseId: course.id,
           subjectId: subject.id,
           title: data.title ?? formatAttachmentTitle(path.basename(filePath)),
-          type: normalizeMaterialType(data.type ?? parentFolder),
+          type: noteType,
           tema: data.tema ?? subject.temas[0] ?? 'General',
           year: data.year,
           convocatoria: data.convocatoria,
@@ -99,6 +165,13 @@ export function loadStudyRepository(): StudyRepository {
           content: parsed.content.trim(),
           sourceFile: path.relative(process.cwd(), filePath).replace(/\\/g, '/'),
           kind: 'markdown',
+          ...(original
+            ? {
+                originalUrl: original.url,
+                originalKind: original.kind,
+                originalFileName: original.fileName,
+              }
+            : {}),
         });
       }
 

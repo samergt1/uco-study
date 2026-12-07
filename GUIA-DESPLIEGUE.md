@@ -76,4 +76,11 @@ Vercel redespliega solo si el proyecto está conectado al repo de GitHub.
 - **Ejercicios**: `content/<curso>/<asignatura>/ejercicios/nuevo-pack.json`
 - **Apuntes**: `content/<curso>/<asignatura>/apuntes/mi-apunte.md`
 
+### Exámenes: original + transcripción
+
+Sube la imagen/PDF del examen a `public/materiales/<curso>/<asignatura>/examenes/`
+y añade `original: "/materiales/<curso>/<asignatura>/examenes/archivo.pdf"` al
+frontmatter del `.md`. La web mostrará el original arriba (con descarga) y la
+transcripción con soluciones debajo.
+
 Después haz `git add`, `commit` y `push` para que aparezcan en producción.

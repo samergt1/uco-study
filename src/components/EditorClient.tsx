@@ -106,6 +106,7 @@ export function EditorClient({ repository }: { repository: StudyRepository }) {
   const [noteTemaRaw, setNoteTema] = useState<string>('');
   const [noteYear, setNoteYear] = useState<string>('2025-2026');
   const [noteConvocatoria, setNoteConvocatoria] = useState<string>('');
+  const [noteOriginal, setNoteOriginal] = useState<string>('');
   const [noteBody, setNoteBody] = useState<string>(
     '# Título del apunte\n\nEscribe aquí tu resumen usando **Markdown** y fórmulas LaTeX como $\\int_0^1 x^2\\,dx = \\frac{1}{3}$.\n'
   );
@@ -220,6 +221,7 @@ export function EditorClient({ repository }: { repository: StudyRepository }) {
       `tema: "${noteTema || 'General'}"`,
       noteYear.trim() ? `year: "${noteYear.trim()}"` : null,
       noteConvocatoria.trim() ? `convocatoria: "${noteConvocatoria.trim()}"` : null,
+      noteOriginal.trim() ? `original: "${noteOriginal.trim()}"` : null,
       '---',
       '',
       noteBody.trim(),
@@ -788,6 +790,13 @@ export function EditorClient({ repository }: { repository: StudyRepository }) {
                 className="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-sm"
               />
             </div>
+            <input
+              type="text"
+              value={noteOriginal}
+              onChange={(e) => setNoteOriginal(e.target.value)}
+              placeholder="Imagen/PDF original (ej. /materiales/1-primero/calculo/examenes/Enero_2025.pdf)"
+              className="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-sm"
+            />
             <textarea
               rows={12}
               value={noteBody}
