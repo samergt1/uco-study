@@ -29,6 +29,7 @@ import { RichText } from '@/components/RichText';
 type RepeatStrategy = 'smart' | 'unseen' | 'wrong' | 'all';
 type FeedbackMode = 'instant' | 'exam';
 type PenaltyMode = 0 | 0.25 | 0.33;
+type StudyMode = 'normal' | 'reinforce';
 
 interface ActiveQuestion extends TestQuestion {
   shuffledOptions: string[];
@@ -85,6 +86,7 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
   const [shuffleOptions, setShuffleOptions] = useState<boolean>(true);
   const [feedbackMode, setFeedbackMode] = useState<FeedbackMode>('instant');
   const [penalty, setPenalty] = useState<PenaltyMode>(0.25);
+  const [studyMode, setStudyMode] = useState<StudyMode>('normal');
 
   // Active quiz state
   const [activeQuiz, setActiveQuiz] = useState<ActiveQuestion[] | null>(null);
@@ -92,6 +94,7 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
   const [answers, setAnswers] = useState<Record<string, number | null>>({});
   const [quizFinished, setQuizFinished] = useState<boolean>(false);
   const [flagged, setFlagged] = useState<Record<string, boolean>>({});
+  const [reinforced, setReinforced] = useState<Record<string, boolean>>({});
   const [quizStartedAt, setQuizStartedAt] = useState<number>(0);
   const [elapsedSec, setElapsedSec] = useState<number>(0);
 
@@ -192,6 +195,7 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
     setAnswers({});
     setQuizFinished(false);
     setFlagged({});
+    setReinforced({});
     setQuizStartedAt(Date.now());
     setElapsedSec(0);
   };
@@ -199,10 +203,30 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
   const handleSelectOption = (questionId: string, optionIdx: number) => {
     if (quizFinished) return;
     if (feedbackMode === 'instant' && answers[questionId] !== undefined) return;
+
+    const question = activeQuiz?.find((q) => q.id === questionId);
+    const isWrong =
+      Boolean(question) &&
+      optionIdx !== question!.shuffledCorrectIndex &&
+      answers[questionId] !== optionIdx;
+
     setAnswers((prev) => ({
       ...prev,
       [questionId]: prev[questionId] === optionIdx ? null : optionIdx,
     }));
+
+    // Modo refuerzo: cada fallo añade 2 preguntas nuevas al test en curso.
+    if (studyMode === 'reinforce' && isWrong && !reinforced[questionId]) {
+      setReinforced((prev) => ({ ...prev, [questionId]: true }));
+      setActiveQuiz((prev) => {
+        if (!prev) return prev;
+        const existing = new Set(prev.map((q) => q.id));
+        const candidates = shuffleArray(matchingPool.filter((q) => !existing.has(q.id)));
+        if (!candidates.length) return prev;
+        const extra = candidates.slice(0, 2).map((q) => prepareQuestion(q, shuffleOptions));
+        return [...prev, ...extra];
+      });
+    }
   };
 
   const handleFinishQuiz = () => {
@@ -257,6 +281,7 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
     setCurrentIndex(0);
     setAnswers({});
     setFlagged({});
+    setReinforced({});
     setQuizFinished(false);
     setQuizStartedAt(Date.now());
     setElapsedSec(0);
@@ -508,6 +533,11 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
             </h1>
           </div>
           <div className="flex items-center gap-2">
+            {studyMode === 'reinforce' && (
+              <span className="px-2.5 py-1.5 rounded-lg bg-amber-100 border border-amber-200 text-amber-800 text-xs font-semibold">
+                Refuerzo +2
+              </span>
+            )}
             <span className="px-2.5 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-mono font-semibold">
               {elapsedMinutes}m {String(elapsedSeconds).padStart(2, '0')}s
             </span>
@@ -888,6 +918,25 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
                 <option value="wrong">Solo preguntas falladas</option>
                 <option value="all">Todas mezcladas al azar</option>
               </select>
+            </div>
+
+            <div>
+              <label className="block text-xs font-semibold text-slate-500 uppercase mb-1">
+                Modo de estudio
+              </label>
+              <select
+                value={studyMode}
+                onChange={(e) => setStudyMode(e.target.value as StudyMode)}
+                className="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-sm text-slate-800"
+              >
+                <option value="normal">Normal</option>
+                <option value="reinforce">Refuerzo (+2 preguntas por fallo)</option>
+              </select>
+              {studyMode === 'reinforce' && (
+                <p className="mt-1.5 text-[11px] leading-snug text-amber-700 bg-amber-50 border border-amber-200 rounded-lg px-2.5 py-1.5">
+                  Cada pregunta que falles añade 2 preguntas nuevas al test en ese momento.
+                </p>
+              )}
             </div>
 
             <div className="grid grid-cols-2 gap-3">
