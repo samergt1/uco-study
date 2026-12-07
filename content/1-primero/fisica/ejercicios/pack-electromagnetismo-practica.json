@@ -1,0 +1,70 @@
+{
+  "tema": "Electromagnetismo y circuitos · Examen de práctica",
+  "type": "examen",
+  "exercises": [
+    {
+      "id": "fis-em-04",
+      "tema": "Electromagnetismo y circuitos",
+      "title": "Método de las mallas (dos mallas)",
+      "statement": "Circuito de dos mallas: la primera contiene un generador ideal de 12 V y R1 = 2 Ω; la segunda, un generador ideal de 6 V y R2 = 3 Ω. Ambas comparten R3 = 4 Ω. Los generadores impulsan las corrientes en sentido horario. Determina las corrientes de malla, la intensidad por la resistencia compartida y la potencia disipada en cada resistencia.",
+      "type": "examen",
+      "difficulty": "media",
+      "year": "2025-2026",
+      "hints": [
+        "Asigna I1 e I2 en sentido horario a cada malla.",
+        "En la rama compartida la corriente neta es I1 - I2.",
+        "Plantea una ecuación de tensiones por malla."
+      ],
+      "quickAnswer": "I1 = 54/13 ≈ 4,15 A; I2 = 42/13 ≈ 3,23 A; R3 recibe 12/13 ≈ 0,92 A.",
+      "solution": "Ecuaciones de malla (sentido horario):\n- Malla 1: 12 - 2I1 - 4(I1 - I2) = 0 → 3I1 - 2I2 = 6.\n- Malla 2: 6 - 4(I2 - I1) - 3I2 = 0 → 4I1 - 7I2 = -6.\nResolviendo: I1 = 54/13 ≈ 4,1538 A e I2 = 42/13 ≈ 3,2308 A.\nCorriente por R3 (rama compartida): I1 - I2 = 12/13 ≈ 0,9231 A.\nPotencias:\n- R1: 2·I1² ≈ 34,51 W\n- R2: 3·I2² ≈ 31,31 W\n- R3: 4·(I1-I2)² ≈ 3,41 W\nComprobación: potencia entregada = 12·I1 + 6·I2 ≈ 69,23 W = potencia disipada."
+    },
+    {
+      "id": "fis-em-05",
+      "tema": "Electromagnetismo y circuitos",
+      "title": "Rendimiento de generador y receptor",
+      "statement": "Un generador de fuerza electromotriz ε = 24 V y resistencia interna r = 1 Ω alimenta un receptor con fuerza contraelectromotriz ε' = 6 V y resistencia interna r' = 2 Ω. Ambos están conectados en serie con una resistencia exterior R = 3 Ω. Calcula: a) la intensidad; b) la tensión en bornes del generador; c) el rendimiento del generador; d) el rendimiento del receptor; e) las potencias disipadas en las resistencias.",
+      "type": "examen",
+      "difficulty": "media",
+      "year": "2025-2026",
+      "hints": [
+        "Aplica la ley de Ohm generalizada al circuito completo: I = (ε - ε')/(R + r + r').",
+        "La tensión en bornes del generador es V = ε - I·r.",
+        "El rendimiento del receptor es ε'/V_receptor."
+      ],
+      "quickAnswer": "I = 3 A; V generador = 21 V; rendimiento generador 87,5 %; rendimiento receptor 50 %.",
+      "solution": "a) I = (ε - ε')/(R + r + r') = (24 - 6)/(3 + 1 + 2) = 18/6 = 3 A.\nb) V_generador = ε - I·r = 24 - 3·1 = 21 V.\nc) η_generador = V/ε = 21/24 = 0,875 → 87,5 %.\nd) V_receptor = ε' + I·r' = 6 + 3·2 = 12 V; η_receptor = ε'/V = 6/12 = 0,5 → 50 %.\ne) Potencias disipadas: R: I²R = 27 W; r: I²r = 9 W; r': I²r' = 18 W.\nComprobación: 24·3 = 72 W = 27 + 9 + 18 + 18 (potencia útil del receptor)."
+    },
+    {
+      "id": "fis-em-06",
+      "tema": "Electromagnetismo y circuitos",
+      "title": "Circuito RC de carga",
+      "statement": "Un condensador de C = 4 μF se conecta en serie con R = 200 kΩ y una batería ideal de 12 V. Inicialmente está descargado. a) Calcula la constante de tiempo. b) Obtén Q(t). c) Calcula carga e intensidad al transcurrir una constante de tiempo. d) Calcula el tiempo necesario para alcanzar el 90 % de la carga máxima. e) Explica qué sucede si se duplica la resistencia.",
+      "type": "examen",
+      "difficulty": "media",
+      "year": "2025-2026",
+      "hints": [
+        "La constante de tiempo es τ = RC.",
+        "Q(t) = Qmáx(1 - e^(-t/τ)) e I(t) = (V/R)e^(-t/τ).",
+        "Para el 90 %: 1 - e^(-t/τ) = 0,9 → t = τ·ln 10."
+      ],
+      "quickAnswer": "τ = 0,8 s; Q(t) = 48(1 - e^(-t/0,8)) μC; a t = τ: 30,3 μC y 22,1 μA; t90 ≈ 1,84 s.",
+      "solution": "a) τ = RC = 200·10³ · 4·10⁻⁶ = 0,8 s.\nb) Qmáx = C·V = 48 μC → Q(t) = 48(1 - e^(-t/0,8)) μC; I(t) = (V/R)e^(-t/τ) = 60e^(-t/0,8) μA.\nc) A t = τ: Q = 48(1 - e⁻¹) ≈ 30,3 μC; I = 60e⁻¹ ≈ 22,1 μA.\nd) 1 - e^(-t/0,8) = 0,9 → t = 0,8·ln 10 ≈ 1,84 s.\ne) Si R se duplica, τ pasa a 1,6 s: el condensador tarda el doble en cargarse, la carga máxima no cambia y la intensidad inicial se reduce a la mitad (30 μA)."
+    },
+    {
+      "id": "fis-em-03",
+      "tema": "Electromagnetismo y circuitos",
+      "title": "Campos eléctricos, rotacional y trabajo",
+      "statement": "En una región existe el campo E = 2xy i - 5y² j (V/m). Se consideran A(0,0) y B(2,1), y una carga q (el valor numérico aparece ilegible en el PDF original). a) Calcula el rotacional e indica si el campo es conservativo. b) Calcula el trabajo del campo de A a B por el camino 1: horizontal hasta (2,0) y luego vertical hasta B. c) Repite por el camino 2: vertical hasta (0,1) y luego horizontal hasta B. d) Explica la diferencia entre los resultados.",
+      "type": "examen",
+      "difficulty": "dificil",
+      "year": "2025-2026",
+      "hints": [
+        "El rotacional de E = Ex i + Ey j es (∂Ey/∂x - ∂Ex/∂y) k.",
+        "Trabajo W = q∫E·dl.",
+        "Si el trabajo depende del camino, el campo no es conservativo."
+      ],
+      "quickAnswer": "rot E = -2x k (no conservativo); W1 = -5q/3; W2 = 4q.",
+      "solution": "a) rot E = (∂Ey/∂x - ∂Ex/∂y) k = (0 - 2x) k = -2x k ≠ 0: no es conservativo.\nb) Camino 1: A(0,0)→(2,0) con y = 0: E·dl = 0. Luego (2,0)→B(2,1) con x = 2: Ey = -5y² → ∫₀¹ -5y² dy = -5/3. Por tanto W1 = q·(-5/3).\nc) Camino 2: A(0,0)→(0,1): x = 0 → Ex = 0. Luego (0,1)→B(2,1) con y = 1: Ex = 2x → ∫₀² 2x dx = 4. Por tanto W2 = 4q.\nd) W1 ≠ W2 porque el rotacional no es nulo: el campo no deriva de un potencial y el trabajo depende del camino."
+    }
+  ]
+}

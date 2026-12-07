@@ -1,6 +1,6 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import {
@@ -8,6 +8,7 @@ import {
   ArrowRight,
   CheckCircle2,
   Edit3,
+  Flag,
   Play,
   RotateCcw,
   Shuffle,
@@ -90,6 +91,9 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
   const [currentIndex, setCurrentIndex] = useState<number>(0);
   const [answers, setAnswers] = useState<Record<string, number | null>>({});
   const [quizFinished, setQuizFinished] = useState<boolean>(false);
+  const [flagged, setFlagged] = useState<Record<string, boolean>>({});
+  const [quizStartedAt, setQuizStartedAt] = useState<number>(0);
+  const [elapsedSec, setElapsedSec] = useState<number>(0);
 
   const currentCourse =
     repository.curriculum.courses.find((c) => c.id === courseId) ??
@@ -187,6 +191,9 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
     setCurrentIndex(0);
     setAnswers({});
     setQuizFinished(false);
+    setFlagged({});
+    setQuizStartedAt(Date.now());
+    setElapsedSec(0);
   };
 
   const handleSelectOption = (questionId: string, optionIdx: number) => {
@@ -239,11 +246,76 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
     resetSeenForIds(matchingPool.map((q) => q.id));
   };
 
+  const handleRepeatWrong = () => {
+    if (!activeQuiz) return;
+    const failed = activeQuiz.filter((q) => {
+      const chosen = answers[q.id];
+      return chosen !== undefined && chosen !== null && chosen !== q.shuffledCorrectIndex;
+    });
+    if (!failed.length) return;
+    setActiveQuiz(failed);
+    setCurrentIndex(0);
+    setAnswers({});
+    setFlagged({});
+    setQuizFinished(false);
+    setQuizStartedAt(Date.now());
+    setElapsedSec(0);
+  };
+
+  // Cronómetro del test en curso
+  useEffect(() => {
+    if (!activeQuiz || quizFinished) return;
+    const id = setInterval(() => {
+      setElapsedSec(Math.max(0, Math.floor((Date.now() - quizStartedAt) / 1000)));
+    }, 1000);
+    return () => clearInterval(id);
+  }, [activeQuiz, quizFinished, quizStartedAt]);
+
+  // Atajos de teclado: 1-4/A-D responder, flechas navegar, Enter siguiente/finalizar
+  useEffect(() => {
+    if (!activeQuiz || quizFinished) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      const target = event.target as HTMLElement | null;
+      if (target && ['INPUT', 'TEXTAREA', 'SELECT'].includes(target.tagName)) return;
+      const question = activeQuiz[currentIndex];
+      if (!question) return;
+
+      const key = event.key.toLowerCase();
+      if (/^[1-9]$/.test(key) || /^[a-d]$/.test(key)) {
+        const optionIndex = /^[1-9]$/.test(key)
+          ? Number(key) - 1
+          : key.charCodeAt(0) - 'a'.charCodeAt(0);
+        if (optionIndex < question.shuffledOptions.length) {
+          event.preventDefault();
+          handleSelectOption(question.id, optionIndex);
+        }
+        return;
+      }
+      if (event.key === 'ArrowRight') {
+        event.preventDefault();
+        setCurrentIndex((i) => Math.min(activeQuiz.length - 1, i + 1));
+      } else if (event.key === 'ArrowLeft') {
+        event.preventDefault();
+        setCurrentIndex((i) => Math.max(0, i - 1));
+      } else if (event.key === 'Enter') {
+        event.preventDefault();
+        if (currentIndex < activeQuiz.length - 1) setCurrentIndex((i) => i + 1);
+        else handleFinishQuiz();
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [activeQuiz, quizFinished, currentIndex, answers, feedbackMode]);
+
   // Render Quiz Runner View
   if (activeQuiz) {
     const currentQ = activeQuiz[currentIndex];
     const chosenIdx = answers[currentQ.id];
     const hasAnsweredCurrent = chosenIdx !== undefined && chosenIdx !== null;
+    const elapsedMinutes = Math.floor(elapsedSec / 60);
+    const elapsedSeconds = elapsedSec % 60;
+    const isFlagged = Boolean(flagged[currentQ.id]);
 
     if (quizFinished) {
       let correct = 0;
@@ -258,6 +330,17 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
       const rawScore = Math.max(0, correct - wrong * penalty);
       const scoreOver10 = activeQuiz.length > 0 ? (rawScore / activeQuiz.length) * 10 : 0;
 
+      const byTema = new Map<string, { correct: number; total: number }>();
+      for (const q of activeQuiz) {
+        const entry = byTema.get(q.tema) ?? { correct: 0, total: 0 };
+        entry.total += 1;
+        if (answers[q.id] === q.shuffledCorrectIndex) entry.correct += 1;
+        byTema.set(q.tema, entry);
+      }
+
+      const minutes = Math.floor(elapsedSec / 60);
+      const seconds = elapsedSec % 60;
+
       return (
         <div className="space-y-6">
           <div className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-xs">
@@ -270,11 +353,20 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
                   Nota: {scoreOver10.toFixed(2)} / 10
                 </h1>
                 <p className="text-sm text-slate-600">
-                  {correct} aciertos · {wrong} fallos · {blank} en blanco
+                  {correct} aciertos · {wrong} fallos · {blank} en blanco · {minutes}m {String(seconds).padStart(2, '0')}s
                   {penalty > 0 ? ` (penalización -${penalty} por fallo)` : ' (sin penalización)'}
                 </p>
               </div>
               <div className="flex flex-wrap gap-2">
+                {wrong > 0 && (
+                  <button
+                    onClick={handleRepeatWrong}
+                    className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-white text-sm font-semibold cursor-pointer"
+                  >
+                    <RotateCcw className="w-4 h-4" />
+                    Repetir solo las falladas ({wrong})
+                  </button>
+                )}
                 <button
                   onClick={handleStartQuiz}
                   className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold cursor-pointer"
@@ -289,6 +381,42 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
                   Cambiar filtros / temas
                 </button>
               </div>
+            </div>
+          </div>
+
+          <div className="rounded-2xl border border-slate-200 bg-white p-5 space-y-3">
+            <h2 className="text-sm font-bold uppercase tracking-wide text-slate-500">
+              Resultado por tema
+            </h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              {Array.from(byTema.entries()).map(([tema, data]) => {
+                const pct = data.total ? Math.round((data.correct / data.total) * 100) : 0;
+                return (
+                  <div
+                    key={tema}
+                    className="rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 space-y-1.5"
+                  >
+                    <div className="flex items-center justify-between gap-2 text-xs">
+                      <span className="font-medium text-slate-800 line-clamp-2">{tema}</span>
+                      <span
+                        className={`font-bold shrink-0 ${
+                          pct >= 70 ? 'text-emerald-700' : pct >= 40 ? 'text-amber-600' : 'text-rose-600'
+                        }`}
+                      >
+                        {data.correct}/{data.total}
+                      </span>
+                    </div>
+                    <div className="h-1.5 rounded-full bg-slate-200 overflow-hidden">
+                      <div
+                        className={`h-full ${
+                          pct >= 70 ? 'bg-emerald-500' : pct >= 40 ? 'bg-amber-500' : 'bg-rose-500'
+                        }`}
+                        style={{ width: `${pct}%` }}
+                      />
+                    </div>
+                  </div>
+                );
+              })}
             </div>
           </div>
 
@@ -379,12 +507,17 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
               Pregunta {currentIndex + 1} de {activeQuiz.length}
             </h1>
           </div>
-          <button
-            onClick={() => setActiveQuiz(null)}
-            className="text-xs font-medium text-slate-500 hover:text-slate-900 px-3 py-1.5 rounded-lg border border-slate-200 bg-white cursor-pointer"
-          >
-            Salir del test
-          </button>
+          <div className="flex items-center gap-2">
+            <span className="px-2.5 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-mono font-semibold">
+              {elapsedMinutes}m {String(elapsedSeconds).padStart(2, '0')}s
+            </span>
+            <button
+              onClick={() => setActiveQuiz(null)}
+              className="text-xs font-medium text-slate-500 hover:text-slate-900 px-3 py-1.5 rounded-lg border border-slate-200 bg-white cursor-pointer"
+            >
+              Salir del test
+            </button>
+          </div>
         </div>
 
         {/* Progress Bar */}
@@ -393,6 +526,31 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
             className="h-full bg-emerald-600 transition-all"
             style={{ width: `${((currentIndex + 1) / activeQuiz.length) * 100}%` }}
           />
+        </div>
+
+        {/* Question navigator */}
+        <div className="flex flex-wrap gap-1.5">
+          {activeQuiz.map((q, i) => {
+            const answered = answers[q.id] !== undefined && answers[q.id] !== null;
+            return (
+              <button
+                key={q.id}
+                onClick={() => setCurrentIndex(i)}
+                title={q.tema}
+                className={`w-8 h-8 rounded-lg text-xs font-bold border transition-colors cursor-pointer ${
+                  i === currentIndex
+                    ? 'bg-emerald-600 border-emerald-600 text-white'
+                    : flagged[q.id]
+                      ? 'bg-amber-100 border-amber-300 text-amber-800'
+                      : answered
+                        ? 'bg-slate-900 border-slate-900 text-white'
+                        : 'bg-white border-slate-200 text-slate-500 hover:bg-slate-50'
+                }`}
+              >
+                {i + 1}
+              </button>
+            );
+          })}
         </div>
 
         {/* Question Card */}
@@ -409,12 +567,25 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
                 <span className="text-slate-500">{currentQ.year}</span>
               )}
             </div>
-            <Link
-              href={`/editor?tab=test&subject=${currentQ.subjectId}&editQuestion=${encodeURIComponent(currentQ.id)}`}
-              className="inline-flex items-center gap-1 text-slate-500 hover:text-emerald-700"
-            >
-              <Edit3 className="w-3.5 h-3.5" /> Editar pregunta
-            </Link>
+            <div className="flex items-center gap-3">
+              <button
+                onClick={() =>
+                  setFlagged((prev) => ({ ...prev, [currentQ.id]: !prev[currentQ.id] }))
+                }
+                className={`inline-flex items-center gap-1 font-medium cursor-pointer ${
+                  isFlagged ? 'text-amber-600' : 'text-slate-500 hover:text-amber-600'
+                }`}
+              >
+                <Flag className={`w-3.5 h-3.5 ${isFlagged ? 'fill-amber-500' : ''}`} />
+                {isFlagged ? 'Marcada' : 'Marcar para revisar'}
+              </button>
+              <Link
+                href={`/editor?tab=test&subject=${currentQ.subjectId}&editQuestion=${encodeURIComponent(currentQ.id)}`}
+                className="inline-flex items-center gap-1 text-slate-500 hover:text-emerald-700"
+              >
+                <Edit3 className="w-3.5 h-3.5" /> Editar pregunta
+              </Link>
+            </div>
           </div>
 
           <RichText content={currentQ.question} className="text-base font-medium text-slate-900" />
@@ -500,6 +671,12 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
               </button>
             )}
           </div>
+
+          <p className="text-[11px] text-slate-400 text-center">
+            Atajos: <kbd className="font-mono">1-4</kbd> o <kbd className="font-mono">A-D</kbd>{' '}
+            responder · <kbd className="font-mono">← →</kbd> navegar ·{' '}
+            <kbd className="font-mono">Enter</kbd> siguiente / finalizar
+          </p>
         </div>
       </div>
     );

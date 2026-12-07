@@ -5,6 +5,7 @@ tema: "Tema 6: Oscilaciones y Ondas (m.a.s., amortiguamiento y ondas)"
 year: "2025-2026"
 convocatoria: "Evaluación Tema 6"
 author: "Física EPSC UCO"
+original: "/materiales/1-primero/fisica/examenes/Test_Oscilaciones_y_Ondas.pdf"
 ---
 
 # Test de Evaluación · Tema 6: Oscilaciones y Ondas
