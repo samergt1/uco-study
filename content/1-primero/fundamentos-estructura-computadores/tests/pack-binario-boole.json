@@ -1,0 +1,76 @@
+{
+  "questions": [
+    {
+      "id": "fec-t1-01",
+      "tema": "Tema 1: Representación de datos y aritmética binaria",
+      "question": "En Complemento a 2 con $8$ bits, ¿cuál es la representación del número decimal $-18$?",
+      "options": ["`11101110`", "`10010010`", "`11101101`", "`00010010`"],
+      "correctIndex": 0,
+      "explanation": "$+18$ en 8 bits es `00010010`. Invirtiendo bits (C1): `11101101`. Sumando `1`: `11101110`.",
+      "difficulty": "facil",
+      "source": "examen",
+      "year": "2024-2025"
+    },
+    {
+      "id": "fec-t1-02",
+      "tema": "Tema 1: Representación de datos y aritmética binaria",
+      "question": "¿Cuál es el rango de enteros con signo representable en Complemento a 2 con $8$ bits?",
+      "options": ["$[-128, 127]$", "$[-127, 127]$", "$[0, 255]$", "$[-256, 255]$"],
+      "correctIndex": 0,
+      "explanation": "Con $n$ bits en C2 el rango es $[-2^{n-1}, 2^{n-1}-1]$. Para $n=8$: $[-128, 127]$.",
+      "difficulty": "facil",
+      "source": "teoria"
+    },
+    {
+      "id": "fec-t2-01",
+      "tema": "Tema 2: Álgebra de Boole, Karnaugh y puertas lógicas",
+      "question": "Al simplificar la expresión booleana $F = A\\cdot B + A\\cdot \\overline{B}$ obtenemos:",
+      "options": ["$A$", "$B$", "$A + B$", "$1$"],
+      "correctIndex": 0,
+      "explanation": "Sacando factor común: $A(B + \\overline{B}) = A \\cdot 1 = A$.",
+      "difficulty": "facil",
+      "source": "boletin"
+    },
+    {
+      "id": "fec-t2-02",
+      "tema": "Tema 2: Álgebra de Boole, Karnaugh y puertas lógicas",
+      "question": "Por las leyes de De Morgan, $\\overline{A + B}$ es equivalente a:",
+      "options": [
+        "$\\overline{A} \\cdot \\overline{B}$",
+        "$\\overline{A} + \\overline{B}$",
+        "$A \\cdot B$",
+        "$\\overline{A \\cdot B}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "La negación de una suma lógica (NOR) equivale al producto de las variables negadas.",
+      "difficulty": "facil",
+      "source": "teoria"
+    },
+    {
+      "id": "fec-t3-01",
+      "tema": "Tema 3: Circuitos combinacionales y secuenciales",
+      "question": "¿Cuántas líneas de selección necesita un multiplexor de $16$ entradas a $1$ salida ($16:1$)?",
+      "options": ["$4$", "$3$", "$5$", "$16$"],
+      "correctIndex": 0,
+      "explanation": "Un multiplexor $2^n : 1$ necesita $n$ líneas de selección. Como $16 = 2^4$, necesita $4$ selectores.",
+      "difficulty": "facil",
+      "source": "examen",
+      "year": "2023-2024"
+    },
+    {
+      "id": "fec-t4-01",
+      "tema": "Tema 4: Estructura del computador y ciclo de instrucción",
+      "question": "¿Qué registro de la CPU almacena la dirección de memoria de la siguiente instrucción a ejecutar?",
+      "options": [
+        "Contador de Programa (PC / IP)",
+        "Registro de Instrucción (IR)",
+        "Acumulador (ACC)",
+        "Registro de Estado (Flags)"
+      ],
+      "correctIndex": 0,
+      "explanation": "El Program Counter (PC) apunta siempre a la dirección de la próxima instrucción, mientras que el IR contiene la instrucción actual decodificándose.",
+      "difficulty": "facil",
+      "source": "teoria"
+    }
+  ]
+}

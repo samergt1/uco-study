@@ -1,0 +1,116 @@
+{
+  "exercises": [
+    {
+      "id": "ip-feb26-01",
+      "tema": "Tema 3: Vectores, matrices y cadenas de caracteres",
+      "title": "Ordenar vector: pares primero y luego impares (Febrero 2026)",
+      "statement": "Implementa `void ordena(int v[], int n)` para que queden primero todos los números pares y después los impares, sin importar el orden relativo entre ellos.",
+      "type": "examen",
+      "difficulty": "media",
+      "year": "Febrero 2026",
+      "hints": [
+        "Usa dos índices: `izq` empezando en `0` y `der` empezando en `n - 1`.",
+        "Avanza `izq` mientras `v[izq]` sea par y retrocede `der` mientras `v[der]` sea impar; si `izq < der`, intercámbialos."
+      ],
+      "solution": "```cpp\nvoid ordena(int v[], int n) {\n    int izq = 0, der = n - 1;\n    while (izq < der) {\n        while (izq < der && v[izq] % 2 == 0) izq++;\n        while (izq < der && v[der] % 2 != 0) der--;\n        if (izq < der) {\n            int aux = v[izq];\n            v[izq] = v[der];\n            v[der] = aux;\n        }\n    }\n}\n```"
+    },
+    {
+      "id": "ip-feb26-02",
+      "tema": "Tema 3: Vectores, matrices y cadenas de caracteres",
+      "title": "Ordenación ascendente y descendente de un vector (Febrero 2026)",
+      "statement": "Implementa `void ordena(int v[], int n)` para ordenar un vector de forma ascendente (y explica qué cambia para ordenarlo descendente).",
+      "type": "examen",
+      "difficulty": "facil",
+      "year": "Febrero 2026",
+      "hints": [
+        "Puedes usar el método de la burbuja o selección con dos bucles anidados.",
+        "Solo tienes que invertir el operador de comparación (`>` por `<`) para pasar de ascendente a descendente."
+      ],
+      "solution": "```cpp\nvoid ordena(int v[], int n) {\n    for (int i = 0; i < n - 1; i++) {\n        for (int j = 0; j < n - 1 - i; j++) {\n            if (v[j] > v[j + 1]) { // Usar < para descendente\n                int aux = v[j];\n                v[j] = v[j + 1];\n                v[j + 1] = aux;\n            }\n        }\n    }\n}\n```"
+    },
+    {
+      "id": "ip-feb26-03",
+      "tema": "Tema 3: Vectores, matrices y cadenas de caracteres",
+      "title": "Contar dígitos en una cadena (Febrero 2026)",
+      "statement": "Implementa `int cuentadigitos(string cad)` que devuelva cuántos caracteres numéricos (`'0'` a `'9'`) contiene `cad`.",
+      "type": "examen",
+      "difficulty": "facil",
+      "year": "Febrero 2026",
+      "hints": [
+        "Recorre `cad` de `0` a `cad.size() - 1`.",
+        "Un carácter `c` es dígito si `c >= '0' && c <= '9'` (o usando `isdigit(c)` de `<cctype>`)."
+      ],
+      "solution": "```cpp\nint cuentadigitos(string cad) {\n    int cont = 0;\n    for (size_t i = 0; i < cad.size(); i++) {\n        if (cad[i] >= '0' && cad[i] <= '9') {\n            cont++;\n        }\n    }\n    return cont;\n}\n```"
+    },
+    {
+      "id": "ip-feb26-04",
+      "tema": "Tema 3: Vectores, matrices y cadenas de caracteres",
+      "title": "Comprobar si una cadena es palíndromo (Febrero 2026)",
+      "statement": "Implementa `bool espalindromo(string cad)` que devuelva `true` si la cadena se lee igual de izquierda a derecha que de derecha a izquierda.",
+      "type": "examen",
+      "difficulty": "facil",
+      "year": "Febrero 2026",
+      "hints": [
+        "Compara `cad[i]` con `cad[j]` empezando en `i = 0` y `j = cad.size() - 1`.",
+        "En cuanto encuentres un par distinto, puedes hacer `return false;` inmediatamente."
+      ],
+      "solution": "```cpp\nbool espalindromo(string cad) {\n    int i = 0, j = (int)cad.size() - 1;\n    while (i < j) {\n        if (cad[i] != cad[j]) return false;\n        i++;\n        j--;\n    }\n    return true;\n}\n```"
+    },
+    {
+      "id": "ip-feb26-05",
+      "tema": "Tema 3: Vectores, matrices y cadenas de caracteres",
+      "title": "Producto y suma de matrices 6x6: md = ma*mb + mc (Febrero 2026)",
+      "statement": "Implementa `void mat_mul_sum(int ma[6][6], int mb[6][6], int mc[6][6], int md[6][6])` para calcular $MD = MA \\cdot MB + MC$.",
+      "type": "examen",
+      "difficulty": "media",
+      "year": "Febrero 2026",
+      "hints": [
+        "Necesitas tres bucles anidados: `i` para filas de `ma`, `j` para columnas de `mb` y `k` para el producto escalar.",
+        "Tras acumular $\\sum_{k=0}^5 ma[i][k] \\cdot mb[k][j]$, suma `mc[i][j]` antes de guardar en `md[i][j]`."
+      ],
+      "solution": "```cpp\nvoid mat_mul_sum(int ma[6][6], int mb[6][6], int mc[6][6], int md[6][6]) {\n    for (int i = 0; i < 6; i++) {\n        for (int j = 0; j < 6; j++) {\n            int prod = 0;\n            for (int k = 0; k < 6; k++) {\n                prod += ma[i][k] * mb[k][j];\n            }\n            md[i][j] = prod + mc[i][j];\n        }\n    }\n}\n```"
+    },
+    {
+      "id": "ip-feb26-06",
+      "tema": "Tema 1: Variables, expresiones y estructuras de control",
+      "title": "Tipo de triángulo y número perfecto (Febrero 2026)",
+      "statement": "Implementa:\n1. `int tipo_triangulo(int lado1, int lado2, int lado3)` (0 inválido, 1 equilátero, 2 isósceles, 3 escaleno).\n2. `bool esperfecto(int n)` (un número es perfecto si coincide con la suma de sus divisores propios positivos, como `6 = 1 + 2 + 3` o `28`).",
+      "type": "examen",
+      "difficulty": "facil",
+      "year": "Febrero 2026",
+      "hints": [
+        "Un triángulo existe solo si la suma de cada par de lados es estrictamente mayor que el tercer lado.",
+        "Para `esperfecto(n)`, suma todos los divisores `d` desde `1` hasta `n / 2`."
+      ],
+      "solution": "```cpp\nint tipo_triangulo(int l1, int l2, int l3) {\n    if (l1 <= 0 || l2 <= 0 || l3 <= 0) return 0;\n    if (l1 + l2 <= l3 || l1 + l3 <= l2 || l2 + l3 <= l1) return 0;\n    if (l1 == l2 && l2 == l3) return 1; // Equilátero\n    if (l1 == l2 || l1 == l3 || l2 == l3) return 2; // Isósceles\n    return 3; // Escaleno\n}\n\nbool esperfecto(int n) {\n    if (n <= 1) return false;\n    int suma = 0;\n    for (int d = 1; d <= n / 2; d++) {\n        if (n % d == 0) suma += d;\n    }\n    return suma == n;\n}\n```"
+    },
+    {
+      "id": "ip-feb26-07",
+      "tema": "Tema 4: Estructuras (struct) y ficheros de texto",
+      "title": "Struct Empleado y filtrado por salario y antigüedad (Febrero 2026)",
+      "statement": "Define una estructura `Empleado` con `nombre` (cadena), `salario` (`double`) y `antiguedad` (`int`). Escribe una función que guarde en un vector `pos[]` las posiciones de los empleados con más de `2000` de salario y al menos `5` años de antigüedad.",
+      "type": "examen",
+      "difficulty": "facil",
+      "year": "Febrero 2026",
+      "hints": [
+        "Ojo a las condiciones: \"+2000\" es `salario > 2000` y \"mínimo 5 años\" es `antiguedad >= 5`.",
+        "Lleva un contador `k` para rellenar `pos[k++] = i` y devuelve `k`."
+      ],
+      "solution": "```cpp\nstruct Empleado {\n    string nombre;\n    double salario;\n    int antiguedad;\n};\n\nint empleadosDestacados(Empleado emp[], int n, int pos[]) {\n    int k = 0;\n    for (int i = 0; i < n; i++) {\n        if (emp[i].salario > 2000.0 && emp[i].antiguedad >= 5) {\n            pos[k] = i;\n            k++;\n        }\n    }\n    return k;\n}\n```"
+    },
+    {
+      "id": "ip-feb26-08",
+      "tema": "Tema 3: Vectores, matrices y cadenas de caracteres",
+      "title": "Exclusión de elementos entre dos vectores (Febrero 2026)",
+      "statement": "Dados `v1 = {1, 2, 3}` y `v2 = {3, 4, 5}`, implementa `vect_exclusion(int v1[], int n1, int v2[], int n2, int v3[])` para almacenar en `v3` los elementos que NO comparten ambos vectores (`{1, 2, 4, 5}`).",
+      "type": "examen",
+      "difficulty": "media",
+      "year": "Febrero 2026",
+      "hints": [
+        "Recorre `v1` y añade a `v3` los elementos que no aparezcan en `v2`.",
+        "Después recorre `v2` y añade a `v3` los elementos que no aparezcan en `v1`."
+      ],
+      "solution": "```cpp\nint vect_exclusion(int v1[], int n1, int v2[], int n2, int v3[]) {\n    int k = 0;\n    for (int i = 0; i < n1; i++) {\n        bool comun = false;\n        for (int j = 0; j < n2; j++) {\n            if (v1[i] == v2[j]) { comun = true; break; }\n        }\n        if (!comun) v3[k++] = v1[i];\n    }\n    for (int j = 0; j < n2; j++) {\n        bool comun = false;\n        for (int i = 0; i < n1; i++) {\n            if (v2[j] == v1[i]) { comun = true; break; }\n        }\n        if (!comun) v3[k++] = v2[j];\n    }\n    return k;\n}\n```"
+    }
+  ]
+}

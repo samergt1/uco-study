@@ -1,0 +1,113 @@
+{
+  "questions": [
+    {
+      "id": "calc-t1-01",
+      "tema": "Tema 1: Números reales, sucesiones y series",
+      "question": "¿Cuál es el límite de la sucesión $a_n = \\left(1 + \\frac{3}{n}\\right)^{2n}$ cuando $n \\to \\infty$?",
+      "options": ["$e^6$", "$e^3$", "$e^{2/3}$", "$1$"],
+      "correctIndex": 0,
+      "explanation": "Es una indeterminación $1^\\infty$: $\\lim_{n \\to \\infty} (1 + 3/n)^{2n} = e^{\\lim_{n\\to\\infty} \\frac{3}{n} \\cdot 2n} = e^6$.",
+      "difficulty": "facil",
+      "source": "examen",
+      "year": "2024-2025"
+    },
+    {
+      "id": "calc-t1-02",
+      "tema": "Tema 1: Números reales, sucesiones y series",
+      "question": "¿Para qué valores del parámetro $p \\in \\mathbb{R}$ converge la serie armónica generalizada $\\sum_{n=1}^{\\infty} \\frac{1}{n^p}$?",
+      "options": ["$p > 1$", "$p \\ge 1$", "$p > 0$", "$0 < p < 1$"],
+      "correctIndex": 0,
+      "explanation": "Por el criterio de la integral (serie $p$), converge exclusivamente cuando $p > 1$. Para $p = 1$ es la serie armónica y diverge.",
+      "difficulty": "facil",
+      "source": "teoria"
+    },
+    {
+      "id": "calc-t2-01",
+      "tema": "Tema 2: Límites y continuidad de funciones",
+      "question": "Si $f$ es continua en $[a, b]$ y $f(a) \\cdot f(b) < 0$, ¿qué garantiza el Teorema de Bolzano?",
+      "options": [
+        "Existe al menos un $c \\in (a, b)$ tal que $f(c) = 0$",
+        "Existe un único $c \\in (a, b)$ tal que $f(c) = 0$",
+        "Existe un $c \\in (a, b)$ tal que $f'(c) = 0$",
+        "La función es estrictamente monótona en $[a, b]$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bolzano garantiza la existencia de al menos una raíz en $(a, b)$. La unicidad requiere además monotonía estricta (Rolle).",
+      "difficulty": "facil",
+      "source": "teoria"
+    },
+    {
+      "id": "calc-t2-02",
+      "tema": "Tema 2: Límites y continuidad de funciones",
+      "question": "Calcula $\\lim_{x \\to 0} \\frac{1 - \\cos(2x)}{x^2}$.",
+      "options": ["$2$", "$1$", "$4$", "$0$"],
+      "correctIndex": 0,
+      "explanation": "Como $1 - \\cos(u) \\sim \\frac{u^2}{2}$ cuando $u \\to 0$, para $u = 2x$ tenemos $1 - \\cos(2x) \\sim \\frac{(2x)^2}{2} = 2x^2$, luego el límite vale $2$.",
+      "difficulty": "media",
+      "source": "examen",
+      "year": "2023-2024"
+    },
+    {
+      "id": "calc-t3-01",
+      "tema": "Tema 3: Derivación, extremos y Taylor",
+      "question": "¿Cuál es el polinomio de Taylor de grado $3$ de $f(x) = \\sin(x)$ centrado en $x = 0$?",
+      "options": [
+        "$x - \\frac{x^3}{6}$",
+        "$x + \\frac{x^3}{6}$",
+        "$1 - \\frac{x^2}{2}$",
+        "$x - \\frac{x^3}{3}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$f(0)=0$, $f'(0)=1$, $f''(0)=0$, $f'''(0)=-1 \\implies P_3(x) = x - \\frac{x^3}{3!} = x - \\frac{x^3}{6}$.",
+      "difficulty": "facil",
+      "source": "boletin"
+    },
+    {
+      "id": "calc-t3-02",
+      "tema": "Tema 3: Derivación, extremos y Taylor",
+      "question": "Si $f'(c) = 0$, $f''(c) = 0$, $f'''(c) = 0$ y $f^{(4)}(c) = -12 < 0$, ¿qué tiene $f$ en $x = c$?",
+      "options": [
+        "Un máximo relativo",
+        "Un mínimo relativo",
+        "Un punto de inflexión",
+        "No se puede saber sin la derivada quinta"
+      ],
+      "correctIndex": 0,
+      "explanation": "La primera derivada no nula es de orden $n = 4$ (par) y negativa ($-12 < 0$), lo que indica un máximo relativo.",
+      "difficulty": "media",
+      "source": "examen",
+      "year": "2024-2025"
+    },
+    {
+      "id": "calc-t4-01",
+      "tema": "Tema 4: Cálculo integral y aplicaciones",
+      "question": "Si $F(x) = \\int_{1}^{x^2} \\cos(t)\\,dt$, ¿cuánto vale $F'(x)$?",
+      "options": [
+        "$2x \\cos(x^2)$",
+        "$\\cos(x^2)$",
+        "$2x \\sin(x^2)$",
+        "$\\cos(x^2) - \\cos(1)$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Por el Teorema Fundamental del Cálculo y la regla de la cadena: $F'(x) = \\cos(x^2) \\cdot \\frac{d}{dx}(x^2) = 2x\\cos(x^2)$.",
+      "difficulty": "media",
+      "source": "examen",
+      "year": "2024-2025"
+    },
+    {
+      "id": "calc-t4-02",
+      "tema": "Tema 4: Cálculo integral y aplicaciones",
+      "question": "¿Cuál es la primitiva de $\\int \\frac{2x}{x^2 + 1}\\,dx$?",
+      "options": [
+        "$\\ln(x^2 + 1) + C$",
+        "$\\arctan(x) + C$",
+        "$2\\arctan(x) + C$",
+        "$\\frac{1}{2}\\ln(x^2 + 1) + C$"
+      ],
+      "correctIndex": 0,
+      "explanation": "El numerador $2x$ es exactamente la derivada del denominador $x^2 + 1$, así que es inmediata: $\\ln|x^2 + 1| + C$.",
+      "difficulty": "facil",
+      "source": "boletin"
+    }
+  ]
+}

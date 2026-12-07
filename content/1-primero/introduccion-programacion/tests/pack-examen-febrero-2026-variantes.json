@@ -1,0 +1,85 @@
+{
+  "questions": [
+    {
+      "id": "ip-feb26-q1",
+      "tema": "Tema 1: Variables, expresiones y estructuras de control",
+      "question": "¿Cuál de los siguientes números cumple `esperfecto(n) == true` (es igual a la suma de sus divisores propios)?",
+      "options": ["28", "12", "18", "24"],
+      "correctIndex": 0,
+      "explanation": "Los divisores propios de 28 son $1 + 2 + 4 + 7 + 14 = 28$. (12 da 16, 18 da 21, 24 da 36).",
+      "difficulty": "facil",
+      "source": "examen",
+      "year": "Febrero 2026"
+    },
+    {
+      "id": "ip-feb26-q2",
+      "tema": "Tema 3: Vectores, matrices y cadenas de caracteres",
+      "question": "Si `v1 = {1, 2, 3}` y `v2 = {3, 4, 5}`, ¿qué elementos quedan en `v3` tras ejecutar `vect_exclusion`?",
+      "options": ["`{1, 2, 4, 5}`", "`{3}`", "`{1, 2, 3, 4, 5}`", "`{1, 2}`"],
+      "correctIndex": 0,
+      "explanation": "La exclusión (diferencia simétrica) descarta el elemento común `3` y deja los no compartidos: `1, 2, 4, 5`.",
+      "difficulty": "facil",
+      "source": "examen",
+      "year": "Febrero 2026"
+    },
+    {
+      "id": "ip-feb26-q3",
+      "tema": "Tema 3: Vectores, matrices y cadenas de caracteres",
+      "question": "En la función `cuentadigitos(string cad)`, ¿por qué funciona comprobar `cad[i] >= '0' && cad[i] <= '9'`?",
+      "options": [
+        "Porque en la tabla ASCII los dígitos `'0'`..`'9'` ocupan códigos consecutivos (48..57)",
+        "Porque `string` convierte automáticamente `'0'` al entero `0`",
+        "Porque solo se permiten números de un dígito en C++",
+        "Porque `cad[i]` devuelve siempre un `bool`"
+      ],
+      "correctIndex": 0,
+      "explanation": "Los caracteres ASCII `'0'` a `'9'` tienen códigos contiguos del 48 al 57, por lo que comparar con `'0'` y `'9'` identifica cualquier dígito.",
+      "difficulty": "facil",
+      "source": "examen",
+      "year": "Febrero 2026"
+    },
+    {
+      "id": "ip-feb26-q4",
+      "tema": "Tema 3: Vectores, matrices y cadenas de caracteres",
+      "question": "Para calcular `md = ma * mb + mc` sobre matrices $6 \\times 6$, ¿cuántos bucles `for` anidados requiere el producto matricial clásico?",
+      "options": ["3 bucles (`i`, `j`, `k`)", "2 bucles (`i`, `j`)", "1 bucle", "4 bucles"],
+      "correctIndex": 0,
+      "explanation": "Cada elemento `md[i][j]` requiere recorrer `k` de `0` a `5` acumulando `ma[i][k] * mb[k][j]`, es decir, 3 bucles anidados ($O(n^3)$).",
+      "difficulty": "facil",
+      "source": "examen",
+      "year": "Febrero 2026"
+    },
+    {
+      "id": "ip-feb26-q5",
+      "tema": "Tema 3: Vectores, matrices y cadenas de caracteres",
+      "question": "¿Cuál es la condición que debe comprobar el bucle de `espalindromo(string cad)` con dos índices `i = 0` y `j = cad.size() - 1`?",
+      "options": [
+        "`while (i < j)` comprobando si `cad[i] != cad[j]`",
+        "`while (i <= cad.size())` sumando caracteres",
+        "`if (cad[0] == cad[1])`",
+        "`while (i != j)` sin avanzar `j`"
+      ],
+      "correctIndex": 0,
+      "explanation": "Se avanza `i++` desde el principio y se retrocede `j--` desde el final mientras `i < j`; si en algún paso `cad[i] != cad[j]`, no es palíndromo.",
+      "difficulty": "facil",
+      "source": "examen",
+      "year": "Febrero 2026"
+    },
+    {
+      "id": "ip-feb26-q6",
+      "tema": "Tema 4: Estructuras (struct) y ficheros de texto",
+      "question": "Si el enunciado pide empleados con `+2000` de salario y `mínimo 5 años` de antigüedad, ¿qué condición es exacta?",
+      "options": [
+        "`salario > 2000 && antiguedad >= 5`",
+        "`salario >= 2000 || antiguedad > 5`",
+        "`salario > 2000 && antiguedad > 5`",
+        "`salario == 2000 && antiguedad == 5`"
+      ],
+      "correctIndex": 0,
+      "explanation": "`+2000` significa estrictamente mayor (`> 2000`) y `mínimo 5 años` incluye el 5 (`>= 5`), debiendo cumplirse ambas condiciones (`&&`).",
+      "difficulty": "facil",
+      "source": "examen",
+      "year": "Febrero 2026"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "exercises": [
+    {
+      "id": "ip-ej-01",
+      "tema": "Tema 2: Funciones, paso por valor/referencia y recursividad",
+      "title": "Traza de función recursiva en C",
+      "statement": "Indica exactamente qué valor devuelve la llamada `mystery(4)` en el siguiente código en C:",
+      "code": "int mystery(int n) {\n    if (n <= 1) return 1;\n    return n + mystery(n - 2);\n}",
+      "type": "codigo",
+      "difficulty": "facil",
+      "year": "Parcial IP",
+      "hints": [
+        "Despliega las llamadas paso a paso: `mystery(4)` llama a `mystery(2)`, y `mystery(2)` llama a `mystery(0)`.",
+        "En `mystery(0)` se cumple el caso base `n <= 1`, devolviendo `1`."
+      ],
+      "quickAnswer": "7",
+      "solution": "Trazando las llamadas:\n- `mystery(4) = 4 + mystery(2)`\n- `mystery(2) = 2 + mystery(0)`\n- `mystery(0) = 1` (caso base `0 <= 1`)\n\nDeshaciendo la pila de recursión:\n`mystery(2) = 2 + 1 = 3` $\\implies$ `mystery(4) = 4 + 3 = 7`."
+    },
+    {
+      "id": "ip-ej-02",
+      "tema": "Tema 3: Vectores, matrices y cadenas de caracteres",
+      "title": "Traza con bucles y vector en C",
+      "statement": "¿Cuál será el valor final de `s` tras ejecutar el siguiente bucle?",
+      "code": "int v[5] = {2, 5, 1, 4, 3};\nint s = 0;\nfor (int i = 0; i < 5; i++) {\n    if (v[i] % 2 == 0) s += v[i];\n    else s -= 1;\n}",
+      "type": "codigo",
+      "difficulty": "facil",
+      "hints": [
+        "Recorre cada elemento: si es par lo suma a `s`, si es impar resta `1`."
+      ],
+      "quickAnswer": "3",
+      "solution": "Iteración a iteración:\n- `i=0` (`v[0]=2`, par): `s = 0 + 2 = 2`\n- `i=1` (`v[1]=5`, impar): `s = 2 - 1 = 1`\n- `i=2` (`v[2]=1`, impar): `s = 1 - 1 = 0`\n- `i=3` (`v[3]=4`, par): `s = 0 + 4 = 4`\n- `i=4` (`v[4]=3`, impar): `s = 4 - 1 = 3`\n\nResultado final: **`s = 3`**."
+    }
+  ]
+}

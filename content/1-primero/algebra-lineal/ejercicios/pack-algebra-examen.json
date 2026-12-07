@@ -1,0 +1,32 @@
+{
+  "exercises": [
+    {
+      "id": "alg-ej-01",
+      "tema": "Tema 4: Autovalores, diagonalización y espacio euclídeo",
+      "title": "Autovalores y diagonalización de matriz 2x2",
+      "statement": "Dada la matriz $A = \\begin{pmatrix} 4 & 2 \\\\ 1 & 3 \\end{pmatrix}$, calcula sus autovalores y comprueba si es diagonalizable.",
+      "type": "examen",
+      "difficulty": "facil",
+      "year": "Enero 2025",
+      "hints": [
+        "Plantea $\\det(A - \\lambda I) = (4-\\lambda)(3-\\lambda) - 2 = 0$.",
+        "Si salen dos autovalores reales distintos, la matriz es automáticamente diagonalizable."
+      ],
+      "solution": "1. **Polinomio característico:**\n$$p(\\lambda) = (4-\\lambda)(3-\\lambda) - 2 = \\lambda^2 - 7\\lambda + 10 = (\\lambda - 5)(\\lambda - 2) = 0$$\n2. **Autovalores:** $\\lambda_1 = 5$ y $\\lambda_2 = 2$. Como son reales y distintos, $A$ es **diagonalizable** ($D = \\text{diag}(5, 2)$).\n3. **Autovectores:**\n   - Para $\\lambda_1 = 5$: $(A - 5I)v = 0 \\implies -x + 2y = 0 \\implies v_1 = (2, 1)^T$.\n   - Para $\\lambda_2 = 2$: $(A - 2I)v = 0 \\implies 2x + 2y = 0 \\implies v_2 = (1, -1)^T$."
+    },
+    {
+      "id": "alg-ej-02",
+      "tema": "Tema 2: Espacios vectoriales y subespacios",
+      "title": "Base y dimensión de un subespacio en R4",
+      "statement": "Halla una base y la dimensión del subespacio $S = \\{(x, y, z, t) \\in \\mathbb{R}^4 : x + y - z = 0,\\; 2x - z + t = 0\\}$.",
+      "type": "boletin",
+      "difficulty": "media",
+      "hints": [
+        "Resuelve el sistema homogéneo despejando variables en función de parámetros libres.",
+        "En $\\mathbb{R}^4$ con $2$ ecuaciones independientes, espera $\\dim(S) = 4 - 2 = 2$."
+      ],
+      "quickAnswer": "2",
+      "solution": "De la primera ecuación: $z = x + y$. Sustituyendo en la segunda:\n$$2x - (x + y) + t = 0 \\implies t = -x + y$$\nTomando $x = \\alpha, y = \\beta \\in \\mathbb{R}$:\n$$(x, y, z, t) = \\alpha(1, 0, 1, -1) + \\beta(0, 1, 1, 1)$$\nLos dos vectores son linealmente independientes, luego $\\dim(S) = 2$ y una base es $B_S = \\{(1, 0, 1, -1), (0, 1, 1, 1)\\}$."
+    }
+  ]
+}

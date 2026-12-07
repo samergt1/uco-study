@@ -1,0 +1,98 @@
+{
+  "questions": [
+    {
+      "id": "alg-t1-01",
+      "tema": "Tema 1: Matrices, determinantes y sistemas lineales",
+      "question": "Si $A$ es una matriz cuadrada $3 \\times 3$ con $\\det(A) = 4$, ¿cuánto vale $\\det(2A)$?",
+      "options": ["$32$", "$8$", "$16$", "$12$"],
+      "correctIndex": 0,
+      "explanation": "Para una matriz $n \\times n$, $\\det(kA) = k^n \\det(A)$. Aquí $n=3$ y $k=2$, luego $2^3 \\cdot 4 = 8 \\cdot 4 = 32$.",
+      "difficulty": "facil",
+      "source": "examen",
+      "year": "2024-2025"
+    },
+    {
+      "id": "alg-t1-02",
+      "tema": "Tema 1: Matrices, determinantes y sistemas lineales",
+      "question": "Según el Teorema de Rouché-Frobenius, un sistema $Ax = b$ con $n$ incógnitas es compatible indeterminado si:",
+      "options": [
+        "$\\operatorname{rg}(A) = \\operatorname{rg}(A|b) < n$",
+        "$\\operatorname{rg}(A) = \\operatorname{rg}(A|b) = n$",
+        "$\\operatorname{rg}(A) < \\operatorname{rg}(A|b)$",
+        "$\\det(A) \\neq 0$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Si los rangos coinciden es compatible, y si además es estrictamente menor que el número de incógnitas $n$, existen infinitas soluciones.",
+      "difficulty": "facil",
+      "source": "teoria"
+    },
+    {
+      "id": "alg-t2-01",
+      "tema": "Tema 2: Espacios vectoriales y subespacios",
+      "question": "En $\\mathbb{R}^4$, si $U$ es un subespacio de dimensión $3$ y $W$ de dimensión $2$, ¿cuál es la dimensión mínima posible de $U \\cap W$?",
+      "options": ["$1$", "$0$", "$2$", "$3$"],
+      "correctIndex": 0,
+      "explanation": "Por la fórmula de Grassmann: $\\dim(U \\cap W) = \\dim U + \\dim W - \\dim(U + W) \\ge 3 + 2 - 4 = 1$.",
+      "difficulty": "media",
+      "source": "examen",
+      "year": "2023-2024"
+    },
+    {
+      "id": "alg-t2-02",
+      "tema": "Tema 2: Espacios vectoriales y subespacios",
+      "question": "¿Cuál de los siguientes subconjuntos de $\\mathbb{R}^2$ NO es un subespacio vectorial?",
+      "options": [
+        "$\\{(x, y) \\in \\mathbb{R}^2 : x + y = 1\\}$",
+        "$\\{(x, y) \\in \\mathbb{R}^2 : 2x - 3y = 0\\}$",
+        "$\\{(0, 0)\\}$",
+        "$\\{(x, 0) : x \\in \\mathbb{R}\\}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Todo subespacio vectorial debe contener al vector nulo $(0,0)$, y $(0,0)$ no cumple $0 + 0 = 1$.",
+      "difficulty": "facil",
+      "source": "boletin"
+    },
+    {
+      "id": "alg-t3-01",
+      "tema": "Tema 3: Aplicaciones lineales y núcleo/imagen",
+      "question": "Sea $f: \\mathbb{R}^5 \\to \\mathbb{R}^3$ una aplicación lineal con $\\dim(\\ker f) = 2$. ¿Es $f$ sobreyectiva?",
+      "options": [
+        "Sí, porque $\\dim(\\operatorname{Im} f) = 5 - 2 = 3$",
+        "No, porque $\\ker f \\neq \\{0\\}$",
+        "Solo si es inyectiva también",
+        "No se puede determinar sin su matriz asociada"
+      ],
+      "correctIndex": 0,
+      "explanation": "Por el Teorema de las Dimensiones: $\\dim(\\operatorname{Im} f) = 5 - \\dim(\\ker f) = 3 = \\dim(\\mathbb{R}^3)$, luego es sobreyectiva.",
+      "difficulty": "media",
+      "source": "examen",
+      "year": "2024-2025"
+    },
+    {
+      "id": "alg-t4-01",
+      "tema": "Tema 4: Autovalores, diagonalización y espacio euclídeo",
+      "question": "Si la suma de los autovalores de una matriz $3 \\times 3$ es $7$ y la matriz es $A = \\begin{pmatrix} 2 & 1 & 0 \\\\ 0 & a & 3 \\\\ 1 & 0 & 4 \\end{pmatrix}$, ¿cuánto vale $a$?",
+      "options": ["$1$", "$2$", "$0$", "$3$"],
+      "correctIndex": 0,
+      "explanation": "La traza de una matriz es igual a la suma de sus autovalores: $2 + a + 4 = 7 \\implies a = 1$.",
+      "difficulty": "media",
+      "source": "examen",
+      "year": "2024-2025"
+    },
+    {
+      "id": "alg-t4-02",
+      "tema": "Tema 4: Autovalores, diagonalización y espacio euclídeo",
+      "question": "¿Cuál de estas afirmaciones sobre una matriz simétrica real $A = A^T$ es siempre verdadera?",
+      "options": [
+        "Es diagonalizable ortogonalmente y sus autovalores son reales",
+        "Todos sus autovalores son positivos",
+        "Siempre es invertible",
+        "Su determinante vale $1$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Por el Teorema Espectral, toda matriz simétrica real tiene autovalores reales y admite una base ortonormal de autovectores.",
+      "difficulty": "facil",
+      "source": "teoria"
+    }
+  ]
+}

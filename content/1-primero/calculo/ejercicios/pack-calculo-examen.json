@@ -1,0 +1,48 @@
+{
+  "exercises": [
+    {
+      "id": "calc-ej-01",
+      "tema": "Tema 2: Límites y continuidad de funciones",
+      "title": "Límite indeterminado con Taylor (Tipo Examen Enero)",
+      "statement": "Calcula el valor exacto del siguiente límite cuando $x \\to 0$:\n$$L = \\lim_{x \\to 0} \\frac{\\sin(x) - x + \\frac{x^3}{6}}{x^5}$$",
+      "type": "examen",
+      "difficulty": "media",
+      "year": "Enero 2025",
+      "hints": [
+        "No apliques equivalentes de primer orden porque $\\sin(x) - x$ se anula.",
+        "Escribe el desarrollo de Taylor de $\\sin(x)$ en $x=0$ hasta orden $5$: $\\sin(x) = x - \\frac{x^3}{3!} + \\frac{x^5}{5!} + o(x^5)$."
+      ],
+      "quickAnswer": "1/120",
+      "solution": "Sustituyendo $\\sin(x) = x - \\frac{x^3}{6} + \\frac{x^5}{120} + o(x^5)$ en el numerador:\n$$\\sin(x) - x + \\frac{x^3}{6} = \\frac{x^5}{120} + o(x^5)$$\nDividiendo por $x^5$:\n$$L = \\lim_{x \\to 0} \\frac{\\frac{x^5}{120} + o(x^5)}{x^5} = \\frac{1}{120}$$"
+    },
+    {
+      "id": "calc-ej-02",
+      "tema": "Tema 3: Derivación, extremos y Taylor",
+      "title": "Extremos relativos de función con exponencial",
+      "statement": "Halla los puntos críticos y clasifícalos (máximo o mínimo relativo) para la función:\n$$f(x) = (x^2 - 3)e^x$$",
+      "type": "desarrollo",
+      "difficulty": "media",
+      "year": "Boletín T3",
+      "hints": [
+        "Aplica la regla del producto: $f'(x) = 2x e^x + (x^2 - 3)e^x$.",
+        "Factoriza $e^x$ (siempre positivo) y resuelve $x^2 + 2x - 3 = 0$."
+      ],
+      "solution": "1. **Primera derivada:**\n$$f'(x) = (x^2 + 2x - 3)e^x = (x + 3)(x - 1)e^x$$\n2. **Puntos críticos ($f'(x) = 0$):** $x = -3$ y $x = 1$ (ya que $e^x > 0$ siempre).\n3. **Estudio del signo de $f'(x)$ (o segunda derivada $f''(x) = (x^2 + 4x - 1)e^x$):**\n   - En $x = -3$: $f''(-3) = (9 - 12 - 1)e^{-3} = -4e^{-3} < 0 \\implies$ **Máximo relativo** en $(-3, 6e^{-3})$.\n   - En $x = 1$: $f''(1) = (1 + 4 - 1)e^1 = 4e > 0 \\implies$ **Mínimo relativo** en $(1, -2e)$."
+    },
+    {
+      "id": "calc-ej-03",
+      "tema": "Tema 4: Cálculo integral y aplicaciones",
+      "title": "Integral definida por partes",
+      "statement": "Calcula el valor exacto de la integral definida:\n$$I = \\int_0^{\\pi} x \\sin(x)\\,dx$$",
+      "type": "examen",
+      "difficulty": "facil",
+      "year": "Parcial 2024",
+      "hints": [
+        "Elige $u = x$ y $dv = \\sin(x)\\,dx$.",
+        "Recuerda que $\\int \\sin(x)\\,dx = -\\cos(x)$."
+      ],
+      "quickAnswer": "pi",
+      "solution": "Aplicando integración por partes con $u = x \\implies du = dx$, $dv = \\sin(x)\\,dx \\implies v = -\\cos(x)$:\n$$I = \\Big[-x\\cos(x)\\Big]_0^\\pi + \\int_0^\\pi \\cos(x)\\,dx = (-\\pi(-1) - 0) + \\Big[\\sin(x)\\Big]_0^\\pi = \\pi + (0 - 0) = \\pi$$"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "questions": [
+    {
+      "id": "mp-t1-01",
+      "tema": "Tema 1: Punteros, aritmética de punteros y memoria dinámica",
+      "question": "¿Qué función de `<stdlib.h>` reserva memoria dinámica e inicializa todos sus bytes a cero?",
+      "options": ["`calloc`", "`malloc`", "`realloc`", "`free`"],
+      "correctIndex": 0,
+      "explanation": "`calloc(n, tam)` reserva `n * tam` bytes y los pone a `0`, mientras que `malloc` deja memoria sin inicializar.",
+      "difficulty": "facil",
+      "source": "teoria"
+    },
+    {
+      "id": "mp-t1-02",
+      "tema": "Tema 1: Punteros, aritmética de punteros y memoria dinámica",
+      "question": "Si `int v[4] = {10, 20, 30, 40};` y `int *p = v;`, ¿qué imprime `printf(\"%d\", *(p + 2));`?",
+      "options": ["30", "12", "20", "40"],
+      "correctIndex": 0,
+      "explanation": "La aritmética de punteros avanza en múltiplos de `sizeof(int)`, así que `*(p + 2)` equivale a `v[2]`, que vale `30`.",
+      "difficulty": "facil",
+      "source": "examen",
+      "year": "2024-2025"
+    },
+    {
+      "id": "mp-t2-01",
+      "tema": "Tema 2: Programación modular, cabeceras y Makefiles",
+      "question": "¿Para qué sirven las directivas `#ifndef MI_CABECERA_H` / `#define MI_CABECERA_H` / `#endif` en un `.h`?",
+      "options": [
+        "Evitar inclusiones múltiples (doble definición) durante la compilación",
+        "Acelerar la ejecución en tiempo real",
+        "Reservar memoria dinámica automáticamente",
+        "Sustituir la necesidad de enlazar archivos `.o`"
+      ],
+      "correctIndex": 0,
+      "explanation": "Son las guardas de inclusión (include guards), que impiden errores de redefinición si varios módulos incluyen el mismo `.h`.",
+      "difficulty": "facil",
+      "source": "practica"
+    },
+    {
+      "id": "mp-t3-01",
+      "tema": "Tema 3: Ficheros binarios y ordenación/búsqueda",
+      "question": "¿Cuál es la complejidad temporal en el peor caso de la búsqueda binaria sobre un vector ordenado de tamaño $n$?",
+      "options": ["$O(\\log n)$", "$O(n)$", "$O(n \\log n)$", "$O(1)$"],
+      "correctIndex": 0,
+      "explanation": "Cada comparación descarta la mitad del intervalo de búsqueda, dando complejidad $O(\\log_2 n)$.",
+      "difficulty": "facil",
+      "source": "examen",
+      "year": "2023-2024"
+    }
+  ]
+}

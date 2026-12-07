@@ -1,0 +1,183 @@
+{
+  "questions": [
+    {
+      "id": "fis-t6-01",
+      "tema": "Tema 6: Oscilaciones y Ondas (m.a.s., amortiguamiento y ondas)",
+      "question": "¿Qué caracteriza a un Movimiento Armónico Simple (m.a.s.)?",
+      "options": [
+        "Movimiento oscilatorio periódico con tendencia rectilínea",
+        "Movimiento circular uniforme con aceleración nula",
+        "Movimiento oscilatorio con fuerza proporcional a la velocidad",
+        "Movimiento cuya amplitud crece exponencialmente con el tiempo"
+      ],
+      "correctIndex": 0,
+      "explanation": "El m.a.s. es un movimiento oscilatorio repetitivo en intervalos iguales de tiempo (periódico) y cuya trayectoria tiende a ser rectilínea.",
+      "difficulty": "facil",
+      "source": "examen",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t6-02",
+      "tema": "Tema 6: Oscilaciones y Ondas (m.a.s., amortiguamiento y ondas)",
+      "question": "En un m.a.s., ¿en qué posición alcanza la energía cinética su valor máximo?",
+      "options": [
+        "En la posición de equilibrio ($x = 0$)",
+        "En la elongación máxima $+A$",
+        "En la elongación máxima $-A$",
+        "En el punto donde la energía potencial es máxima"
+      ],
+      "correctIndex": 0,
+      "explanation": "En los extremos ($x = \\pm A$) la velocidad es cero y toda la energía es potencial. Al pasar por $x = 0$, la energía potencial es nula y toda se convierte en cinética.",
+      "difficulty": "facil",
+      "source": "examen",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t6-03",
+      "tema": "Tema 6: Oscilaciones y Ondas (m.a.s., amortiguamiento y ondas)",
+      "question": "¿Cuál es la expresión de la frecuencia angular $\\omega$ para un sistema masa-muelle?",
+      "options": [
+        "$\\omega = \\sqrt{k/m}$",
+        "$\\omega = k/m$",
+        "$\\omega = 2\\pi/f$",
+        "$\\omega = \\sqrt{m/k}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surge al resolver la ecuación diferencial del m.a.s.: $\\frac{d^2x}{dt^2} = -(k/m)x$, donde se define $\\omega^2 = k/m$.",
+      "difficulty": "facil",
+      "source": "examen",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t6-04",
+      "tema": "Tema 6: Oscilaciones y Ondas (m.a.s., amortiguamiento y ondas)",
+      "question": "¿Qué relación define a un sistema oscilatorio subamortiguado?",
+      "options": [
+        "$\\gamma < \\omega_0$",
+        "$\\gamma = \\omega_0$",
+        "$\\gamma > \\omega_0$",
+        "$\\gamma = 0$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cuando el coeficiente de amortiguación $\\gamma$ es menor que la frecuencia natural $\\omega_0$, el sistema oscila con una amplitud que decrece exponencialmente.",
+      "difficulty": "facil",
+      "source": "examen",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t6-05",
+      "tema": "Tema 6: Oscilaciones y Ondas (m.a.s., amortiguamiento y ondas)",
+      "question": "En una oscilación forzada con fuerza periódica $F_0 \\cos(\\omega t)$, la solución general consta de:",
+      "options": [
+        "Una parte transitoria y una parte estacionaria",
+        "Únicamente un término transitorio",
+        "Únicamente un término estacionario",
+        "Una función exponencial creciente continua"
+      ],
+      "correctIndex": 0,
+      "explanation": "La solución diferencial completa $x(t)$ combina un término exponencial atenuado (transitorio) y un término senoidal de la frecuencia de la fuerza (estacionario).",
+      "difficulty": "media",
+      "source": "examen",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t6-06",
+      "tema": "Tema 6: Oscilaciones y Ondas (m.a.s., amortiguamiento y ondas)",
+      "question": "¿Qué tipo de onda no requiere de un medio material para su propagación?",
+      "options": [
+        "Onda electromagnética",
+        "Onda mecánica",
+        "Onda transversal mecánica",
+        "Onda longitudinal"
+      ],
+      "correctIndex": 0,
+      "explanation": "A diferencia de las ondas mecánicas (sonido, muelles) que requieren medio elástico, las electromagnéticas pueden propagarse en el vacío.",
+      "difficulty": "facil",
+      "source": "examen",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t6-07",
+      "tema": "Tema 6: Oscilaciones y Ondas (m.a.s., amortiguamiento y ondas)",
+      "question": "¿Cuál es la fórmula del coeficiente de amortiguación $\\gamma$ en función del parámetro de rozamiento $b$ y la masa $m$?",
+      "options": [
+        "$\\gamma = \\frac{b}{2m}$",
+        "$\\gamma = \\frac{2b}{m}$",
+        "$\\gamma = b \\cdot m$",
+        "$\\gamma = \\sqrt{\\frac{b}{m}}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "En la ecuación del oscilador amortiguado $\\ddot{x} + 2\\gamma\\dot{x} + \\omega_0^2 x = 0$ con $F_{\\text{roz}} = -b\\dot{x}$, se cumple $2\\gamma = b/m \\implies \\gamma = b/(2m)$.",
+      "difficulty": "media",
+      "source": "teoria"
+    },
+    {
+      "id": "fis-t6-08",
+      "tema": "Tema 6: Oscilaciones y Ondas (m.a.s., amortiguamiento y ondas)",
+      "question": "¿Cuál es la relación correcta entre velocidad de propagación $v_{\\text{prop}}$, longitud de onda $\\lambda$ y periodo $T$?",
+      "options": [
+        "$v_{\\text{prop}} = \\frac{\\lambda}{T}$",
+        "$v_{\\text{prop}} = \\lambda \\cdot T$",
+        "$v_{\\text{prop}} = \\frac{T}{\\lambda}$",
+        "$v_{\\text{prop}} = \\frac{2\\pi\\lambda}{T}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "La onda recorre una distancia $\\lambda$ en un periodo $T$, luego $v_{\\text{prop}} = \\lambda/T = \\lambda \\cdot f$.",
+      "difficulty": "facil",
+      "source": "teoria"
+    },
+    {
+      "id": "fis-t1-01",
+      "tema": "Tema 1: Campos vectoriales, flujo, rotacional y divergencia",
+      "question": "La función vectorial $\\vec{F} = x^2\\vec{i} + y^2\\vec{j} + z\\vec{k}$ es:",
+      "options": [
+        "Conservativa (irrotacional)",
+        "Rotacional",
+        "Solenoidal",
+        "No es irrotacional ni solenoidal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cada componente depende solo de su propia variable, por lo que $\\nabla \\times \\vec{F} = \\vec{0}$ (es irrotacional/conservativa). Su divergencia es $2x + 2y + 1 \\neq 0$, luego no es solenoidal.",
+      "difficulty": "media",
+      "source": "examen",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t1-02",
+      "tema": "Tema 1: Campos vectoriales, flujo, rotacional y divergencia",
+      "question": "Para $\\vec{F} = x^2\\vec{i} + y^2\\vec{j} + z\\vec{k}$, el flujo a través del rectángulo paralelo al plano $XY$ en $z = 2$, con $x \\in [0, 2]$ e $y \\in [1, 4]$, vale:",
+      "options": ["$12$", "$10$", "$6$", "$6000$"],
+      "correctIndex": 0,
+      "explanation": "Con $d\\vec{S} = dx\\,dy\\,\\vec{k}$, tenemos $\\vec{F}\\cdot d\\vec{S} = z\\,dx\\,dy = 2\\,dx\\,dy$. El área es $(2-0)(4-1) = 6$, luego $\\Phi = 2 \\cdot 6 = 12$.",
+      "difficulty": "media",
+      "source": "examen",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t1-03",
+      "tema": "Tema 1: Campos vectoriales, flujo, rotacional y divergencia",
+      "question": "¿Qué condición matemática define a un campo vectorial $\\vec{A}$ como solenoidal?",
+      "options": [
+        "$\\nabla \\cdot \\vec{A} = 0$",
+        "$\\nabla \\times \\vec{A} = \\vec{0}$",
+        "$\\vec{A} = -\\nabla V$",
+        "$\\oint \\vec{A}\\cdot d\\vec{r} = 0$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un campo es solenoidal cuando su divergencia es nula en todo punto ($\\nabla \\cdot \\vec{A} = 0$). Si su rotacional es nulo, es irrotacional/conservativo.",
+      "difficulty": "facil",
+      "source": "teoria"
+    },
+    {
+      "id": "fis-t3-01",
+      "tema": "Tema 3: Condensadores, capacidad y energía electrostática",
+      "question": "Si conectamos un condensador de $3\\,\\mu\\text{F}$ en serie con uno de $6\\,\\mu\\text{F}$, y esa rama en paralelo con otro de $2\\,\\mu\\text{F}$, la capacidad equivalente total es:",
+      "options": ["$4\\,\\mu\\text{F}$", "$2\\,\\mu\\text{F}$", "$11\\,\\mu\\text{F}$", "$4.5\\,\\mu\\text{F}$"],
+      "correctIndex": 0,
+      "explanation": "En serie: $C_s = \\frac{3 \\cdot 6}{3 + 6} = 2\\,\\mu\\text{F}$. En paralelo con el de $2\\,\\mu\\text{F}$: $C_{\\text{eq}} = 2 + 2 = 4\\,\\mu\\text{F}$.",
+      "difficulty": "facil",
+      "source": "examen",
+      "year": "2025-2026"
+    }
+  ]
+}

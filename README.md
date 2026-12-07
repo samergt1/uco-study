@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Rabanales Study Hub · Ingeniería Informática (EPSC - UCO)
 
-## Getting Started
+Plataforma de estudio estática / sin backend pesado diseñada para estudiantes del **Grado en Ingeniería Informática de la Universidad de Córdoba (Campus de Rabanales)** y lista para desplegar en **Vercel**.
 
-First, run the development server:
+## Qué incluye
+
+- **Inicio (`/`)**: Panel con cursos (1º a 4º), asignaturas reales de la EPSC, créditos ECTS, cuatrimestres y progreso local.
+- **Apuntes (`/apuntes`)**: Apuntes en Markdown + fórmulas LaTeX y visor/descarga automática de PDFs organizados por asignatura y tipo (`Temario`, `Exámenes`, `Ejercicios`, `Resúmenes`, `Prácticas`).
+- **Tests (`/tests`)**: Creador de tests configurable por temas, origen (`examen`, `teoria`, `boletin`, `practica`), dificultad, penalización UCO (`-0.25`, `-0.33`, `0`) y motor **anti-repetición** que prioriza preguntas no vistas.
+- **Ejercicios (`/ejercicios`)**: Problemas de exámenes, boletines y trazas de código con pistas progresivas, comprobación rápida y solución paso a paso.
+- **Editor / Subir (`/editor`)**: Editor visual para crear o modificar preguntas de test, ejercicios y apuntes Markdown con guardado instantáneo en navegador o exportación `.json` / `.md`.
+
+## Cómo añadir más contenido fácilmente
+
+1. **PDFs / Exámenes / Diapositivas**: suelta el archivo en:
+   `public/materiales/<curso>/<asignatura>/<tipo>/archivo.pdf`
+   (`tipo`: `temario`, `examenes`, `ejercicios`, `resumenes`, `practicas`).
+2. **Más preguntas de Test**: crea un archivo `.json` nuevo en:
+   `content/<curso>/<asignatura>/tests/nuevo-pack.json`
+3. **Más Ejercicios**: crea un archivo `.json` nuevo en:
+   `content/<curso>/<asignatura>/ejercicios/nuevo-pack.json`
+4. **Apuntes Markdown**: crea un `.md` en:
+   `content/<curso>/<asignatura>/apuntes/mi-apunte.md`
+
+## Desarrollo y Despliegue en Vercel
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+En **Vercel**: importa el repositorio de GitHub y selecciona `uco-study` como **Root Directory**. No requiere variables de entorno ni base de datos.

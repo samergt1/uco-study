@@ -1,0 +1,79 @@
+{
+  "questions": [
+    {
+      "id": "ip-t1-01",
+      "tema": "Tema 1: Variables, expresiones y estructuras de control",
+      "question": "¿Qué imprime por pantalla el siguiente fragmento en C?",
+      "code": "int a = 5, b = 2;\nprintf(\"%.1f\", (float)(a / b));",
+      "options": ["2.0", "2.5", "2", "Error de compilación"],
+      "correctIndex": 0,
+      "explanation": "Primero se evalúa `a / b` como división entera (`5 / 2 == 2`) y después el cast `(float)` lo convierte en `2.0`.",
+      "difficulty": "facil",
+      "source": "examen",
+      "year": "2024-2025"
+    },
+    {
+      "id": "ip-t1-02",
+      "tema": "Tema 1: Variables, expresiones y estructuras de control",
+      "question": "¿Cuántas veces se ejecuta el cuerpo de un bucle `do { ... } while (condicion);` si `condicion` es falsa desde el principio?",
+      "options": ["1 vez", "0 veces", "Infinitas veces", "Depende del compilador"],
+      "correctIndex": 0,
+      "explanation": "El bucle `do-while` evalúa la condición al final de cada iteración, garantizando al menos 1 ejecución.",
+      "difficulty": "facil",
+      "source": "teoria"
+    },
+    {
+      "id": "ip-t2-01",
+      "tema": "Tema 2: Funciones, paso por valor/referencia y recursividad",
+      "question": "¿Qué imprime el siguiente programa en C?",
+      "code": "void f(int x, int *y) {\n    x = x + 10;\n    *y = *y + 10;\n}\nint main(void) {\n    int a = 3, b = 4;\n    f(a, &b);\n    printf(\"%d %d\", a, b);\n    return 0;\n}",
+      "options": ["3 14", "13 14", "13 4", "3 4"],
+      "correctIndex": 0,
+      "explanation": "`a` se pasa por valor (no cambia en `main`), mientras que `b` se pasa por referencia mediante `&b` (cambia a `14`).",
+      "difficulty": "facil",
+      "source": "examen",
+      "year": "2024-2025"
+    },
+    {
+      "id": "ip-t3-01",
+      "tema": "Tema 3: Vectores, matrices y cadenas de caracteres",
+      "question": "¿Qué función estándar de `<string.h>` devuelve `0` cuando dos cadenas `s1` y `s2` son exactamente iguales?",
+      "options": ["`strcmp(s1, s2)`", "`strcpy(s1, s2)`", "`strlen(s1)`", "`strcat(s1, s2)`"],
+      "correctIndex": 0,
+      "explanation": "`strcmp` compara lexicográficamente dos cadenas y retorna `0` si son idénticas (ojo: en un `if`, `strcmp(s1, s2) == 0` significa iguales).",
+      "difficulty": "facil",
+      "source": "practica"
+    },
+    {
+      "id": "ip-t3-02",
+      "tema": "Tema 3: Vectores, matrices y cadenas de caracteres",
+      "question": "Si declaras `char s[5] = \"hola\";`, ¿qué hay en `s[4]`?",
+      "options": [
+        "El carácter nulo `'\\0'`",
+        "La letra `'a'`",
+        "Basura aleatoria",
+        "Desbordamiento de buffer"
+      ],
+      "correctIndex": 0,
+      "explanation": "La cadena `\"hola\"` tiene 4 letras más el terminador nulo `'\\0'` en el índice `4`, ocupando exactamente los 5 bytes.",
+      "difficulty": "facil",
+      "source": "boletin"
+    },
+    {
+      "id": "ip-t4-01",
+      "tema": "Tema 4: Estructuras (struct) y ficheros de texto",
+      "question": "Si `p` es un puntero a una estructura `Alumno *p`, ¿cómo se accede correctamente al campo `nota`?",
+      "options": [
+        "`p->nota` (o `(*p).nota`)",
+        "`p.nota`",
+        "`*p.nota`",
+        "`&p->nota`"
+      ],
+      "correctIndex": 0,
+      "explanation": "El operador flecha `->` desreferencia el puntero y accede al campo. `*p.nota` falla por precedencia porque `.` tiene mayor prioridad que `*`.",
+      "difficulty": "media",
+      "source": "examen",
+      "year": "2024-2025"
+    }
+  ]
+}

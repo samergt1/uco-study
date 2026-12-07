@@ -1,0 +1,133 @@
+{
+  "exercises": [
+    {
+      "id": "fis-feb26-ej1",
+      "tema": "Tema 1: Campos vectoriales, flujo, rotacional y divergencia",
+      "title": "Rotacional, divergencia y flujo (Examen Febrero 2026)",
+      "statement": "Determina si la función vectorial $\\vec{A} = xy\\,\\vec{i} + y^2\\,\\vec{j} - xz\\,\\vec{k}$ es conservativa, solenoidal o ninguna de las dos. Después calcula el flujo a través de un cubo de caras paralelas a los planos cartesianos en $x=0, x=2, y=0, y=2, z=0, z=2$ (lado $L = 2\\text{ cm} = 0.02\\text{ m}$).",
+      "type": "examen",
+      "difficulty": "media",
+      "year": "Febrero 2026",
+      "hints": [
+        "Calcula $\\nabla \\times \\vec{A}$ para comprobar si es irrotacional (conservativa) y $\\nabla \\cdot \\vec{A}$ para ver si es solenoidal.",
+        "Para el flujo cerrado de un cubo, usa el Teorema de la Divergencia: $\\Phi = \\iiint_V (\\nabla \\cdot \\vec{A})\\,dV$."
+      ],
+      "solution": "1. **Rotacional:**\n$$\\nabla \\times \\vec{A} = (0 - 0)\\vec{i} - (-z - 0)\\vec{j} + (0 - x)\\vec{k} = z\\vec{j} - x\\vec{k} \\neq \\vec{0}$$\nLuego **no es irrotacional** (no es conservativa).\n2. **Divergencia:**\n$$\\nabla \\cdot \\vec{A} = \\frac{\\partial(xy)}{\\partial x} + \\frac{\\partial(y^2)}{\\partial y} + \\frac{\\partial(-xz)}{\\partial z} = y + 2y - x = 3y - x \\neq 0$$\nLuego **no es solenoidal**.\n3. **Flujo (Teorema de Gauss):**\n$$\\Phi = \\int_0^L \\int_0^L \\int_0^L (3y - x)\\,dx\\,dy\\,dz = L^3 \\left(\\frac{3L}{2} - \\frac{L}{2}\\right) = L^4$$\nSi las coordenadas del cubo están en metros ($L=2\\text{ m}$): $\\Phi = 2^4 = 16$. Si el lado es $L = 0.02\\text{ m}$: $\\Phi = (0.02)^4 = 1.6 \\times 10^{-7}$."
+    },
+    {
+      "id": "fis-feb26-ej2",
+      "tema": "Tema 2: Electrostática, Ley de Gauss, potencial y dipolos",
+      "title": "Esfera cargada: campo interior, exterior y potencial (Examen Febrero 2026)",
+      "statement": "El centro de una esfera de radio $R = 7\\text{ cm}$ se encuentra en el origen con densidad volumétrica de carga $\\rho = 0.018\\text{ C/m}^3$. Calcula:\n- a) Campo electrostático a $5\\text{ cm}$ y a $10\\text{ cm}$ del centro.\n- b) Potencial a $6\\text{ cm}$ de la superficie de la esfera.",
+      "type": "examen",
+      "difficulty": "media",
+      "year": "Febrero 2026",
+      "hints": [
+        "Carga total: $Q = \\rho \\cdot \\frac{4}{3}\\pi R^3$ con $R = 0.07\\text{ m}$.",
+        "Para $r = 10\\text{ cm} > R$, la esfera actúa como una carga puntual $Q$ en el centro. A $6\\text{ cm}$ de la superficie, la distancia al centro es $r = 7 + 6 = 13\\text{ cm}$."
+      ],
+      "solution": "1. **Carga total:**\n$$Q = 0.018 \\cdot \\frac{4}{3}\\pi (0.07)^3 \\approx 2.586 \\times 10^{-5}\\text{ C}$$\n2. **A $r = 5\\text{ cm} = 0.05\\text{ m}$ (interior):**\n   - Con distribución volumétrica uniforme $\\rho$: $E = \\frac{\\rho r}{3\\varepsilon_0} = \\frac{0.018 \\cdot 0.05}{3 \\cdot 8.854\\times 10^{-12}} \\approx 3.39 \\times 10^7\\text{ N/C}$.\n   - *(Nota: si el enunciado asume conductor metálico en equilibrio, $E_{\\text{int}} = 0$).* \n3. **A $r = 10\\text{ cm} = 0.10\\text{ m}$ (exterior):**\n$$E = \\frac{kQ}{r^2} = \\frac{8.988\\times 10^9 \\cdot 2.586\\times 10^{-5}}{0.10^2} \\approx 2.32 \\times 10^7\\text{ N/C}$$\n4. **Potencial a $6\\text{ cm}$ de la superficie ($r = 0.13\\text{ m}$):**\n$$V = \\frac{kQ}{0.13} \\approx 1.79 \\times 10^6\\text{ V}$$"
+    },
+    {
+      "id": "fis-feb26-ej3",
+      "tema": "Tema 3: Condensadores, capacidad y energía electrostática",
+      "title": "Asociación mixta de condensadores a 1000 V (Examen Febrero 2026)",
+      "statement": "Entre los extremos de la asociación hay $1000\\text{ V}$. En paralelo con la entrada hay un condensador de $40\\,\\mu\\text{F}$, y en la otra rama aparecen en serie: un condensador de $30\\,\\mu\\text{F}$, un bloque paralelo de dos condensadores de $15\\,\\mu\\text{F}$ cada uno, y otro condensador de $30\\,\\mu\\text{F}$. Determina la capacidad equivalente, el potencial y la carga de cada condensador.",
+      "type": "examen",
+      "difficulty": "media",
+      "year": "Febrero 2026",
+      "hints": [
+        "Primero reduce los dos condensadores de $15\\,\\mu\\text{F}$ en paralelo: $15 + 15 = 30\\,\\mu\\text{F}$.",
+        "Luego suma en serie $30\\,\\mu\\text{F}$, $30\\,\\mu\\text{F}$ y $30\\,\\mu\\text{F}$."
+      ],
+      "quickAnswer": "50uF",
+      "solution": "1. **Capacidad equivalente:**\n   - Paralelo derecha: $C_p = 15 + 15 = 30\\,\\mu\\text{F}$.\n   - Rama serie: $\\frac{1}{C_s} = \\frac{1}{30} + \\frac{1}{30} + \\frac{1}{30} = \\frac{3}{30} \\implies C_s = 10\\,\\mu\\text{F}$.\n   - Total en paralelo con $40\\,\\mu\\text{F}$: **$C_{\\text{eq}} = 40 + 10 = 50\\,\\mu\\text{F}$**.\n2. **Cargas y voltajes:**\n   - Condensador $40\\,\\mu\\text{F}$: $V = 1000\\text{ V}$, $Q = 40\\,\\text{mC}$.\n   - Carga de la rama serie: $Q_s = 10\\,\\mu\\text{F} \\cdot 1000\\text{ V} = 10\\,\\text{mC}$.\n   - Cada condensador de $30\\,\\mu\\text{F}$: $Q = 10\\,\\text{mC}$, $V = \\frac{10}{30}\\cdot 1000 = 333.33\\text{ V}$.\n   - Cada condensador de $15\\,\\mu\\text{F}$: $V = 333.33\\text{ V}$, $Q = 5\\,\\text{mC}$."
+    },
+    {
+      "id": "fis-img1-ej2",
+      "tema": "Tema 2: Electrostática, Ley de Gauss, potencial y dipolos",
+      "title": "Dos láminas infinitas conductoras paralelas",
+      "statement": "Dos láminas infinitas paralelas al plano $YZ$ están situadas en $x = 3\\text{ m}$ ($\\sigma_1 = +5\\text{ nC/m}^2$) y en $x = 7\\text{ m}$ ($\\sigma_2 = -5\\text{ nC/m}^2$). Deduce el campo eléctrico y la diferencia de potencial a la izquierda, entre las láminas y a la derecha.",
+      "type": "examen",
+      "difficulty": "media",
+      "year": "Examen EPSC",
+      "hints": [
+        "Cada plano infinito genera un campo uniforme de módulo $E_1 = \\frac{|\\sigma|}{2\\varepsilon_0}$ perpendicular al plano.",
+        "En las zonas exteriores ($x < 3$ y $x > 7$) los campos de ambas láminas tienen sentidos opuestos."
+      ],
+      "solution": "Cada lámina produce $E_i = \\frac{5 \\times 10^{-9}}{2 \\cdot 8.854 \\times 10^{-12}} \\approx 282.36\\text{ N/C}$.\n- **$x < 3\\text{ m}$:** $\\vec{E}_1$ apunta hacia $-\\vec{i}$ y $\\vec{E}_2$ hacia $+\\vec{i} \\implies \\vec{E} = \\vec{0}$, luego $V(x) = \\text{cte}$.\n- **$3 < x < 7\\text{ m}$:** ambos apuntan hacia $+\\vec{i} \\implies \\vec{E} = \\frac{\\sigma}{\\varepsilon_0}\\vec{i} \\approx 564.7\\,\\vec{i}\\text{ N/C}$.\n- **$x > 7\\text{ m}$:** se anulan $\\implies \\vec{E} = \\vec{0}$.\n- **Diferencia de potencial entre láminas:** $\\Delta V = E \\cdot d = 564.7 \\cdot (7 - 3) \\approx 2258.9\\text{ V}$."
+    },
+    {
+      "id": "fis-img1-ej3",
+      "tema": "Tema 3: Condensadores, capacidad y energía electrostática",
+      "title": "Condensadores mixtos (3 µF, 6 µF y 2 µF) a 12 V",
+      "statement": "Determina la capacidad equivalente de $3\\,\\mu\\text{F}$ y $6\\,\\mu\\text{F}$ en serie conectados en paralelo con $2\\,\\mu\\text{F}$. Si el conjunto se conecta a $12\\text{ V}$, calcula voltaje, carga y energía en cada condensador.",
+      "type": "examen",
+      "difficulty": "facil",
+      "year": "Examen EPSC",
+      "hints": [
+        "Serie de $3\\,\\mu\\text{F}$ y $6\\,\\mu\\text{F}$ da $2\\,\\mu\\text{F}$.",
+        "En serie la carga $Q$ es la misma; en paralelo el voltaje $V$ es el mismo."
+      ],
+      "quickAnswer": "4uF",
+      "solution": "1. $C_s = \\frac{3\\cdot 6}{3+6} = 2\\,\\mu\\text{F}$; $C_{\\text{eq}} = 2 + 2 = 4\\,\\mu\\text{F}$.\n2. **Condensador $2\\,\\mu\\text{F}$ (abajo):** $V = 12\\text{ V}$, $Q = 24\\,\\mu\\text{C}$, $U = \\frac{1}{2}CV^2 = 144\\,\\mu\\text{J}$.\n3. **Rama superior:** $Q = 24\\,\\mu\\text{C}$ para ambos.\n   - $3\\,\\mu\\text{F}$: $V = 24/3 = 8\\text{ V}$, $U = \\frac{1}{2}(3)(8^2) = 96\\,\\mu\\text{J}$.\n   - $6\\,\\mu\\text{F}$: $V = 24/6 = 4\\text{ V}$, $U = \\frac{1}{2}(6)(4^2) = 48\\,\\mu\\text{J}$."
+    },
+    {
+      "id": "fis-img2-ej5",
+      "tema": "Tema 5: Magnetismo, inducción electromagnética y autoinducción",
+      "title": "F.e.m. autoinducida en una bobina (L = 0.1 H)",
+      "statement": "La intensidad por una bobina de autoinducción $L = 0.1\\text{ H}$ varía según $I(t) = 2t^2 - 3t + t^3$ (A). Calcula:\n- a) La f.e.m. inducida en $t = 0\\text{ s}$ y $t = 4\\text{ s}$.\n- b) El instante $t > 0$ en que la f.e.m. inducida es nula.",
+      "type": "examen",
+      "difficulty": "facil",
+      "year": "Examen EPSC",
+      "hints": [
+        "Usa $\\varepsilon(t) = -L\\frac{dI}{dt}$.",
+        "Para el apartado b), resuelve $3t^2 + 4t - 3 = 0$."
+      ],
+      "solution": "1. $\\frac{dI}{dt} = 4t - 3 + 3t^2$, luego $\\varepsilon(t) = -0.1(3t^2 + 4t - 3)$.\n2. **Apartado a):**\n   - En $t = 0\\text{ s}$: $\\varepsilon(0) = -0.1(-3) = +0.3\\text{ V}$.\n   - En $t = 4\\text{ s}$: $\\varepsilon(4) = -0.1(48 + 16 - 3) = -6.1\\text{ V}$.\n3. **Apartado b):** $\\varepsilon(t) = 0 \\implies 3t^2 + 4t - 3 = 0 \\implies t = \\frac{-4 + \\sqrt{16 + 36}}{6} \\approx 0.535\\text{ s}$."
+    },
+    {
+      "id": "fis-img3-ej4",
+      "tema": "Tema 5: Magnetismo, inducción electromagnética y autoinducción",
+      "title": "Espira giratoria en campo magnético uniforme",
+      "statement": "Una espira circular de radio $10\\text{ cm}$ gira a $f = 20\\text{ Hz}$ en un campo uniforme $B = 0.4\\text{ T}$, siendo perpendicular al campo en $t = 0$.\n- a) Expresión del flujo $\\Phi(t)$ y f.e.m. máxima $\\varepsilon_{\\max}$.\n- b) Efecto si se duplica el radio o si se duplica la frecuencia.\n- c) Intensidad si $R = 10\\,\\Omega$.",
+      "type": "examen",
+      "difficulty": "media",
+      "year": "Examen EPSC",
+      "hints": [
+        "$S = \\pi r^2 = 0.01\\pi\\text{ m}^2$ y $\\omega = 2\\pi f = 40\\pi\\text{ rad/s}$.",
+        "$\\Phi(t) = B S \\cos(\\omega t)$ y $\\varepsilon(t) = -\\frac{d\\Phi}{dt} = B S \\omega \\sin(\\omega t)$."
+      ],
+      "solution": "1. **Flujo y f.e.m. máxima:**\n   - $\\Phi_{\\max} = B S = 0.4 \\cdot \\pi (0.1)^2 = 0.004\\pi \\approx 0.0126\\text{ Wb} \\implies \\Phi(t) = 0.004\\pi\\cos(40\\pi t)\\text{ Wb}$.\n   - $\\varepsilon_{\\max} = B S \\omega = 0.004\\pi \\cdot 40\\pi = 0.16\\pi^2 \\approx 1.58\\text{ V}$.\n2. **Cambios:**\n   - b1) Si se duplica $r$, $S$ se multiplica por $4$: tanto $\\Phi_{\\max}$ como $\\varepsilon_{\\max}$ se multiplican por **$4$**.\n   - b2) Si se duplica $f$, $\\Phi_{\\max}$ **no varía** y $\\varepsilon_{\\max}$ se multiplica por **$2$**.\n3. **Intensidad:** $I(t) = \\frac{\\varepsilon(t)}{10} \\approx 0.158\\sin(40\\pi t)\\text{ A}$ ($I_{\\max} \\approx 0.158\\text{ A}$)."
+    },
+    {
+      "id": "fis-img3-ej5",
+      "tema": "Tema 4: Corriente continua, mallas, Thévenin/Norton y circuitos RC",
+      "title": "Equivalente de Thévenin entre A y B (Figura 3)",
+      "statement": "Calcula la tensión $V_{\\text{th}}$ y la resistencia $R_{\\text{th}}$ entre los terminales A y B de un circuito formado por tres ramas en paralelo conectadas entre el nodo A y el nodo B: rama izquierda ($28\\text{ V}$ en serie con $R_1 = 4\\,\\Omega$), rama central ($R_2 = 2\\,\\Omega$) y rama derecha ($7\\text{ V}$ en serie con $R_3 = 1\\,\\Omega$), con los polos positivos hacia A.",
+      "type": "examen",
+      "difficulty": "media",
+      "year": "Examen EPSC",
+      "hints": [
+        "Con A-B en circuito abierto, aplica análisis de nodos en A: $\\frac{V_A - 28}{4} + \\frac{V_A}{2} + \\frac{V_A - 7}{1} = 0$.",
+        "Para $R_{\\text{th}}$, pasiva (cortocircuita) las fuentes de $28\\text{ V}$ y $7\\text{ V}$: quedan $R_1, R_2, R_3$ en paralelo."
+      ],
+      "quickAnswer": "8V",
+      "solution": "1. **Tensión de Thévenin ($V_{\\text{th}} = V_A$):**\n$$\\frac{V_A - 28}{4} + \\frac{V_A}{2} + \\frac{V_A - 7}{1} = 0 \\implies V_A\\left(\\frac{1}{4}+\\frac{1}{2}+1\\right) = 7 + 7 = 14$$\n$$\\frac{7}{4}V_A = 14 \\implies V_{\\text{th}} = 8\\text{ V}$$\n2. **Resistencia de Thévenin ($R_{\\text{th}}$):** cortocircuitando ambas fuentes:\n$$\\frac{1}{R_{\\text{th}}} = \\frac{1}{4} + \\frac{1}{2} + 1 = \\frac{7}{4} \\implies R_{\\text{th}} = \\frac{4}{7}\\,\\Omega \\approx 0.571\\,\\Omega$$"
+    },
+    {
+      "id": "fis-practica-rc",
+      "tema": "Tema 4: Corriente continua, mallas, Thévenin/Norton y circuitos RC",
+      "title": "Circuito RC de carga (R = 200 kΩ, C = 4 µF, V = 12 V)",
+      "statement": "Un condensador de $C = 4\\,\\mu\\text{F}$ inicialmente descargado se conecta en serie con $R = 200\\text{ k}\\Omega$ y una batería ideal de $12\\text{ V}$. Calcula:\n- a) Constante de tiempo $\\tau$.\n- b) $Q(t)$.\n- c) Carga e intensidad en $t = \\tau$.\n- d) Tiempo para alcanzar el $90\\%$ de la carga máxima.",
+      "type": "boletin",
+      "difficulty": "facil",
+      "hints": [
+        "$\\tau = R \\cdot C$ y $Q_{\\max} = C \\cdot V$.",
+        "Para el 90%, resuelve $1 - e^{-t/\\tau} = 0.90 \\implies t = -\\tau\\ln(0.10)$."
+      ],
+      "quickAnswer": "0.8s",
+      "solution": "1. **Constante de tiempo:** $\\tau = R C = 200\\times 10^3 \\cdot 4\\times 10^{-6} = 0.8\\text{ s}$.\n2. **Carga $Q(t)$:** $Q_{\\max} = C V = 48\\,\\mu\\text{C} \\implies Q(t) = 48(1 - e^{-t/0.8})\\,\\mu\\text{C}$.\n3. **En $t = \\tau = 0.8\\text{ s}$:**\n   - $Q(\\tau) = 48(1 - e^{-1}) \\approx 30.34\\,\\mu\\text{C}$.\n   - $I(\\tau) = \\frac{V}{R}e^{-1} = 60\\,\\mu\\text{A} \\cdot e^{-1} \\approx 22.07\\,\\mu\\text{A}$.\n4. **Tiempo al $90\\%$:** $t = \\tau \\ln(10) = 0.8 \\cdot 2.3026 \\approx 1.84\\text{ s}$."
+    }
+  ]
+}
