@@ -2,14 +2,13 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { BookOpen, CheckSquare, Cpu, FileEdit, Home, PenTool } from 'lucide-react';
+import { BookOpen, CheckSquare, Cpu, Home, PenTool } from 'lucide-react';
 
 const NAV_ITEMS = [
-  { href: '/', label: 'Inicio', icon: Home },
+  { href: '/tests', label: 'Tests', icon: CheckSquare, priority: true },
   { href: '/apuntes', label: 'Apuntes', icon: BookOpen },
-  { href: '/tests', label: 'Tests', icon: CheckSquare },
   { href: '/ejercicios', label: 'Ejercicios', icon: PenTool },
-  { href: '/editor', label: 'Editar / Subir', icon: FileEdit },
+  { href: '/', label: 'Inicio', icon: Home, disabled: true },
 ];
 
 export function Navbar() {
@@ -23,38 +22,38 @@ export function Navbar() {
             <Cpu className="w-5 h-5" />
           </div>
           <div className="leading-tight">
-            <span className="font-bold text-slate-900 tracking-tight block text-sm sm:text-base">
-              Rabanales Hub
-            </span>
-            <span className="text-[11px] text-emerald-700 font-medium block">
-              Ing. Informática · EPSC UCO
-            </span>
+            <span className="font-semibold text-slate-800">Rabanales Study</span>
+            <span className="text-xs text-slate-500">Hub</span>
           </div>
         </Link>
 
-        <nav className="flex items-center gap-1 sm:gap-1.5 overflow-x-auto">
+        <div className="hidden flex items-center gap-4 md:block">
           {NAV_ITEMS.map((item) => {
-            const Icon = item.icon;
-            const active =
-              item.href === '/'
-                ? pathname === '/'
-                : pathname === item.href || pathname.startsWith(`${item.href}/`);
+            // Always show Tests, but hide editor and disabled items
+            if (item.href === '/editor') return null;
+            if (item.href === '/' && !item.priority) return null;
+            if (item.disabled) return null;
+
+            const isActive = pathname === item.href;
+            const isTests = item.href === '/tests';
+
             return (
               <Link
                 key={item.href}
                 href={item.href}
-                className={`flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium transition-colors whitespace-nowrap ${
-                  active
-                    ? 'bg-emerald-50 text-emerald-800 border border-emerald-200'
-                    : 'text-slate-600 hover:text-slate-900 hover:bg-slate-100'
-                }`}
+                className={`
+                  group relative rounded-md px-3 py-2 text-sm font-medium transition-colors ${isActive
+                    ? 'bg-emerald-600 text-white'
+                    : 'text-slate-600 hover:bg-slate-100 hover:text-slate-800'}
+                  ${isTests && isActive ? 'border-b-2 border-emerald-500' : ''}
+                `}
               >
-                <Icon className="w-4 h-4 shrink-0" />
-                <span>{item.label}</span>
+                <item.icon className="w-4 h-4 shrink-0" />
+                <span className="ml-1">{item.label}</span>
               </Link>
             );
           })}
-        </nav>
+        </div>
       </div>
     </header>
   );
