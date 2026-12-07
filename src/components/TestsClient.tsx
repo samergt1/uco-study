@@ -6,6 +6,7 @@ import { useSearchParams } from 'next/navigation';
 import {
   AlertCircle,
   ArrowRight,
+  BookOpen,
   CheckCircle2,
   Edit3,
   Flag,
@@ -368,40 +369,55 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
 
       return (
         <div className="space-y-6">
-          <div className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-xs">
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-              <div className="space-y-1">
+          <div className="relative overflow-hidden rounded-3xl border border-slate-200 bg-white p-6 sm:p-8 shadow-xl shadow-slate-200/50">
+            <div className="pointer-events-none absolute -right-10 -top-10 h-40 w-40 rounded-full bg-emerald-100/60 blur-2xl" />
+            <div className="relative flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div className="space-y-2">
                 <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-emerald-700">
                   <Trophy className="w-4 h-4" /> Resultado del Test · {currentSubject.name}
                 </span>
-                <h1 className="text-3xl font-bold text-slate-900">
-                  Nota: {scoreOver10.toFixed(2)} / 10
+                <h1 className="text-4xl font-extrabold tracking-tight text-slate-900">
+                  {scoreOver10.toFixed(2)}
+                  <span className="text-lg font-semibold text-slate-400"> / 10</span>
                 </h1>
-                <p className="text-sm text-slate-600">
-                  {correct} aciertos · {wrong} fallos · {blank} en blanco · {minutes}m {String(seconds).padStart(2, '0')}s
-                  {penalty > 0 ? ` (penalización -${penalty} por fallo)` : ' (sin penalización)'}
+                <div className="flex flex-wrap gap-1.5 pt-1">
+                  <span className="inline-flex items-center gap-1 rounded-lg bg-emerald-50 px-2.5 py-1 text-xs font-semibold text-emerald-700 ring-1 ring-emerald-100">
+                    <CheckCircle2 className="w-3.5 h-3.5" /> {correct} aciertos
+                  </span>
+                  <span className="inline-flex items-center gap-1 rounded-lg bg-rose-50 px-2.5 py-1 text-xs font-semibold text-rose-700 ring-1 ring-rose-100">
+                    <XCircle className="w-3.5 h-3.5" /> {wrong} fallos
+                  </span>
+                  <span className="inline-flex items-center gap-1 rounded-lg bg-slate-100 px-2.5 py-1 text-xs font-semibold text-slate-600">
+                    {blank} en blanco
+                  </span>
+                  <span className="inline-flex items-center gap-1 rounded-lg bg-slate-100 px-2.5 py-1 text-xs font-semibold text-slate-600 font-mono">
+                    {minutes}m {String(seconds).padStart(2, '0')}s
+                  </span>
+                </div>
+                <p className="text-xs text-slate-500">
+                  {penalty > 0 ? `Penalización aplicada: −${penalty} por fallo` : 'Sin penalización por fallo'}
                 </p>
               </div>
-              <div className="flex flex-wrap gap-2">
+              <div className="flex flex-wrap gap-2 sm:flex-col sm:items-stretch">
                 {wrong > 0 && (
                   <button
                     onClick={handleRepeatWrong}
-                    className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-white text-sm font-semibold cursor-pointer"
+                    className="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-white text-sm font-semibold cursor-pointer transition-colors"
                   >
                     <RotateCcw className="w-4 h-4" />
-                    Repetir solo las falladas ({wrong})
+                    Repetir falladas ({wrong})
                   </button>
                 )}
                 <button
                   onClick={handleStartQuiz}
-                  className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold cursor-pointer"
+                  className="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white text-sm font-semibold cursor-pointer transition-colors shadow-sm"
                 >
                   <Shuffle className="w-4 h-4" />
-                  Nuevo test (sin repetir)
+                  Nuevo test
                 </button>
                 <button
                   onClick={() => setActiveQuiz(null)}
-                  className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-slate-700 text-sm font-medium cursor-pointer"
+                  className="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-slate-700 text-sm font-medium cursor-pointer transition-colors"
                 >
                   Cambiar filtros / temas
                 </button>
@@ -714,28 +730,36 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
 
   // Configurator View
   return (
-    <div className="space-y-6">
-      <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
-        <div>
-          <h1 className="text-2xl font-bold text-slate-900">
-            Tests Personalizables (Sin Repetición)
-          </h1>
-          <p className="text-sm text-slate-600">
-            Elige exactamente qué temas, dificultad y tipo de preguntas quieres practicar. La web prioriza las que aún no has visto.
-          </p>
+    <div className="space-y-6 animate-rise">
+      <div className="relative overflow-hidden rounded-3xl border border-emerald-200/70 bg-gradient-to-br from-emerald-600 via-teal-700 to-slate-900 p-6 sm:p-8 text-white shadow-xl shadow-emerald-900/10">
+        <div className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full bg-white/10 blur-2xl" />
+        <div className="pointer-events-none absolute -bottom-20 -left-10 h-56 w-56 rounded-full bg-emerald-400/20 blur-3xl" />
+        <div className="relative flex flex-col md:flex-row md:items-center justify-between gap-5">
+          <div className="space-y-2 max-w-2xl">
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-emerald-50 ring-1 ring-white/20">
+              <Sparkles className="w-3.5 h-3.5" /> Modo estudio inteligente
+            </span>
+            <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight">
+              Tests Personalizables · Sin repetición
+            </h1>
+            <p className="text-sm sm:text-[15px] leading-relaxed text-emerald-50/90">
+              Elige asignatura, temas, dificultad y tipo de preguntas. La web prioriza automáticamente
+              las que todavía no has visto para que aproveches cada minuto.
+            </p>
+          </div>
+          <Link
+            href="/apuntes"
+            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/95 text-emerald-800 text-sm font-bold shadow-sm hover:bg-white self-start transition-colors"
+          >
+            <BookOpen className="w-4 h-4" />
+            Ver apuntes
+          </Link>
         </div>
-        <Link
-          href={`/editor?tab=test&subject=${currentSubject?.id ?? ''}`}
-          className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-medium self-start"
-        >
-          <Edit3 className="w-4 h-4" />
-          Editar o añadir preguntas
-        </Link>
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
         {/* Left: Subject & Topic Selection */}
-        <div className="lg:col-span-2 rounded-2xl border border-slate-200 bg-white p-5 sm:p-6 space-y-5 shadow-xs">
+        <div className="lg:col-span-2 rounded-2xl border border-slate-200/80 bg-white p-5 sm:p-6 space-y-6 shadow-sm shadow-slate-200/50">
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
               <label className="block text-xs font-semibold text-slate-500 uppercase mb-1">
@@ -811,17 +835,26 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
                 return (
                   <label
                     key={tema}
-                    className={`flex items-start gap-2.5 p-3 rounded-xl border text-sm cursor-pointer transition-colors ${
+                    className={`group flex items-start gap-3 p-3.5 rounded-xl border text-sm cursor-pointer transition-all ${
                       checked
-                        ? 'border-emerald-300 bg-emerald-50/60 text-slate-900'
-                        : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
+                        ? 'border-emerald-300 bg-emerald-50/70 text-slate-900 shadow-sm shadow-emerald-100'
+                        : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50 hover:border-slate-300'
                     }`}
                   >
+                    <span
+                      className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-md border transition-colors ${
+                        checked
+                          ? 'border-emerald-600 bg-emerald-600 text-white'
+                          : 'border-slate-300 bg-white text-transparent group-hover:border-emerald-400'
+                      }`}
+                    >
+                      <CheckCircle2 className="w-3.5 h-3.5" />
+                    </span>
                     <input
                       type="checkbox"
                       checked={checked}
                       onChange={() => handleToggleTema(tema)}
-                      className="mt-0.5 accent-emerald-600"
+                      className="sr-only"
                     />
                     <div className="flex-1 leading-snug">
                       <span className="font-medium block">{tema}</span>
@@ -873,15 +906,17 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
         </div>
 
         {/* Right: Anti-Repeat & Launch */}
-        <div className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6 space-y-5 shadow-xs flex flex-col justify-between">
+        <div className="rounded-2xl border border-slate-200/80 bg-white p-5 sm:p-6 space-y-5 shadow-sm shadow-slate-200/50 flex flex-col justify-between">
           <div className="space-y-4">
             <h2 className="font-bold text-slate-900 flex items-center gap-2">
-              <SlidersHorizontal className="w-4 h-4 text-emerald-600" />
+              <span className="inline-flex h-7 w-7 items-center justify-center rounded-lg bg-emerald-50 text-emerald-600 ring-1 ring-emerald-100">
+                <SlidersHorizontal className="w-4 h-4" />
+              </span>
               Opciones del Test
             </h2>
 
             {/* Pool coverage */}
-            <div className="rounded-xl bg-slate-50 border border-slate-200 p-3.5 space-y-1.5 text-xs">
+            <div className="rounded-xl bg-gradient-to-br from-slate-50 to-white border border-slate-200 p-4 space-y-2 text-xs">
               <div className="flex justify-between">
                 <span className="text-slate-600">Preguntas con estos filtros:</span>
                 <strong className="text-slate-900">{matchingPool.length}</strong>
@@ -1013,9 +1048,9 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
                   (repeatStrategy === 'unseen' && unseenInPool.length === 0) ||
                   (repeatStrategy === 'wrong' && wrongInPool.length === 0)
                 }
-                className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 disabled:opacity-50 text-white font-semibold text-sm shadow-xs cursor-pointer transition-colors"
+                className="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 disabled:opacity-50 disabled:cursor-not-allowed text-white font-bold text-sm shadow-lg shadow-emerald-600/25 cursor-pointer transition-all hover:-translate-y-0.5 active:translate-y-0"
               >
-                <Play className="w-4 h-4" />
+                <Play className="w-4 h-4 fill-white" />
                 Empezar Test
               </button>
             )}

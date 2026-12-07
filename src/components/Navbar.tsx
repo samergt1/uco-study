@@ -2,58 +2,57 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { BookOpen, CheckSquare, Cpu, Home, PenTool } from 'lucide-react';
+import { BookOpen, CheckSquare, Cpu, PenTool } from 'lucide-react';
 
 const NAV_ITEMS = [
-  { href: '/tests', label: 'Tests', icon: CheckSquare, priority: true },
+  { href: '/tests', label: 'Tests', icon: CheckSquare, primary: true },
   { href: '/apuntes', label: 'Apuntes', icon: BookOpen },
   { href: '/ejercicios', label: 'Ejercicios', icon: PenTool },
-  { href: '/', label: 'Inicio', icon: Home, disabled: true },
 ];
 
 export function Navbar() {
   const pathname = usePathname();
 
   return (
-    <header className="sticky top-0 z-40 border-b border-slate-200 bg-white/90 backdrop-blur-md">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
-        <Link href="/" className="flex items-center gap-2.5 shrink-0">
-          <div className="w-9 h-9 rounded-xl bg-emerald-600 text-white flex items-center justify-center shadow-sm">
+    <header className="sticky top-0 z-40 border-b border-slate-200/70 bg-white/80 backdrop-blur-xl supports-[backdrop-filter]:bg-white/70">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+        <Link href="/tests" className="group flex items-center gap-3 shrink-0">
+          <div className="relative w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-700 text-white flex items-center justify-center shadow-md shadow-emerald-600/20 ring-1 ring-white/30 transition-transform group-hover:scale-105">
             <Cpu className="w-5 h-5" />
           </div>
           <div className="leading-tight">
-            <span className="font-semibold text-slate-800">Rabanales Study</span>
-            <span className="text-xs text-slate-500">Hub</span>
+            <span className="block text-[15px] font-extrabold tracking-tight text-slate-900">
+              Rabanales Study
+            </span>
+            <span className="block text-[11px] font-medium text-emerald-700/80">
+              Ingeniería Informática · UCO
+            </span>
           </div>
         </Link>
 
-        <div className="hidden flex items-center gap-4 md:block">
+        <nav className="flex items-center gap-1 sm:gap-1.5 rounded-full border border-slate-200/80 bg-slate-50/70 p-1">
           {NAV_ITEMS.map((item) => {
-            // Always show Tests, but hide editor and disabled items
-            if (item.href === '/editor') return null;
-            if (item.href === '/' && !item.priority) return null;
-            if (item.disabled) return null;
-
-            const isActive = pathname === item.href;
-            const isTests = item.href === '/tests';
-
+            const isActive = pathname === item.href || pathname.startsWith(item.href + '/');
+            const Icon = item.icon;
             return (
               <Link
                 key={item.href}
                 href={item.href}
-                className={`
-                  group relative rounded-md px-3 py-2 text-sm font-medium transition-colors ${isActive
-                    ? 'bg-emerald-600 text-white'
-                    : 'text-slate-600 hover:bg-slate-100 hover:text-slate-800'}
-                  ${isTests && isActive ? 'border-b-2 border-emerald-500' : ''}
-                `}
+                aria-current={isActive ? 'page' : undefined}
+                className={`inline-flex items-center gap-1.5 rounded-full px-3 sm:px-4 py-2 text-sm font-semibold transition-all ${
+                  isActive
+                    ? item.primary
+                      ? 'bg-gradient-to-br from-emerald-500 to-teal-600 text-white shadow-sm shadow-emerald-600/30'
+                      : 'bg-white text-slate-900 shadow-sm ring-1 ring-slate-200'
+                    : 'text-slate-600 hover:text-slate-900 hover:bg-white/80'
+                }`}
               >
-                <item.icon className="w-4 h-4 shrink-0" />
-                <span className="ml-1">{item.label}</span>
+                <Icon className="w-4 h-4" />
+                <span className="hidden sm:inline">{item.label}</span>
               </Link>
             );
           })}
-        </div>
+        </nav>
       </div>
     </header>
   );
