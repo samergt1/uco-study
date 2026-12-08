@@ -19,8 +19,8 @@
           "category": "FB",
           "description": "Derivación e integración de funciones de una y varias variables, ecuaciones diferenciales ordinarias y métodos numéricos de aproximación.",
           "accentColor": "emerald",
-          "testTrust": "partial",
-          "testNote": "147 preguntas creadas a partir de las diapositivas y las relaciones de ejercicios reales de la asignatura (temas 1–6). Sirven para practicar todo el temario, pero no están contrastadas con un examen oficial: úsalas como entrenamiento, no como verdad absoluta.",
+          "testTrust": "current",
+          "testNote": "Se ha cogido el temario actual (temas 1–6) y los ejercicios actuales de este año: 99 ejercicios resueltos y los apuntes en PDF. Para Cálculo, prioriza los apuntes y los ejercicios; los test son un complemento para autoevaluarte.",
           "temas": [
             "Tema 1: Derivación de funciones de una variable",
             "Tema 2: Integración de funciones de una variable",

@@ -61,6 +61,14 @@ const TRUST_META: Record<
     banner: 'bg-emerald-50/80 border-emerald-200 text-emerald-900',
     iconColor: 'text-emerald-600',
   },
+  current: {
+    label: 'Temario actual y ejercicios de este año',
+    tag: '📘 temario y ejercicios actuales',
+    icon: BookOpen,
+    badge: 'bg-sky-50 text-sky-700 border-sky-200',
+    banner: 'bg-sky-50/80 border-sky-200 text-sky-900',
+    iconColor: 'text-sky-600',
+  },
   partial: {
     label: 'Parcial · sin contrastar con examen oficial',
     tag: '○ parcial',
@@ -852,6 +860,16 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
                 </p>
                 {currentSubject.testNote && (
                   <p className="text-xs leading-snug opacity-90">{currentSubject.testNote}</p>
+                )}
+                {currentSubject.id === 'calculo' && (
+                  <p className="flex flex-wrap items-center gap-x-3 gap-y-1 pt-1 text-xs font-semibold">
+                    <Link href="/apuntes?subject=calculo&type=temario" className="underline underline-offset-2">
+                      Ver apuntes en PDF
+                    </Link>
+                    <Link href="/ejercicios?subject=calculo" className="underline underline-offset-2">
+                      Ejercicios resueltos
+                    </Link>
+                  </p>
                 )}
               </div>
             </div>

@@ -7,7 +7,7 @@ export type ExerciseType = 'examen' | 'boletin' | 'codigo' | 'desarrollo';
 export type Difficulty = 'facil' | 'media' | 'dificil';
 
 /** Fiabilidad de las preguntas de test de una asignatura. */
-export type TestTrust = 'verified' | 'partial' | 'sparse';
+export type TestTrust = 'verified' | 'current' | 'partial' | 'sparse';
 
 export interface SubjectInfo {
   id: string;

@@ -1,0 +1,305 @@
+{
+  "tema": "Cálculo · Tema 4: Integración de varias variables",
+  "exercises": [
+    {
+      "id": "cal-ej-t4-01",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "title": "Integral doble sobre un rectángulo",
+      "statement": "Calcula\n$$\\int_1^3\\int_0^1(1+4xy)\\,dx\\,dy.$$",
+      "type": "boletin",
+      "difficulty": "facil",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Integra primero respecto de $x$.",
+        "Después integra el resultado respecto de $y$ entre $1$ y $3$."
+      ],
+      "quickAnswer": "10",
+      "solution": "Integrando respecto de $x$:\n$$\\int_0^1(1+4xy)\\,dx=\\left[x+2x^2y\\right]_0^1=1+2y.$$\nAhora respecto de $y$:\n$$\\int_1^3(1+2y)\\,dy=\\left[y+y^2\\right]_1^3=(3+9)-(1+1)=10.$$\n\n**Resultado:** $10$."
+    },
+    {
+      "id": "cal-ej-t4-02",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "title": "Integral doble con raíz",
+      "statement": "Calcula\n$$\\int_0^1\\int_0^1 xy\\sqrt{x^2+y^2}\\,dx\\,dy.$$",
+      "type": "desarrollo",
+      "difficulty": "dificil",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Para la integral en $x$, usa el cambio $u=x^2+y^2$.",
+        "Después aparece $\\int y(1+y^2)^{3/2}\\,dy$."
+      ],
+      "quickAnswer": "(4√2-2)/15",
+      "solution": "Con $u=x^2+y^2$, $du=2x\\,dx$:\n$$\\int_0^1 xy\\sqrt{x^2+y^2}\\,dx=\\frac{y}{3}\\left[(1+y^2)^{3/2}-y^3\\right].$$\nEntonces:\n$$\\int_0^1\\frac{y}{3}(1+y^2)^{3/2}\\,dy-\\int_0^1\\frac{y^4}{3}\\,dy.$$\nLa primera integral vale\n$$\\frac13\\cdot\\frac15\\left[(1+y^2)^{5/2}\\right]_0^1=\\frac{2^{5/2}-1}{15},$$\ny la segunda $\\frac1{15}$. Por tanto:\n$$\\frac{2^{5/2}-2}{15}=\\frac{4\\sqrt2-2}{15}.$$\n\n**Resultado:** $\\dfrac{4\\sqrt2-2}{15}$."
+    },
+    {
+      "id": "cal-ej-t4-03",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "title": "Integral doble de un polinomio",
+      "statement": "Calcula\n$$\\iint_R(6x^2y^3-5y^4)\\,dx\\,dy,$$\ndonde $R=[0,3]\\times[0,1]$.",
+      "type": "boletin",
+      "difficulty": "facil",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Integra primero respecto de $x$ entre $0$ y $3$.",
+        "Después integra respecto de $y$ entre $0$ y $1$."
+      ],
+      "quickAnswer": "21/2",
+      "solution": "Respecto de $x$:\n$$\\int_0^3(6x^2y^3-5y^4)\\,dx=\\left[2x^3y^3-5xy^4\\right]_0^3=54y^3-15y^4.$$\nRespecto de $y$:\n$$\\int_0^1(54y^3-15y^4)\\,dy=\\frac{54}{4}-\\frac{15}{5}=\\frac{27}{2}-3=\\frac{21}{2}.$$\n\n**Resultado:** $\\dfrac{21}{2}$."
+    },
+    {
+      "id": "cal-ej-t4-04",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "title": "Integral doble de x sen(x+y)",
+      "statement": "Calcula\n$$\\iint_R x\\operatorname{sen}(x+y)\\,dx\\,dy,$$\ndonde $R=[0,\\pi/6]\\times[0,\\pi/3]$.",
+      "type": "desarrollo",
+      "difficulty": "dificil",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Integra primero respecto de $y$.",
+        "Usa $\\int x\\cos(x+a)\\,dx=x\\operatorname{sen}(x+a)+\\cos(x+a)$."
+      ],
+      "quickAnswer": "√3/2 - π/12 - 1/2",
+      "solution": "Integrando respecto de $y$:\n$$\\int_0^{\\pi/3}\\operatorname{sen}(x+y)\\,dy=\\cos x-\\cos\\left(x+\\frac{\\pi}{3}\\right).$$\nEntonces:\n$$\\int_0^{\\pi/6}x\\left[\\cos x-\\cos\\left(x+\\frac{\\pi}{3}\\right)\\right]dx.$$\nUsando $\\int x\\cos(x+a)\\,dx=x\\operatorname{sen}(x+a)+\\cos(x+a)$:\n$$\\left[x\\operatorname{sen}x+\\cos x-x\\operatorname{sen}\\left(x+\\frac{\\pi}{3}\\right)-\\cos\\left(x+\\frac{\\pi}{3}\\right)\\right]_0^{\\pi/6}.$$\nEn $x=\\pi/6$ vale $\\frac{\\pi}{12}+\\frac{\\sqrt3}{2}-\\frac{\\pi}{6}$, y en $x=0$ vale $1-\\frac12=\\frac12$. Por tanto:\n$$\\frac{\\sqrt3}{2}-\\frac{\\pi}{12}-\\frac12.$$\n\n**Resultado:** $\\dfrac{\\sqrt3}{2}-\\dfrac{\\pi}{12}-\\dfrac12$."
+    },
+    {
+      "id": "cal-ej-t4-05",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "title": "Volumen bajo un paraboloide elíptico",
+      "statement": "Determina el volumen del sólido que está por debajo del paraboloide\n$$\\frac{x^2}{4}+\\frac{y^2}{9}+z=1$$\ny por encima del rectángulo $R=[-1,1]\\times[-2,2]$.",
+      "type": "boletin",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Despeja $z=1-\\frac{x^2}{4}-\\frac{y^2}{9}$.",
+        "El volumen es $\\iint_R z\\,dx\\,dy$."
+      ],
+      "quickAnswer": "166/27",
+      "solution": "El volumen es\n$$V=\\iint_R\\left(1-\\frac{x^2}{4}-\\frac{y^2}{9}\\right)dx\\,dy.$$\nEl área de $R$ es $2\\cdot4=8$. Además:\n$$\\iint_R\\frac{x^2}{4}\\,dx\\,dy=\\frac14\\left(\\int_{-1}^1x^2\\,dx\\right)(4)=\\frac14\\cdot\\frac23\\cdot4=\\frac23,$$\n$$\\iint_R\\frac{y^2}{9}\\,dx\\,dy=\\frac19(2)\\left(\\int_{-2}^2y^2\\,dy\\right)=\\frac29\\cdot\\frac{16}{3}=\\frac{32}{27}.$$\nPor tanto:\n$$V=8-\\frac23-\\frac{32}{27}=\\frac{216-18-32}{27}=\\frac{166}{27}.$$\n\n**Resultado:** $\\dfrac{166}{27}$."
+    },
+    {
+      "id": "cal-ej-t4-06",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "title": "Volumen entre un paraboloide y un plano",
+      "statement": "Determina el volumen del sólido delimitado por el paraboloide\n$$z=2+x^2+(y-2)^2$$\ny los planos $z=1$, $x=1$, $x=-1$, $y=0$ e $y=4$.",
+      "type": "boletin",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "La altura del sólido en cada punto es $z_{\\text{paraboloide}}-1$.",
+        "Integra $1+x^2+(y-2)^2$ sobre $[-1,1]\\times[0,4]$."
+      ],
+      "quickAnswer": "64/3",
+      "solution": "El volumen es\n$$V=\\int_0^4\\int_{-1}^1\\left[2+x^2+(y-2)^2-1\\right]dx\\,dy\n=\\int_0^4\\int_{-1}^1\\left[1+x^2+(y-2)^2\\right]dx\\,dy.$$\nSeparando:\n$$\\int_0^4\\int_{-1}^1 1\\,dx\\,dy=8,$$\n$$\\int_0^4\\int_{-1}^1x^2\\,dx\\,dy=4\\cdot\\frac23=\\frac83,$$\n$$\\int_0^4\\int_{-1}^1(y-2)^2\\,dx\\,dy=2\\int_0^4(y-2)^2\\,dy=2\\cdot\\frac{16}{3}=\\frac{32}{3}.$$\nSumando:\n$$V=8+\\frac83+\\frac{32}{3}=8+\\frac{40}{3}=\\frac{64}{3}.$$\n\n**Resultado:** $\\dfrac{64}{3}$."
+    },
+    {
+      "id": "cal-ej-t4-07",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "title": "Valor medio de x²y",
+      "statement": "Calcula el valor medio de $f(x,y)=x^2y$ sobre el rectángulo de vértices $(-1,0)$, $(-1,5)$, $(1,5)$ y $(1,0)$.",
+      "type": "boletin",
+      "difficulty": "facil",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "El área del rectángulo es $2\\cdot5=10$.",
+        "El valor medio es $\\frac{1}{\\text{área}}\\iint_R f$."
+      ],
+      "quickAnswer": "5/6",
+      "solution": "El rectángulo es $R=[-1,1]\\times[0,5]$, de área $10$. Entonces:\n$$\\iint_Rx^2y\\,dx\\,dy=\\left(\\int_{-1}^1x^2\\,dx\\right)\\left(\\int_0^5y\\,dy\\right)=\\frac23\\cdot\\frac{25}{2}=\\frac{25}{3}.$$\nEl valor medio es\n$$\\bar f=\\frac{1}{10}\\cdot\\frac{25}{3}=\\frac56.$$\n\n**Resultado:** $\\bar f=\\dfrac56$."
+    },
+    {
+      "id": "cal-ej-t4-08",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "title": "Valor medio con exponenciales",
+      "statement": "Calcula el valor medio de\n$$f(x,y)=e^y\\sqrt{x}+e^y$$\nsobre $R=[0,4]\\times[0,1]$.",
+      "type": "boletin",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Factoriza $e^y$ y separa las integrales.",
+        "El área de $R$ es $4$."
+      ],
+      "quickAnswer": "7(e-1)/3",
+      "solution": "El área es $4$. Además:\n$$\\iint_Re^y(\\sqrt{x}+1)\\,dx\\,dy=\\left(\\int_0^1e^y\\,dy\\right)\\left(\\int_0^4(\\sqrt{x}+1)\\,dx\\right).$$\nLa primera integral vale $e-1$. La segunda:\n$$\\int_0^4(\\sqrt{x}+1)\\,dx=\\left[\\frac23x^{3/2}+x\\right]_0^4=\\frac{16}{3}+4=\\frac{28}{3}.$$\nPor tanto, el valor medio es\n$$\\bar f=\\frac14(e-1)\\frac{28}{3}=\\frac{7(e-1)}{3}.$$\n\n**Resultado:** $\\dfrac{7(e-1)}{3}$."
+    },
+    {
+      "id": "cal-ej-t4-09",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "title": "Área entre tres curvas",
+      "statement": "Halla el área de la región limitada por las curvas $y=x$, $y=2x$ e $y=x^2$.",
+      "type": "desarrollo",
+      "difficulty": "dificil",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Las curvas se cortan en $(0,0)$, $(1,1)$ y $(2,4)$.",
+        "La frontera va de $(0,0)$ a $(1,1)$ por $y=x$, de $(1,1)$ a $(2,4)$ por $y=x^2$ y vuelve por $y=2x$."
+      ],
+      "quickAnswer": "7/6",
+      "solution": "La región se descompone en dos trozos:\n- Para $0\\le x\\le1$, entre $y=x$ y $y=2x$.\n- Para $1\\le x\\le2$, entre $y=x^2$ y $y=2x$.\n\nPor tanto:\n$$A=\\int_0^1(2x-x)\\,dx+\\int_1^2(2x-x^2)\\,dx.$$\nLa primera vale $\\frac12$. La segunda:\n$$\\left[x^2-\\frac{x^3}{3}\\right]_1^2=\\left(4-\\frac83\\right)-\\left(1-\\frac13\\right)=\\frac43-\\frac23=\\frac23.$$\nAsí:\n$$A=\\frac12+\\frac23=\\frac76.$$\n\n**Resultado:** $A=\\dfrac76$."
+    },
+    {
+      "id": "cal-ej-t4-10",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "title": "Área entre una parábola y la bisectriz",
+      "statement": "Halla el área de la región del plano dada por\n$$y\\le x,\\qquad x^2\\le y.$$",
+      "type": "boletin",
+      "difficulty": "facil",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Las curvas $y=x$ e $y=x^2$ se cortan en $x=0$ y $x=1$.",
+        "En ese intervalo, $x^2\\le x$."
+      ],
+      "quickAnswer": "1/6",
+      "solution": "La región es $0\\le x\\le1$, $x^2\\le y\\le x$. Su área es\n$$A=\\int_0^1(x-x^2)\\,dx=\\left[\\frac{x^2}{2}-\\frac{x^3}{3}\\right]_0^1=\\frac12-\\frac13=\\frac16.$$\n\n**Resultado:** $A=\\dfrac16$."
+    },
+    {
+      "id": "cal-ej-t4-11",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "title": "Integral con límites variables",
+      "statement": "Calcula\n$$\\int_0^1\\int_0^{x^2}(x+2y)\\,dy\\,dx.$$",
+      "type": "boletin",
+      "difficulty": "facil",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Integra primero respecto de $y$.",
+        "Los límites de $y$ son $0$ y $x^2$."
+      ],
+      "quickAnswer": "9/20",
+      "solution": "Integrando respecto de $y$:\n$$\\int_0^{x^2}(x+2y)\\,dy=\\left[xy+y^2\\right]_0^{x^2}=x^3+x^4.$$\nEntonces:\n$$\\int_0^1(x^3+x^4)\\,dx=\\frac14+\\frac15=\\frac{9}{20}.$$\n\n**Resultado:** $\\dfrac{9}{20}$."
+    },
+    {
+      "id": "cal-ej-t4-12",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "title": "Integral sobre un dominio triangular",
+      "statement": "Calcula\n$$\\int_0^2\\int_y^{2y}xy\\,dx\\,dy.$$",
+      "type": "boletin",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Integra primero respecto de $x$.",
+        "Después queda una integral sencilla en $y$."
+      ],
+      "quickAnswer": "6",
+      "solution": "Integrando respecto de $x$:\n$$\\int_y^{2y}xy\\,dx=y\\left[\\frac{x^2}{2}\\right]_y^{2y}=y\\cdot\\frac{4y^2-y^2}{2}=\\frac{3y^3}{2}.$$\nEntonces:\n$$\\int_0^2\\frac{3y^3}{2}\\,dy=\\frac32\\cdot\\frac{16}{4}=6.$$\n\n**Resultado:** $6$."
+    },
+    {
+      "id": "cal-ej-t4-13",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "title": "Integral en polares sobre un sector",
+      "statement": "Calcula la integral de $f(x,y)=x$ en la región del primer cuadrante interior a $x^2+y^2=1$ y por debajo de la recta $x=\\sqrt3\\,y$.",
+      "type": "boletin",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "La recta $x=\\sqrt3y$ corresponde a $\\theta=\\pi/6$.",
+        "El diferencial en polares es $r\\,dr\\,d\\theta$."
+      ],
+      "quickAnswer": "1/6",
+      "solution": "La región es $0\\le\\theta\\le\\pi/6$, $0\\le r\\le1$. Entonces:\n$$\\iint_Dx\\,dA=\\int_0^{\\pi/6}\\int_0^1(r\\cos\\theta)r\\,dr\\,d\\theta\n=\\frac13\\int_0^{\\pi/6}\\cos\\theta\\,d\\theta=\\frac13\\operatorname{sen}\\frac{\\pi}{6}=\\frac16.$$\n\n**Resultado:** $\\dfrac16$."
+    },
+    {
+      "id": "cal-ej-t4-14",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "title": "Integral de y en un cuarto de disco",
+      "statement": "Calcula\n$$\\iint_D y\\,dx\\,dy,$$\ndonde $D=\\{(x,y):x^2+y^2\\le1,\\ x\\ge0,\\ y\\ge0\\}$.",
+      "type": "boletin",
+      "difficulty": "facil",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Usa coordenadas polares.",
+        "En el primer cuadrante, $\\theta\\in[0,\\pi/2]$."
+      ],
+      "quickAnswer": "1/3",
+      "solution": "En polares, $y=r\\operatorname{sen}\\theta$ y $dA=r\\,dr\\,d\\theta$:\n$$\\iint_Dy\\,dA=\\int_0^{\\pi/2}\\int_0^1r^2\\operatorname{sen}\\theta\\,dr\\,d\\theta\n=\\frac13\\int_0^{\\pi/2}\\operatorname{sen}\\theta\\,d\\theta=\\frac13.$$\n\n**Resultado:** $\\dfrac13$."
+    },
+    {
+      "id": "cal-ej-t4-15",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "title": "Integral de una distancia en polares",
+      "statement": "Calcula\n$$\\iint_D\\sqrt{x^2+y^2}\\,dx\\,dy,$$\ndonde $D=\\{(x,y):x^2+y^2\\le1,\\ y\\ge0,\\ y\\le x\\}$.",
+      "type": "boletin",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "La condición $y\\le x$ en el primer cuadrante equivale a $0\\le\\theta\\le\\pi/4$.",
+        "El integrando es $r$."
+      ],
+      "quickAnswer": "π/16",
+      "solution": "La región es $0\\le\\theta\\le\\pi/4$, $0\\le r\\le1$. El integrando es $r$ y $dA=r\\,dr\\,d\\theta$:\n$$\\iint_Dr\\,dA=\\int_0^{\\pi/4}\\int_0^1r^2\\,dr\\,d\\theta\n=\\frac14\\cdot\\frac{\\pi}{4}=\\frac{\\pi}{16}.$$\n\n**Resultado:** $\\dfrac{\\pi}{16}$."
+    },
+    {
+      "id": "cal-ej-t4-16",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "title": "Integral sobre una elipse",
+      "statement": "Calcula\n$$\\iint_Dx^2\\,dx\\,dy,$$\ndonde $D=\\{(x,y):x^2/4+y^2\\le1\\}$.",
+      "type": "desarrollo",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Usa coordenadas elípticas $x=2r\\cos\\theta$, $y=r\\operatorname{sen}\\theta$.",
+        "El jacobiano es $2r$."
+      ],
+      "quickAnswer": "2π",
+      "solution": "Con $x=2r\\cos\\theta$, $y=r\\operatorname{sen}\\theta$, el jacobiano es $2r$ y la región es $0\\le r\\le1$, $0\\le\\theta\\le2\\pi$. Entonces:\n$$\\iint_Dx^2\\,dA=\\int_0^{2\\pi}\\int_0^1(4r^2\\cos^2\\theta)(2r)\\,dr\\,d\\theta\n=8\\cdot\\frac14\\int_0^{2\\pi}\\cos^2\\theta\\,d\\theta.$$\nComo $\\int_0^{2\\pi}\\cos^2\\theta\\,d\\theta=\\pi$:\n$$=2\\pi.$$\n\n**Resultado:** $2\\pi$."
+    },
+    {
+      "id": "cal-ej-t4-17",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "title": "Valor medio sobre un triángulo",
+      "statement": "Calcula el valor medio de $f(x,y)=xy$ sobre el triángulo de vértices $(0,0)$, $(1,0)$ y $(1,3)$.",
+      "type": "boletin",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "El área del triángulo es $\\frac32$.",
+        "El lado oblicuo es $y=3x$, con $0\\le x\\le1$."
+      ],
+      "quickAnswer": "3/4",
+      "solution": "La región es $0\\le x\\le1$, $0\\le y\\le3x$. Su área es $\\frac32$. Además:\n$$\\iint_Dxy\\,dA=\\int_0^1\\int_0^{3x}xy\\,dy\\,dx\n=\\int_0^1x\\cdot\\frac{9x^2}{2}\\,dx=\\frac92\\cdot\\frac14=\\frac98.$$\nEl valor medio es\n$$\\bar f=\\frac{9/8}{3/2}=\\frac98\\cdot\\frac23=\\frac34.$$\n\n**Resultado:** $\\bar f=\\dfrac34$."
+    },
+    {
+      "id": "cal-ej-t4-18",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "title": "Área de un trozo de paraboloide",
+      "statement": "Calcula el área de la superficie del paraboloide $z=x^2+y^2$ con $z\\le2$.",
+      "type": "desarrollo",
+      "difficulty": "dificil",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "El área es $\\iint_D\\sqrt{1+z_x^2+z_y^2}\\,dA$.",
+        "Aquí $z_x=2x$, $z_y=2y$, y $D$ es el disco $r\\le\\sqrt2$."
+      ],
+      "quickAnswer": "13π/3",
+      "solution": "El área es\n$$S=\\iint_D\\sqrt{1+4x^2+4y^2}\\,dA,$$\ncon $D=\\{x^2+y^2\\le2\\}$. En polares:\n$$S=\\int_0^{2\\pi}\\int_0^{\\sqrt2}r\\sqrt{1+4r^2}\\,dr\\,d\\theta.$$\nCon $u=1+4r^2$, $du=8r\\,dr$:\n$$\\int_0^{\\sqrt2}r\\sqrt{1+4r^2}\\,dr=\\frac18\\cdot\\frac23\\left[(1+4r^2)^{3/2}\\right]_0^{\\sqrt2}\n=\\frac1{12}(27-1)=\\frac{13}{6}.$$\nPor tanto:\n$$S=2\\pi\\cdot\\frac{13}{6}=\\frac{13\\pi}{3}.$$\n\n**Resultado:** $S=\\dfrac{13\\pi}{3}$."
+    },
+    {
+      "id": "cal-ej-t4-19",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "title": "Centroide ponderado de una imagen",
+      "statement": "En una imagen en escala de grises, la intensidad es $I(x,y)=xy^2$ sobre $D=[0,2]\\times[-1,1]$. Calcula $M=\\iint_DI\\,dA$ y el centroide ponderado $(\\bar x,\\bar y)$.",
+      "type": "desarrollo",
+      "difficulty": "dificil",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Calcula $M$ separando las integrales en $x$ e $y$.",
+        "$\\bar x=\\frac1M\\iint xI\\,dA$ y $\\bar y=\\frac1M\\iint yI\\,dA$."
+      ],
+      "quickAnswer": "M=4/3, (4/3,0)",
+      "solution": "La masa es\n$$M=\\int_0^2\\int_{-1}^1xy^2\\,dy\\,dx=\\left(\\int_0^2x\\,dx\\right)\\left(\\int_{-1}^1y^2\\,dy\\right)=2\\cdot\\frac23=\\frac43.$$\nPara $\\bar x$:\n$$\\iint_DxI\\,dA=\\int_0^2x^2\\,dx\\int_{-1}^1y^2\\,dy=\\frac83\\cdot\\frac23=\\frac{16}{9},$$\nluego\n$$\\bar x=\\frac{16/9}{4/3}=\\frac43.$$\nPara $\\bar y$, el integrando $yI=xy^3$ es impar en $y$ y el dominio es simétrico, así que $\\bar y=0$.\n\n**Resultado:** $M=\\dfrac43$, $(\\bar x,\\bar y)=\\left(\\dfrac43,0\\right)$."
+    },
+    {
+      "id": "cal-ej-t4-20",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "title": "Integral de x cos y en un dominio general",
+      "statement": "Calcula\n$$\\iint_Dx\\cos y\\,dx\\,dy,$$\ndonde $D$ está delimitada por $y=0$, $y=x^2$ y $x=1$.",
+      "type": "boletin",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "La región es $0\\le x\\le1$, $0\\le y\\le x^2$.",
+        "Al integrar en $y$ aparece $\\operatorname{sen}(x^2)$."
+      ],
+      "quickAnswer": "(1-cos1)/2",
+      "solution": "La región es $0\\le x\\le1$, $0\\le y\\le x^2$. Entonces:\n$$\\iint_Dx\\cos y\\,dA=\\int_0^1x\\left[\\operatorname{sen}y\\right]_0^{x^2}dx\n=\\int_0^1x\\operatorname{sen}(x^2)\\,dx.$$\nCon $u=x^2$, $du=2x\\,dx$:\n$$=\\frac12\\int_0^1\\operatorname{sen}u\\,du=\\frac12(1-\\cos1).$$\n\n**Resultado:** $\\dfrac{1-\\cos1}{2}$."
+    }
+  ]
+}

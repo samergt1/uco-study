@@ -1,0 +1,234 @@
+{
+  "tema": "Cálculo · Tema 2: Integración de una variable",
+  "exercises": [
+    {
+      "id": "cal-ej-t2-01",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "title": "Integral por partes: x cos x",
+      "statement": "Calcula\n$$\\int x\\cos x\\,dx.$$",
+      "type": "boletin",
+      "difficulty": "facil",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Elige $u=x$ y $dv=\\cos x\\,dx$.",
+        "$\\int\\operatorname{sen}x\\,dx=-\\cos x$."
+      ],
+      "solution": "Con $u=x\\Rightarrow du=dx$ y $dv=\\cos x\\,dx\\Rightarrow v=\\operatorname{sen}x$:\n$$\\int x\\cos x\\,dx=x\\operatorname{sen}x-\\int\\operatorname{sen}x\\,dx\n=x\\operatorname{sen}x+\\cos x+C.$$\n\n**Resultado:** $x\\operatorname{sen}x+\\cos x+C$."
+    },
+    {
+      "id": "cal-ej-t2-02",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "title": "Integral por partes: x e^{-x}",
+      "statement": "Calcula\n$$\\int x e^{-x}\\,dx.$$",
+      "type": "boletin",
+      "difficulty": "facil",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Toma $u=x$ y $dv=e^{-x}dx$.",
+        "$\\int e^{-x}dx=-e^{-x}$."
+      ],
+      "solution": "Con $u=x\\Rightarrow du=dx$ y $dv=e^{-x}dx\\Rightarrow v=-e^{-x}$:\n$$\\int xe^{-x}dx=-xe^{-x}+\\int e^{-x}dx\n=-xe^{-x}-e^{-x}+C=-(x+1)e^{-x}+C.$$\n\n**Resultado:** $-(x+1)e^{-x}+C$."
+    },
+    {
+      "id": "cal-ej-t2-03",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "title": "Integral por partes: (ln x)²",
+      "statement": "Calcula\n$$\\int (\\ln x)^2\\,dx.$$",
+      "type": "boletin",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Toma $u=(\\ln x)^2$ y $dv=dx$.",
+        "Después necesitarás $\\int\\ln x\\,dx=x\\ln x-x$."
+      ],
+      "solution": "Con $u=(\\ln x)^2\\Rightarrow du=2\\ln x\\cdot\\frac1x\\,dx$ y $dv=dx\\Rightarrow v=x$:\n$$\\int(\\ln x)^2dx=x(\\ln x)^2-2\\int\\ln x\\,dx.$$\nY como $\\int\\ln x\\,dx=x\\ln x-x$:\n$$\\int(\\ln x)^2dx=x(\\ln x)^2-2x\\ln x+2x+C.$$\n\n**Resultado:** $x(\\ln x)^2-2x\\ln x+2x+C$."
+    },
+    {
+      "id": "cal-ej-t2-04",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "title": "Integral por partes repetida: (x²+1)e^{-x}",
+      "statement": "Calcula\n$$\\int (x^2+1)e^{-x}\\,dx.$$",
+      "type": "desarrollo",
+      "difficulty": "dificil",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Aplica integración por partes dos veces.",
+        "Puedes comprobar derivando el resultado."
+      ],
+      "solution": "Aplicando partes con $u=x^2+1$, $dv=e^{-x}dx$:\n$$\\int(x^2+1)e^{-x}dx=-(x^2+1)e^{-x}+2\\int xe^{-x}dx.$$\nDel ejercicio anterior, $\\int xe^{-x}dx=-(x+1)e^{-x}$. Por tanto:\n$$\\int(x^2+1)e^{-x}dx=-(x^2+1)e^{-x}-2(x+1)e^{-x}+C\n=-(x^2+2x+3)e^{-x}+C.$$\n\n**Resultado:** $-(x^2+2x+3)e^{-x}+C$."
+    },
+    {
+      "id": "cal-ej-t2-05",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "title": "Integral definida por partes: x³ cos x",
+      "statement": "Calcula\n$$\\int_0^{\\pi} x^3\\cos x\\,dx.$$",
+      "type": "boletin",
+      "difficulty": "dificil",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Integra por partes varias veces o usa la primitiva conocida.",
+        "Una primitiva es $x^3\\operatorname{sen}x+3x^2\\cos x-6x\\operatorname{sen}x-6\\cos x$."
+      ],
+      "solution": "Una primitiva es\n$$F(x)=x^3\\operatorname{sen}x+3x^2\\cos x-6x\\operatorname{sen}x-6\\cos x.$$\nEvaluando:\n$$F(\\pi)=0+3\\pi^2(-1)-0-6(-1)=-3\\pi^2+6,$$\n$$F(0)=0+0-0-6=-6.$$\nPor tanto:\n$$\\int_0^{\\pi}x^3\\cos x\\,dx=F(\\pi)-F(0)=-3\\pi^2+6+6=12-3\\pi^2.$$\n\n**Resultado:** $12-3\\pi^2$."
+    },
+    {
+      "id": "cal-ej-t2-06",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "title": "Integral definida con coseno hiperbólico",
+      "statement": "Calcula\n$$\\int_0^1 x\\cosh x\\,dx.$$\nRecuerda que $(\\cosh x)'=\\operatorname{senh}x$ y $(\\operatorname{senh}x)'=\\cosh x$.",
+      "type": "boletin",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Integra por partes con $u=x$ y $dv=\\cosh x\\,dx$.",
+        "Una primitiva es $x\\operatorname{senh}x-\\cosh x$."
+      ],
+      "solution": "Con $u=x$, $dv=\\cosh x\\,dx$:\n$$\\int x\\cosh x\\,dx=x\\operatorname{senh}x-\\int\\operatorname{senh}x\\,dx\n=x\\operatorname{senh}x-\\cosh x+C.$$\nEvaluando entre 0 y 1:\n$$\\left[x\\operatorname{senh}x-\\cosh x\\right]_0^1=(\\operatorname{senh}1-\\cosh1)-(0-1).$$\nComo $\\cosh1-\\operatorname{senh}1=e^{-1}$:\n$$=1-e^{-1}.$$\n\n**Resultado:** $1-e^{-1}$."
+    },
+    {
+      "id": "cal-ej-t2-07",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "title": "Integral racional con denominador x²-9",
+      "statement": "Calcula\n$$\\int\\frac{dx}{x^2-9}.$$",
+      "type": "boletin",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Descompón $\\dfrac{1}{x^2-9}=\\dfrac{A}{x-3}+\\dfrac{B}{x+3}$.",
+        "O usa directamente la fórmula $\\int\\frac{dx}{x^2-a^2}=\\frac{1}{2a}\\ln\\left|\\frac{x-a}{x+a}\\right|+C$."
+      ],
+      "solution": "Descomponiendo:\n$$\\frac{1}{x^2-9}=\\frac{1}{(x-3)(x+3)}=\\frac{1}{6}\\left(\\frac{1}{x-3}-\\frac{1}{x+3}\\right).$$\nIntegrando:\n$$\\int\\frac{dx}{x^2-9}=\\frac16\\ln|x-3|-\\frac16\\ln|x+3|+C\n=\\frac16\\ln\\left|\\frac{x-3}{x+3}\\right|+C.$$\n\n**Resultado:** $\\dfrac16\\ln\\left|\\dfrac{x-3}{x+3}\\right|+C$."
+    },
+    {
+      "id": "cal-ej-t2-08",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "title": "Integral racional completando el cuadrado",
+      "statement": "Calcula\n$$\\int\\frac{dx}{x^2+4x+13}.$$",
+      "type": "desarrollo",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Completa el cuadrado: $x^2+4x+13=(x+2)^2+9$.",
+        "Usa $\\int\\frac{du}{u^2+a^2}=\\frac1a\\arctan\\frac ua+C$."
+      ],
+      "solution": "Completando el cuadrado:\n$$x^2+4x+13=(x+2)^2+9.$$\nCon $u=x+2$:\n$$\\int\\frac{dx}{(x+2)^2+9}=\\frac13\\arctan\\left(\\frac{x+2}{3}\\right)+C.$$\n\n**Resultado:** $\\dfrac13\\arctan\\left(\\dfrac{x+2}{3}\\right)+C$."
+    },
+    {
+      "id": "cal-ej-t2-09",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "title": "Integral de sen² x",
+      "statement": "Calcula\n$$\\int\\operatorname{sen}^2x\\,dx.$$",
+      "type": "boletin",
+      "difficulty": "facil",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Usa la identidad $\\operatorname{sen}^2x=\\dfrac{1-\\cos(2x)}{2}$.",
+        "Integra cada término por separado."
+      ],
+      "solution": "Usando la identidad del ángulo doble:\n$$\\operatorname{sen}^2x=\\frac{1-\\cos(2x)}{2}.$$\nEntonces:\n$$\\int\\operatorname{sen}^2x\\,dx=\\frac12\\int dx-\\frac12\\int\\cos(2x)\\,dx\n=\\frac{x}{2}-\\frac{\\operatorname{sen}(2x)}{4}+C.$$\n\n**Resultado:** $\\dfrac{x}{2}-\\dfrac{\\operatorname{sen}(2x)}{4}+C$."
+    },
+    {
+      "id": "cal-ej-t2-10",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "title": "Integral trigonométrica sen³ x cos⁴ x",
+      "statement": "Calcula\n$$\\int\\operatorname{sen}^3x\\cos^4x\\,dx.$$",
+      "type": "desarrollo",
+      "difficulty": "dificil",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Como la potencia del seno es impar, usa el cambio $u=\\cos x$.",
+        "Escribe $\\operatorname{sen}^2x=1-\\cos^2x$."
+      ],
+      "solution": "Con $u=\\cos x\\Rightarrow du=-\\operatorname{sen}x\\,dx$ y $\\operatorname{sen}^2x=1-u^2$:\n$$\\int\\operatorname{sen}^3x\\cos^4x\\,dx=\\int(1-u^2)u^4(-du)\n=\\int(u^6-u^4)\\,du.$$\nIntegrando:\n$$=\\frac{u^7}{7}-\\frac{u^5}{5}+C\n=\\frac{\\cos^7x}{7}-\\frac{\\cos^5x}{5}+C.$$\n\n**Resultado:** $\\dfrac{\\cos^7x}{7}-\\dfrac{\\cos^5x}{5}+C$."
+    },
+    {
+      "id": "cal-ej-t2-11",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "title": "Área entre una recta y una parábola",
+      "statement": "Calcula el área encerrada entre $y=x$ y $y=x^2$ en el intervalo $[0,1]$.",
+      "type": "boletin",
+      "difficulty": "facil",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "En $[0,1]$, la recta va por encima de la parábola.",
+        "El área es $\\int_0^1(x-x^2)\\,dx$."
+      ],
+      "quickAnswer": "1/6",
+      "solution": "En $[0,1]$ se cumple $x\\ge x^2$, luego:\n$$A=\\int_0^1(x-x^2)\\,dx=\\left[\\frac{x^2}{2}-\\frac{x^3}{3}\\right]_0^1\n=\\frac12-\\frac13=\\frac16.$$\n\n**Resultado:** $A=\\dfrac16$."
+    },
+    {
+      "id": "cal-ej-t2-12",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "title": "Área entre una raíz y una parábola",
+      "statement": "Calcula el área encerrada entre $y=\\sqrt{x}$ y $y=x^2$ en $[0,1]$.",
+      "type": "boletin",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "En $[0,1]$, $\\sqrt{x}\\ge x^2$.",
+        "Integra $x^{1/2}-x^2$."
+      ],
+      "quickAnswer": "1/3",
+      "solution": "$$A=\\int_0^1\\left(\\sqrt{x}-x^2\\right)dx\n=\\left[\\frac{2}{3}x^{3/2}-\\frac{x^3}{3}\\right]_0^1\n=\\frac23-\\frac13=\\frac13.$$\n\n**Resultado:** $A=\\dfrac13$."
+    },
+    {
+      "id": "cal-ej-t2-13",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "title": "Volumen de revolución de una semicircunferencia",
+      "statement": "Calcula el volumen del sólido generado al girar $y=\\sqrt{25-x^2}$ alrededor del eje $X$ en el intervalo $[2,4]$.",
+      "type": "boletin",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Método de los discos: $V=\\pi\\int_a^b f(x)^2\\,dx$.",
+        "Aquí $f(x)^2=25-x^2$."
+      ],
+      "solution": "$$V=\\pi\\int_2^4(25-x^2)\\,dx\n=\\pi\\left[25x-\\frac{x^3}{3}\\right]_2^4.$$\nEvaluando:\n$$\\left(100-\\frac{64}{3}\\right)-\\left(50-\\frac{8}{3}\\right)\n=50-\\frac{56}{3}=\\frac{150-56}{3}=\\frac{94}{3}.$$\nPor tanto $V=\\frac{94\\pi}{3}$.\n\n**Resultado:** $V=\\dfrac{94\\pi}{3}$."
+    },
+    {
+      "id": "cal-ej-t2-14",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "title": "Suma de Riemann por la izquierda",
+      "statement": "Aproxima $\\displaystyle\\int_0^1 x^2\\,dx$ con la suma de Riemann por la izquierda y $n=4$ subintervalos. Calcula también el valor exacto y el error.",
+      "type": "boletin",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Con $n=4$, $h=\\frac{1-0}{4}=\\frac14$.",
+        "Los puntos izquierdos son $0,\\frac14,\\frac12,\\frac34$."
+      ],
+      "quickAnswer": "7/32",
+      "solution": "Con $h=\\frac14$, la suma por la izquierda es:\n$$S_4=\\frac14\\left[f(0)+f\\left(\\frac14\\right)+f\\left(\\frac12\\right)+f\\left(\\frac34\\right)\\right].$$\nComo $f(x)=x^2$:\n$$S_4=\\frac14\\left(0+\\frac1{16}+\\frac14+\\frac9{16}\\right)\n=\\frac14\\cdot\\frac{14}{16}=\\frac{7}{32}.$$\nValor exacto:\n$$\\int_0^1x^2dx=\\frac13.$$\nError:\n$$\\frac13-\\frac{7}{32}=\\frac{32-21}{96}=\\frac{11}{96}\\approx0{,}1146.$$\n\n**Resultado:** $S_4=\\frac{7}{32}$; valor exacto $\\frac13$; error $\\frac{11}{96}$."
+    },
+    {
+      "id": "cal-ej-t2-15",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "title": "Valor medio de una función",
+      "statement": "Calcula el valor medio de $f(x)=x^2$ en el intervalo $[0,3]$.",
+      "type": "desarrollo",
+      "difficulty": "facil",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "El valor medio es $\\dfrac{1}{b-a}\\int_a^b f(x)\\,dx$.",
+        "Aquí $b-a=3$."
+      ],
+      "quickAnswer": "3",
+      "solution": "$$\\bar f=\\frac{1}{3-0}\\int_0^3x^2\\,dx\n=\\frac13\\left[\\frac{x^3}{3}\\right]_0^3\n=\\frac13\\cdot\\frac{27}{3}=3.$$\n\n**Resultado:** $\\bar f=3$."
+    },
+    {
+      "id": "cal-ej-t2-16",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "title": "Derivada de una integral con regla de la cadena",
+      "statement": "Calcula\n$$\\frac{d}{dx}\\int_1^{\\ln(1+x^2)} e^t\\,dt.$$",
+      "type": "desarrollo",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Aplica el teorema fundamental del cálculo y la regla de la cadena.",
+        "Si $F(x)=\\int_a^{g(x)}f(t)dt$, entonces $F'(x)=f(g(x))g'(x)$."
+      ],
+      "quickAnswer": "2x",
+      "solution": "Por el teorema fundamental del cálculo y la regla de la cadena:\n$$\\frac{d}{dx}\\int_1^{\\ln(1+x^2)}e^t\\,dt\n=e^{\\ln(1+x^2)}\\cdot\\frac{2x}{1+x^2}.$$\nComo $e^{\\ln(1+x^2)}=1+x^2$:\n$$=(1+x^2)\\cdot\\frac{2x}{1+x^2}=2x.$$\n\n**Resultado:** $2x$."
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "tema": "Cálculo · Tema 6: Métodos numéricos y aproximación",
+  "exercises": [
+    {
+      "id": "cal-ej-t6-01",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "title": "Método de bisección",
+      "statement": "Aplica el método de bisección a $f(x)=x^3-x-1$ en el intervalo $[1,2]$. Realiza tres iteraciones e indica el intervalo final y una cota del error.",
+      "type": "boletin",
+      "difficulty": "facil",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Comprueba que $f(1)<0$ y $f(2)>0$.",
+        "En cada iteración conserva el subintervalo donde cambia el signo."
+      ],
+      "quickAnswer": "[1,25; 1,375], error ≤ 0,0625",
+      "solution": "$f(1)=-1<0$ y $f(2)=5>0$, luego hay una raíz en $[1,2]$.\n\n- $x_1=1{,}5$, $f(1{,}5)=0{,}875>0$: nuevo intervalo $[1,1{,}5]$.\n- $x_2=1{,}25$, $f(1{,}25)=-0{,}296875<0$: nuevo intervalo $[1{,}25,1{,}5]$.\n- $x_3=1{,}375$, $f(1{,}375)=0{,}2246>0$: nuevo intervalo $[1{,}25,1{,}375]$.\n\nLa longitud final es $0{,}125$, luego el error máximo es $0{,}0625$.\n\n**Resultado:** intervalo $[1{,}25;1{,}375]$, cota de error $0{,}0625$."
+    },
+    {
+      "id": "cal-ej-t6-02",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "title": "Método de Newton para √2",
+      "statement": "Aplica el método de Newton a $f(x)=x^2-2$ tomando $x_0=1$. Calcula $x_1$, $x_2$ y $x_3$.",
+      "type": "boletin",
+      "difficulty": "facil",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "La iteración es $x_{n+1}=x_n-\\dfrac{x_n^2-2}{2x_n}$.",
+        "Simplifica a $x_{n+1}=\\dfrac12\\left(x_n+\\dfrac{2}{x_n}\\right)$."
+      ],
+      "quickAnswer": "1,5; 1,4167; 1,4142",
+      "solution": "La iteración de Newton es\n$$x_{n+1}=x_n-\\frac{x_n^2-2}{2x_n}=\\frac12\\left(x_n+\\frac{2}{x_n}\\right).$$\nCon $x_0=1$:\n$$x_1=\\frac12(1+2)=1{,}5,$$\n$$x_2=\\frac12\\left(1{,}5+\\frac{2}{1{,}5}\\right)=1{,}416\\overline{6},$$\n$$x_3=\\frac12\\left(1{,}416\\overline{6}+\\frac{2}{1{,}416\\overline{6}}\\right)\\approx1{,}414216.$$\n\n**Resultado:** $x_1=1{,}5$, $x_2\\approx1{,}4167$, $x_3\\approx1{,}4142$."
+    },
+    {
+      "id": "cal-ej-t6-03",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "title": "Newton para resolver x = cos x",
+      "statement": "Resuelve aproximadamente $x=\\cos x$ con el método de Newton, partiendo de $x_0=0{,}5$. Calcula $x_1$ y $x_2$.",
+      "type": "boletin",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Define $f(x)=x-\\cos x$.",
+        "Entonces $f'(x)=1+\\operatorname{sen}x$."
+      ],
+      "quickAnswer": "0,7552; 0,7397",
+      "solution": "Sea $f(x)=x-\\cos x$, con $f'(x)=1+\\operatorname{sen}x$. La iteración es\n$$x_{n+1}=x_n-\\frac{x_n-\\cos x_n}{1+\\operatorname{sen}x_n}.$$\nCon $x_0=0{,}5$:\n$$x_1=0{,}5-\\frac{0{,}5-0{,}877583}{1+0{,}479426}\\approx0{,}755216,$$\n$$x_2=0{,}755216-\\frac{0{,}755216-0{,}7290}{1+0{,}6850}\\approx0{,}7397.$$\nLa raíz es aproximadamente $0{,}739085$.\n\n**Resultado:** $x_1\\approx0{,}7552$, $x_2\\approx0{,}7397$."
+    },
+    {
+      "id": "cal-ej-t6-04",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "title": "Polinomio de Taylor de e^x",
+      "statement": "Escribe el polinomio de Taylor de orden $3$ de $f(x)=e^x$ en $x_0=0$ y úsalo para aproximar $e^{0{,}1}$. Acota el error.",
+      "type": "boletin",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "El desarrollo es $e^x=1+x+\\frac{x^2}{2!}+\\frac{x^3}{3!}+R_3(x)$.",
+        "El resto de Lagrange es $R_3(x)=\\frac{e^c}{4!}x^4$."
+      ],
+      "quickAnswer": "1,105167; error ≤ 4,61·10⁻⁶",
+      "solution": "El polinomio es\n$$T_3(x)=1+x+\\frac{x^2}{2}+\\frac{x^3}{6}.$$\nEn $x=0{,}1$:\n$$T_3(0{,}1)=1+0{,}1+0{,}005+0{,}000166\\overline{6}=1{,}105166\\overline{6}.$$\nEl error es\n$$|R_3(0{,}1)|=\\frac{e^c}{24}(0{,}1)^4,\\quad 0<c<0{,}1.$$\nComo $e^c<e^{0{,}1}<1{,}11$:\n$$|R_3|\\le\\frac{1{,}11}{24}\\cdot10^{-4}\\approx4{,}6\\cdot10^{-6}.$$\n\n**Resultado:** $e^{0{,}1}\\approx1{,}105167$ con error menor que $4{,}61\\cdot10^{-6}$."
+    },
+    {
+      "id": "cal-ej-t6-05",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "title": "Taylor de sen x y cota del error",
+      "statement": "Aproxima $\\operatorname{sen}(0{,}5)$ con el polinomio de Taylor de orden $5$ en $x_0=0$ y acota el error.",
+      "type": "boletin",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "$\\operatorname{sen}x\\approx x-\\frac{x^3}{3!}+\\frac{x^5}{5!}$.",
+        "El resto de orden $6$ está acotado por $\\frac{|x|^7}{7!}$."
+      ],
+      "quickAnswer": "0,479427; error ≤ 1,55·10⁻⁶",
+      "solution": "El polinomio de Taylor de orden $5$ es\n$$T_5(x)=x-\\frac{x^3}{6}+\\frac{x^5}{120}.$$\nEn $x=0{,}5$:\n$$T_5(0{,}5)=0{,}5-\\frac{0{,}125}{6}+\\frac{0{,}03125}{120}\n=0{,}5-0{,}0208333+0{,}0002604=0{,}4794271.$$\nEl resto de Lagrange para $\\operatorname{sen}x$ está acotado por\n$$|R_5(0{,}5)|\\le\\frac{0{,}5^7}{7!}=\\frac{0{,}0078125}{5040}\\approx1{,}55\\cdot10^{-6}.$$\n\n**Resultado:** $\\operatorname{sen}(0{,}5)\\approx0{,}4794271$ con error menor que $1{,}55\\cdot10^{-6}$."
+    },
+    {
+      "id": "cal-ej-t6-06",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "title": "Interpolación de Lagrange",
+      "statement": "Halla el polinomio de interpolación de Lagrange para los nodos $(0,1)$, $(1,2)$ y $(2,5)$ y evalúalo en $x=1{,}5$.",
+      "type": "boletin",
+      "difficulty": "facil",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Prueba si los datos siguen una parábola.",
+        "Comprueba que $P(x)=x^2+1$ pasa por los tres puntos."
+      ],
+      "quickAnswer": "P(x)=x²+1; P(1,5)=3,25",
+      "solution": "Los valores $1,2,5$ sugieren $P(x)=x^2+1$. En efecto:\n$$P(0)=1,\\qquad P(1)=2,\\qquad P(2)=5.$$\nComo el polinomio de interpolación de grado $\\le2$ es único, es\n$$P(x)=x^2+1.$$\nEntonces:\n$$P(1{,}5)=1{,}5^2+1=3{,}25.$$\n\n**Resultado:** $P(x)=x^2+1$; $P(1{,}5)=3{,}25$."
+    },
+    {
+      "id": "cal-ej-t6-07",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "title": "Interpolación con nodos 0, 1 y 3",
+      "statement": "Calcula el polinomio de interpolación de Lagrange que pasa por $(0,0)$, $(1,1)$ y $(3,9)$ y evalúalo en $x=2$.",
+      "type": "boletin",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Los datos corresponden a $f(x)=x^2$.",
+        "El polinomio de interpolación de grado $\\le2$ es único."
+      ],
+      "quickAnswer": "P(x)=x²; P(2)=4",
+      "solution": "Los puntos son de la parábola $y=x^2$. Como el polinomio de interpolación de grado $\\le2$ que pasa por tres nodos es único:\n$$P(x)=x^2.$$\nPor tanto:\n$$P(2)=4.$$\n\n**Resultado:** $P(x)=x^2$; $P(2)=4$."
+    },
+    {
+      "id": "cal-ej-t6-08",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "title": "Regla del trapecio",
+      "statement": "Aproxima $\\displaystyle\\int_0^1e^x\\,dx$ con la regla del trapecio y $n=4$ subintervalos. Compara con el valor exacto.",
+      "type": "boletin",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Con $n=4$, $h=0{,}25$.",
+        "La fórmula es $T_4=\\frac{h}{2}\\left[f_0+2f_1+2f_2+2f_3+f_4\\right]$."
+      ],
+      "quickAnswer": "1,7272; exacto e-1≈1,7183",
+      "solution": "Los valores son $f_0=1$, $f_1=e^{0{,}25}\\approx1{,}2840$, $f_2=e^{0{,}5}\\approx1{,}6487$, $f_3=e^{0{,}75}\\approx2{,}1170$ y $f_4=e\\approx2{,}7183$. Entonces:\n$$T_4=0{,}125\\left[1+2(1{,}2840)+2(1{,}6487)+2(2{,}1170)+2{,}7183\\right]$$\n$$=0{,}125\\cdot13{,}8178\\approx1{,}7272.$$\nEl valor exacto es\n$$\\int_0^1e^x\\,dx=e-1\\approx1{,}7183,$$\nluego el error es aproximadamente $0{,}0089$.\n\n**Resultado:** $T_4\\approx1{,}7272$; exacto $1{,}7183$; error $\\approx0{,}0089$."
+    },
+    {
+      "id": "cal-ej-t6-09",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "title": "Regla de Simpson",
+      "statement": "Aproxima $\\displaystyle\\int_0^1e^x\\,dx$ con la regla de Simpson y $n=4$ subintervalos.",
+      "type": "boletin",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "La fórmula es $S_4=\\frac{h}{3}\\left[f_0+4f_1+2f_2+4f_3+f_4\\right]$.",
+        "Usa los mismos valores del ejercicio del trapecio."
+      ],
+      "quickAnswer": "≈1,7183",
+      "solution": "Con $h=0{,}25$:\n$$S_4=\\frac{0{,}25}{3}\\left[1+4(1{,}2840)+2(1{,}6487)+4(2{,}1170)+2{,}7183\\right].$$\nEl corchete vale\n$$1+5{,}1361+3{,}2974+8{,}4680+2{,}7183=20{,}6198.$$\nPor tanto:\n$$S_4=\\frac{0{,}25}{3}\\cdot20{,}6198\\approx1{,}7183.$$\n\n**Resultado:** $S_4\\approx1{,}7183$, prácticamente el valor exacto $e-1$."
+    },
+    {
+      "id": "cal-ej-t6-10",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "title": "Radio de convergencia de series",
+      "statement": "Determina el radio de convergencia de las series:\n\n(a) $\\displaystyle\\sum_{n=0}^{\\infty}\\frac{x^n}{n!}$.\n(b) $\\displaystyle\\sum_{n=0}^{\\infty}n!\\,x^n$.\n(c) $\\displaystyle\\sum_{n=1}^{\\infty}\\frac{x^n}{n}$.",
+      "type": "boletin",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Aplica el criterio del cociente.",
+        "El radio es $R=1/L$, donde $L=\\lim\\left|\\frac{a_{n+1}}{a_n}\\right|$."
+      ],
+      "quickAnswer": "∞; 0; 1",
+      "solution": "(a) Con $a_n=\\frac1{n!}$:\n$$\\left|\\frac{a_{n+1}}{a_n}\\right|=\\frac{1}{n+1}\\to0,$$\nluego $R=\\infty$.\n\n(b) Con $a_n=n!$:\n$$\\left|\\frac{a_{n+1}}{a_n}\\right|=n+1\\to\\infty,$$\nluego $R=0$ (solo converge en $x=0$).\n\n(c) Con $a_n=\\frac1n$:\n$$\\left|\\frac{a_{n+1}}{a_n}\\right|=\\frac{n}{n+1}\\to1,$$\nluego $R=1$.\n\n**Resultado:** (a) $R=\\infty$; (b) $R=0$; (c) $R=1$."
+    },
+    {
+      "id": "cal-ej-t6-11",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "title": "Suma de una serie geométrica",
+      "statement": "Calcula\n$$\\sum_{n=0}^{\\infty}\\left(\\frac12\\right)^n.$$",
+      "type": "boletin",
+      "difficulty": "facil",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Es una serie geométrica de razón $r=1/2$.",
+        "La suma es $\\frac{a_0}{1-r}$."
+      ],
+      "quickAnswer": "2",
+      "solution": "Es una serie geométrica con primer término $a_0=1$ y razón $r=\\frac12$:\n$$\\sum_{n=0}^{\\infty}r^n=\\frac{1}{1-r}=\\frac{1}{1-1/2}=2.$$\n\n**Resultado:** $2$."
+    },
+    {
+      "id": "cal-ej-t6-12",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "title": "Términos necesarios para aproximar e",
+      "statement": "¿Cuántos términos de la serie $e=\\sum_{k=0}^{\\infty}\\frac{1}{k!}$ se necesitan para aproximar $e$ con un error menor que $10^{-3}$?",
+      "type": "desarrollo",
+      "difficulty": "dificil",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "El error al truncar en $n$ está acotado por $\\frac{e}{(n+1)!}$.",
+        "Busca el menor $n$ con $(n+1)!>1000e$."
+      ],
+      "quickAnswer": "7 términos (k=0,...,6)",
+      "solution": "Si truncamos en $n$, el resto está acotado por\n$$R_n\\le\\frac{e}{(n+1)!}.$$\nQueremos\n$$\\frac{e}{(n+1)!}<10^{-3}\\quad\\Longleftrightarrow\\quad(n+1)!>1000e\\approx2718.$$\nComo $6!=720$ y $7!=5040$, hace falta $(n+1)!=7!$, es decir, $n=6$. Por tanto se usan los términos $k=0,1,\\dots,6$, es decir, $7$ términos.\n\n**Resultado:** $7$ términos ($k=0$ hasta $6$)."
+    }
+  ]
+}

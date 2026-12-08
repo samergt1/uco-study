@@ -1,0 +1,194 @@
+{
+  "tema": "Cálculo · Tema 1: Derivación de una variable",
+  "exercises": [
+    {
+      "id": "cal-ej-t1-01",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "title": "Derivada de un producto de polinomios",
+      "statement": "Calcula la derivada de\n$$f(x)=(x^3-3x)(x+2).$$",
+      "type": "boletin",
+      "difficulty": "facil",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Puedes expandir el producto y derivar término a término, o aplicar la regla del producto.",
+        "Regla del producto: $(uv)'=u'v+uv'$."
+      ],
+      "quickAnswer": "4x^3+6x^2-6x-6",
+      "solution": "Expandiendo:\n$$f(x)=x^4+2x^3-3x^2-6x.$$\nDerivando término a término:\n$$f'(x)=4x^3+6x^2-6x-6.$$\n\n**Resultado:** $f'(x)=4x^3+6x^2-6x-6$."
+    },
+    {
+      "id": "cal-ej-t1-02",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "title": "Derivada de un cociente con arcocoseno",
+      "statement": "Calcula la derivada de\n$$f(x)=\\frac{x^2}{\\arccos x}.$$",
+      "type": "desarrollo",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Aplica la regla del cociente: $\\left(\\frac{u}{v}\\right)'=\\frac{u'v-uv'}{v^2}$.",
+        "Recuerda que $(\\arccos x)'=-\\frac{1}{\\sqrt{1-x^2}}$."
+      ],
+      "solution": "Con $u=x^2$ y $v=\\arccos x$:\n$$u'=2x,\\qquad v'=-\\frac{1}{\\sqrt{1-x^2}}.$$\nEntonces:\n$$f'(x)=\\frac{2x\\arccos x-x^2\\left(-\\frac{1}{\\sqrt{1-x^2}}\\right)}{(\\arccos x)^2}\n=\\frac{2x\\arccos x+\\frac{x^2}{\\sqrt{1-x^2}}}{(\\arccos x)^2}.$$\n\n**Resultado:** $f'(x)=\\dfrac{2x\\arccos x+\\dfrac{x^2}{\\sqrt{1-x^2}}}{(\\arccos x)^2}$."
+    },
+    {
+      "id": "cal-ej-t1-03",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "title": "Derivada de x³ cos(x²)",
+      "statement": "Calcula la derivada de\n$$f(x)=x^3\\cos(x^2).$$",
+      "type": "desarrollo",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Usa la regla del producto y, dentro de ella, la regla de la cadena.",
+        "$(\\cos(x^2))'=-\\operatorname{sen}(x^2)\\cdot 2x$."
+      ],
+      "solution": "Aplicando la regla del producto:\n$$f'(x)=3x^2\\cos(x^2)+x^3\\bigl(-\\operatorname{sen}(x^2)\\cdot 2x\\bigr).$$\nSimplificando:\n$$f'(x)=3x^2\\cos(x^2)-2x^4\\operatorname{sen}(x^2).$$\n\n**Resultado:** $f'(x)=3x^2\\cos(x^2)-2x^4\\operatorname{sen}(x^2)$."
+    },
+    {
+      "id": "cal-ej-t1-04",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "title": "Derivada de 3x partido por una raíz",
+      "statement": "Calcula la derivada de\n$$f(x)=\\frac{3x}{\\sqrt{x^2+1}}.$$",
+      "type": "desarrollo",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Aplica la regla del cociente.",
+        "$(\\sqrt{x^2+1})'=\\dfrac{x}{\\sqrt{x^2+1}}$."
+      ],
+      "solution": "Con $u=3x$ y $v=\\sqrt{x^2+1}$:\n$$u'=3,\\qquad v'=\\frac{x}{\\sqrt{x^2+1}}.$$\nPor la regla del cociente:\n$$f'(x)=\\frac{3\\sqrt{x^2+1}-3x\\cdot\\frac{x}{\\sqrt{x^2+1}}}{x^2+1}\n=\\frac{3(x^2+1)-3x^2}{(x^2+1)^{3/2}}\n=\\frac{3}{(x^2+1)^{3/2}}.$$\n\n**Resultado:** $f'(x)=\\dfrac{3}{(x^2+1)^{3/2}}$."
+    },
+    {
+      "id": "cal-ej-t1-05",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "title": "Derivada de un cociente trigonométrico",
+      "statement": "Calcula la derivada de\n$$f(x)=\\frac{1+\\operatorname{sen}x}{x+\\cos x}.$$",
+      "type": "desarrollo",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Regla del cociente.",
+        "Al simplificar, usa $\\cos^2x+\\operatorname{sen}^2x=1$."
+      ],
+      "solution": "Con $u=1+\\operatorname{sen}x$ y $v=x+\\cos x$:\n$$u'=\\cos x,\\qquad v'=1-\\operatorname{sen}x.$$\nEntonces:\n$$f'(x)=\\frac{\\cos x(x+\\cos x)-(1+\\operatorname{sen}x)(1-\\operatorname{sen}x)}{(x+\\cos x)^2}.$$\nComo $(1+\\operatorname{sen}x)(1-\\operatorname{sen}x)=1-\\operatorname{sen}^2x=\\cos^2x$:\n$$f'(x)=\\frac{x\\cos x+\\cos^2x-\\cos^2x}{(x+\\cos x)^2}\n=\\frac{x\\cos x}{(x+\\cos x)^2}.$$\n\n**Resultado:** $f'(x)=\\dfrac{x\\cos x}{(x+\\cos x)^2}$."
+    },
+    {
+      "id": "cal-ej-t1-06",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "title": "Derivada implícita y recta tangente",
+      "statement": "Dada la circunferencia $x^2+y^2=25$:\n\n1. Calcula $\\dfrac{dy}{dx}$ por derivación implícita.\n2. Halla la recta tangente en el punto $(3,4)$.",
+      "type": "boletin",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Deriva ambos miembros respecto de $x$, tratando $y$ como función de $x$.",
+        "En el punto $(3,4)$ ya sabes el valor de $x$ y de $y$."
+      ],
+      "quickAnswer": "-3/4",
+      "solution": "Derivando implícitamente:\n$$2x+2y\\,y'=0\\quad\\Longrightarrow\\quad y'=-\\frac{x}{y}.$$\nEn $(3,4)$:\n$$y'=-\\frac{3}{4}.$$\nLa recta tangente es:\n$$y-4=-\\frac{3}{4}(x-3)\\quad\\Longrightarrow\\quad y=-\\frac{3}{4}x+\\frac{25}{4}.$$\n\n**Resultado:** $y'=-\\dfrac{x}{y}$; en $(3,4)$, pendiente $-3/4$ y tangente $y=-\\frac34x+\\frac{25}{4}$."
+    },
+    {
+      "id": "cal-ej-t1-07",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "title": "Derivada de la función inversa",
+      "statement": "Sea $f(x)=x^3+x$. Sabiendo que $f(1)=2$, calcula $(f^{-1})'(2)$.",
+      "type": "desarrollo",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Teorema de la función inversa: $(f^{-1})'(y_0)=\\dfrac{1}{f'(x_0)}$, con $y_0=f(x_0)$.",
+        "Calcula $f'(x)$ y evalúa en $x_0=1$."
+      ],
+      "quickAnswer": "1/4",
+      "solution": "$f'(x)=3x^2+1$, luego $f'(1)=3+1=4$. Como $f(1)=2$, el teorema de la función inversa da:\n$$(f^{-1})'(2)=\\frac{1}{f'(1)}=\\frac{1}{4}.$$\n\n**Resultado:** $(f^{-1})'(2)=\\dfrac14$."
+    },
+    {
+      "id": "cal-ej-t1-08",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "title": "Puntos con tangente horizontal",
+      "statement": "Halla los puntos en los que la gráfica de\n$$f(x)=\\frac{x^2}{x-1}$$\ntiene recta tangente horizontal.",
+      "type": "boletin",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Tangente horizontal significa $f'(x)=0$.",
+        "Deriva con la regla del cociente y factoriza el numerador."
+      ],
+      "quickAnswer": "x=0 y x=2",
+      "solution": "Derivando:\n$$f'(x)=\\frac{2x(x-1)-x^2}{(x-1)^2}=\\frac{x^2-2x}{(x-1)^2}=\\frac{x(x-2)}{(x-1)^2}.$$\nIgualando a cero (con $x\\neq1$):\n$$x(x-2)=0\\quad\\Longrightarrow\\quad x=0\\ \\text{o}\\ x=2.$$\nLos puntos son $(0,0)$ y $(2,4)$.\n\n**Resultado:** tangente horizontal en $x=0$ y $x=2$; puntos $(0,0)$ y $(2,4)$."
+    },
+    {
+      "id": "cal-ej-t1-09",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "title": "Monotonía y extremos relativos",
+      "statement": "Estudia la monotonía y los extremos relativos de\n$$f(x)=x^3-5x^2+8x-4.$$",
+      "type": "boletin",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Calcula $f'(x)$ y factorízala.",
+        "Usa el signo de $f'$ o el criterio de la segunda derivada."
+      ],
+      "solution": "Primera derivada:\n$$f'(x)=3x^2-10x+8=(3x-4)(x-2).$$\nPuntos críticos: $x=\\frac43$ y $x=2$.\nSegunda derivada:\n$$f''(x)=6x-10.$$\n- En $x=\\frac43$: $f''\\left(\\frac43\\right)=8-10=-2<0\\Rightarrow$ **máximo relativo**. $f\\left(\\frac43\\right)=\\frac{4}{27}$.\n- En $x=2$: $f''(2)=12-10=2>0\\Rightarrow$ **mínimo relativo**. $f(2)=0$.\n\nMonotonía: $f'>0$ en $(-\\infty,4/3)\\cup(2,\\infty)$ (creciente) y $f'<0$ en $(4/3,2)$ (decreciente).\n\n**Resultado:** máximo en $\\left(\\frac43,\\frac{4}{27}\\right)$ y mínimo en $(2,0)$."
+    },
+    {
+      "id": "cal-ej-t1-10",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "title": "Curvatura y punto de inflexión",
+      "statement": "Estudia la curvatura y halla el punto de inflexión de\n$$f(x)=x^3-5x^2+8x-4.$$",
+      "type": "desarrollo",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "La curvatura depende del signo de $f''$.",
+        "El punto de inflexión es donde cambia el signo de $f''$."
+      ],
+      "solution": "$f'(x)=3x^2-10x+8$ y $f''(x)=6x-10$.\n$$f''(x)=0\\quad\\Longrightarrow\\quad x=\\frac53.$$\n- Si $x<\\frac53$, $f''<0$: cóncava (hacia abajo).\n- Si $x>\\frac53$, $f''>0$: convexa (hacia arriba).\nComo cambia la concavidad, hay un punto de inflexión en $x=\\frac53$. Además $f\\left(\\frac53\\right)=\\frac{2}{27}$.\n\n**Resultado:** inflexión en $\\left(\\frac53,\\frac{2}{27}\\right)$; cóncava en $(-\\infty,5/3)$ y convexa en $(5/3,\\infty)$."
+    },
+    {
+      "id": "cal-ej-t1-11",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "title": "Optimización del coste de almacenamiento",
+      "statement": "El coste mensual de almacenamiento viene dado por\n$$C(x)=2x+\\frac{300000}{x},$$\ndonde $x$ son los GB enviados por lote. El sistema solo permite lotes de hasta 300 GB.\n\n1. ¿Qué cantidad minimiza el coste con la red actual?\n2. ¿Y si se mejora la red y se permiten lotes de hasta 400 GB?",
+      "type": "boletin",
+      "difficulty": "dificil",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Deriva $C(x)$ e iguala a cero para obtener el mínimo sin restricciones.",
+        "Comprueba si ese punto crítico cae dentro del intervalo permitido."
+      ],
+      "quickAnswer": "300",
+      "solution": "Derivando:\n$$C'(x)=2-\\frac{300000}{x^2}.$$\n$C'(x)=0$ da $x^2=150000$, es decir, $x=100\\sqrt{15}\\approx387{,}3$ GB. Además $C''(x)=\\frac{600000}{x^3}>0$, luego es un mínimo.\n\n1. **Con $x\\le300$:** el punto crítico $387{,}3$ no está en el intervalo. En $(0,300]$ la derivada es negativa, así que $C$ decrece y el mínimo se alcanza en $x=300$ GB. $C(300)=1600$.\n2. **Con $x\\le400$:** el punto crítico sí está permitido, luego el mínimo se alcanza en $x=100\\sqrt{15}\\approx387{,}3$ GB. $C_{\\min}=4\\sqrt{150000}=400\\sqrt{15}\\approx1549{,}2$.\n\n**Resultado:** con 300 GB, mínimo en $x=300$; con 400 GB, mínimo en $x=100\\sqrt{15}\\approx387{,}3$ GB."
+    },
+    {
+      "id": "cal-ej-t1-12",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "title": "Rectángulo de área máxima con perímetro fijo",
+      "statement": "Demuestra que, entre todos los rectángulos con un perímetro fijo, el de área máxima es el cuadrado.",
+      "type": "boletin",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "Si los lados son $x$ e $y$, el perímetro fijo es $2x+2y=P$.",
+        "Despeja $y$ en función de $x$ y maximiza $A(x)=xy$."
+      ],
+      "quickAnswer": "cuadrado",
+      "solution": "Sea $P$ el perímetro fijo y sean $x$ e $y$ los lados. Entonces\n$$2x+2y=P\\quad\\Longrightarrow\\quad y=\\frac P2-x.$$\nEl área es\n$$A(x)=x\\left(\\frac P2-x\\right)=\\frac P2x-x^2,\\qquad 0<x<\\frac P2.$$\nDerivando:\n$$A'(x)=\\frac P2-2x.$$\n$A'(x)=0\\Rightarrow x=\\frac P4$. Como $A''(x)=-2<0$, es un máximo. Entonces\n$$y=\\frac P2-\\frac P4=\\frac P4=x.$$\n\n**Resultado:** el área máxima se alcanza cuando $x=y$, es decir, cuando el rectángulo es un cuadrado."
+    },
+    {
+      "id": "cal-ej-t1-13",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "title": "Tangente paralela a la bisectriz",
+      "statement": "¿En qué puntos de la gráfica de $f(x)=x-e^x$ la recta tangente es paralela a la bisectriz del primer cuadrante?",
+      "type": "boletin",
+      "difficulty": "media",
+      "year": "Curso 2025-2026",
+      "hints": [
+        "La bisectriz del primer cuadrante es $y=x$, con pendiente $1$.",
+        "Plantea $f'(x)=1$ y estudia si tiene solución."
+      ],
+      "quickAnswer": "no existe",
+      "solution": "La pendiente de la bisectriz $y=x$ es $1$. Por tanto, buscamos $x$ tal que\n$$f'(x)=1.$$\nComo $f'(x)=1-e^x$:\n$$1-e^x=1\\quad\\Longrightarrow\\quad e^x=0.$$\nLa exponencial nunca vale $0$, así que no existe ningún punto con tangente paralela a esa recta.\n\n**Resultado:** no existe ningún punto."
+    }
+  ]
+}
