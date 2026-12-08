@@ -13,7 +13,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Primero se evalúa `a / b` como división entera (`5 / 2 == 2`) y después el cast `(float)` lo convierte en `2.0`.",
-      "difficulty": "facil",
       "source": "examen",
       "year": "2024-2025"
     },
@@ -29,7 +28,6 @@
       ],
       "correctIndex": 1,
       "explanation": "El bucle `do-while` evalúa la condición al final de cada iteración, garantizando al menos 1 ejecución.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -45,7 +43,6 @@
       ],
       "correctIndex": 2,
       "explanation": "`a` se pasa por valor (no cambia en `main`), mientras que `b` se pasa por referencia mediante `&b` (cambia a `14`).",
-      "difficulty": "facil",
       "source": "examen",
       "year": "2024-2025"
     },
@@ -61,7 +58,6 @@
       ],
       "correctIndex": 3,
       "explanation": "`strcmp` compara lexicográficamente dos cadenas y retorna `0` si son idénticas (ojo: en un `if`, `strcmp(s1, s2) == 0` significa iguales).",
-      "difficulty": "facil",
       "source": "practica"
     },
     {
@@ -76,7 +72,6 @@
       ],
       "correctIndex": 0,
       "explanation": "La cadena `\"hola\"` tiene 4 letras más el terminador nulo `'\\0'` en el índice `4`, ocupando exactamente los 5 bytes.",
-      "difficulty": "facil",
       "source": "boletin"
     },
     {
@@ -91,7 +86,6 @@
       ],
       "correctIndex": 1,
       "explanation": "El operador flecha `->` desreferencia el puntero y accede al campo. `*p.nota` falla por precedencia porque `.` tiene mayor prioridad que `*`.",
-      "difficulty": "media",
       "source": "examen",
       "year": "2024-2025"
     }

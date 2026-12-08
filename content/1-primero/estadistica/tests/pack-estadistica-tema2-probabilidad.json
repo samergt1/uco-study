@@ -1,0 +1,517 @@
+{
+  "tema": "Estadística · Tema 2: Probabilidad y Bayes",
+  "type": "test",
+  "source": "teoria",
+  "questions": [
+    {
+      "id": "estad-t2-01",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "La regla de Laplace calcula la probabilidad de un suceso como:",
+      "options": [
+        "Casos favorables dividido entre casos posibles",
+        "Casos favorables multiplicado por casos posibles",
+        "Casos posibles dividido entre casos favorables",
+        "Casos favorables menos casos posibles"
+      ],
+      "correctIndex": 0,
+      "explanation": "La regla de Laplace es válida cuando todos los resultados elementales son equiprobables.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-02",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "La probabilidad del suceso complementario de $A$ es:",
+      "options": [
+        "$P(A^c)=1/P(A)$",
+        "$P(A^c)=P(A)-1$",
+        "$P(A^c)=1-P(A)$",
+        "$P(A^c)=P(A)/2$"
+      ],
+      "correctIndex": 2,
+      "explanation": "El suceso complementario agrupa todo lo que no es A; ambas probabilidades suman 1.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-03",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "Para dos sucesos cualesquiera $A$ y $B$ se cumple:",
+      "options": [
+        "$P(A\\cup B)=P(A)P(B)-P(A\\cap B)$",
+        "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$",
+        "$P(A\\cup B)=P(A)+P(B)+P(A\\cap B)$",
+        "$P(A\\cup B)=P(A)-P(B)+P(A\\cap B)$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Es la ley aditiva general; se resta la intersección para no contarla dos veces.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-04",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "Si $A$ y $B$ son incompatibles, entonces:",
+      "options": [
+        "$P(A\\cup B)=P(A)+P(B)$",
+        "$P(A\\cup B)=P(A)-P(B)$",
+        "$P(A\\cup B)=P(A)P(B)$",
+        "$P(A\\cup B)=1-P(A)P(B)$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Incompatibles significa $A\\cap B=\\emptyset$, luego la intersección tiene probabilidad cero.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-05",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "La probabilidad condicionada $P(A|B)$ se define como:",
+      "options": [
+        "$P(A|B)=P(B)/P(A\\cap B)$",
+        "$P(A|B)=P(A\\cup B)/P(B)$",
+        "$P(A|B)=P(A)P(B)/P(B)$",
+        "$P(A|B)=P(A\\cap B)/P(B)$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Requiere $P(B)>0$; expresa la probabilidad de A dentro del espacio reducido B.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-06",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "Dos sucesos $A$ y $B$ son independientes si:",
+      "options": [
+        "$P(A\\cap B)=P(A)P(B)$",
+        "$P(A\\cap B)=P(A)-P(B)$",
+        "$P(A\\cap B)=0$",
+        "$P(A\\cap B)=P(A)+P(B)$"
+      ],
+      "correctIndex": 0,
+      "explanation": "La independencia multiplica probabilidades; la incompatibilidad implica intersección vacía.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-07",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "Si $A$ y $B$ son independientes, entonces $P(A|B)$ es igual a:",
+      "options": [
+        "$P(B)$",
+        "$1-P(B)$",
+        "$P(A\\cap B)$",
+        "$P(A)$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Saber que ocurrió B no altera la probabilidad de A cuando ambos sucesos son independientes.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-08",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "El teorema de la probabilidad total permite calcular:",
+      "options": [
+        "$P(B)=\\prod_i P(E_i)P(B|E_i)$",
+        "$P(B)=\\sum_i P(E_i)+P(B|E_i)$",
+        "$P(B)=\\sum_i P(E_i)P(B|E_i)$",
+        "$P(B)=P(B|E_i)/\\sum_i P(E_i)$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Se aplica con un sistema completo de sucesos $E_i$ que forman una partición del espacio muestral.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-09",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "El teorema de Bayes permite calcular:",
+      "options": [
+        "El número de casos posibles de un experimento",
+        "Probabilidades previas a partir de frecuencias absolutas",
+        "La media de una variable aleatoria discreta",
+        "Probabilidades a posteriori a partir de probabilidades previas"
+      ],
+      "correctIndex": 3,
+      "explanation": "Actualiza $P(E_j)$ con la información observada: $P(E_j|B)$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-10",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "Si $A$ y $B$ son incompatibles y ambos tienen probabilidad positiva, entonces:",
+      "options": [
+        "Su unión tiene probabilidad cero",
+        "Son necesariamente independientes",
+        "No pueden ser independientes",
+        "Su intersección tiene probabilidad uno"
+      ],
+      "correctIndex": 2,
+      "explanation": "Si fueran independientes, $P(A\\cap B)=P(A)P(B)>0$, incompatible con $P(A\\cap B)=0$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-11",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "El conteo sin orden y sin repetición se realiza mediante:",
+      "options": [
+        "Variaciones sin repetición",
+        "Combinaciones sin repetición",
+        "Variaciones con repetición",
+        "Permutaciones con repetición"
+      ],
+      "correctIndex": 1,
+      "explanation": "Las combinaciones eligen subconjuntos donde el orden no distingue una elección de otra.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-12",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "El conteo con orden y sin repetición se realiza mediante:",
+      "options": [
+        "Combinaciones con repetición",
+        "Combinaciones sin repetición",
+        "Permutaciones con repetición",
+        "Variaciones sin repetición"
+      ],
+      "correctIndex": 3,
+      "explanation": "Importa el orden y no se repiten elementos: $V_{m,n}=m!/(m-n)!$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-13",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "El conteo con orden y con repetición se realiza mediante:",
+      "options": [
+        "Variaciones con repetición",
+        "Combinaciones con repetición",
+        "Variaciones sin repetición",
+        "Permutaciones sin repetición"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cada posición admite cualquiera de los $m$ elementos: $VR_{m,n}=m^n$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-14",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "El conteo sin orden y con repetición se realiza mediante:",
+      "options": [
+        "Combinaciones con repetición",
+        "Permutaciones con repetición",
+        "Variaciones con repetición",
+        "Combinaciones sin repetición"
+      ],
+      "correctIndex": 0,
+      "explanation": "Se eligen subconjuntos pudiendo repetir elementos: $CR_{m,n}=\\binom{m+n-1}{n}$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-15",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "El número de permutaciones de $n$ elementos distintos es:",
+      "options": [
+        "$2^n$",
+        "$n!$",
+        "$n(n-1)$",
+        "$n^2$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Las permutaciones ordenan todos los elementos: $P_n=n!$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-16",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "Las combinaciones de $m$ elementos tomados de $n$ en $n$ son:",
+      "options": [
+        "$C_{m,n}=\\dfrac{m!}{n!(m-n)!}$",
+        "$C_{m,n}=m^n$",
+        "$C_{m,n}=\\dfrac{m!}{(m-n)!}$",
+        "$C_{m,n}=\\dfrac{n!}{m!(m-n)!}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "No importa el orden; el denominador descuenta las ordenaciones de cada subconjunto.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-17",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "Las variaciones de $m$ elementos tomados de $n$ en $n$ son:",
+      "options": [
+        "$V_{m,n}=\\dfrac{n!}{(m-n)!}$",
+        "$V_{m,n}=m^n$",
+        "$V_{m,n}=\\dfrac{m!}{n!(m-n)!}$",
+        "$V_{m,n}=\\dfrac{m!}{(m-n)!}$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Importa el orden y no hay repetición; coinciden con las permutaciones cuando $n=m$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-18",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "La probabilidad del suceso imposible es:",
+      "options": [
+        "Depende del experimento",
+        "$1$",
+        "$0$",
+        "$0.5$"
+      ],
+      "correctIndex": 2,
+      "explanation": "El suceso imposible no contiene resultados favorables.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-19",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "La probabilidad del espacio muestral es:",
+      "options": [
+        "$1$",
+        "Igual al número de sucesos",
+        "$0$",
+        "$0.5$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Es el suceso seguro; la probabilidad total se normaliza a 1.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-20",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "Si $P(A)=0.4$ y $P(B)=0.5$ y son independientes, $P(A\\cap B)$ vale:",
+      "options": [
+        "$0.2$",
+        "$0.7$",
+        "$0.1$",
+        "$0.9$"
+      ],
+      "correctIndex": 0,
+      "explanation": "En independencia se multiplica: $0.4\\cdot0.5=0.2$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-21",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "Si $P(A\\cap B)=0.12$ y $P(B)=0.4$, entonces $P(A|B)$ vale:",
+      "options": [
+        "$0.52$",
+        "$0.3$",
+        "$0.048$",
+        "$0.8$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$P(A|B)=0.12/0.4=0.3$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-22",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "Si $P(A)=0.5$, $P(B)=0.4$ y $P(A\\cap B)=0.2$, entonces $P(A\\cup B)$ vale:",
+      "options": [
+        "$0.9$",
+        "$0.7$",
+        "$0.2$",
+        "$1.1$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ley aditiva: $0.5+0.4-0.2=0.7$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-23",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "Si $P(A)=0.3$, $P(B)=0.5$ y $P(A\\cap B)=0.15$, los sucesos son:",
+      "options": [
+        "Independientes",
+        "Exhaustivos",
+        "Dependientes",
+        "Incompatibles"
+      ],
+      "correctIndex": 0,
+      "explanation": "$0.3\\cdot0.5=0.15=P(A\\cap B)$, por lo que son independientes.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-24",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "Dos máquinas producen el 60 % y el 40 %. Sus tasas de defectuosos son 2 % y 5 %. La probabilidad de pieza defectuosa es:",
+      "options": [
+        "$0.035$",
+        "$0.020$",
+        "$0.032$",
+        "$0.070$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Probabilidad total: $0.6\\cdot0.02+0.4\\cdot0.05=0.032$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-25",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "Con los datos anteriores, si una pieza es defectuosa, la probabilidad de que venga de la primera máquina es:",
+      "options": [
+        "$0.600$",
+        "$0.625$",
+        "$0.375$",
+        "$0.300$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bayes: $0.012/0.032=0.375$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-26",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "Si $P(A)=0.35$, la probabilidad de su complementario es:",
+      "options": [
+        "$1.35$",
+        "$0.65$",
+        "$0.75$",
+        "$0.35$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$P(A^c)=1-0.35=0.65$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-27",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "Si $A$ y $B$ son incompatibles con $P(A)=0.2$ y $P(B)=0.6$, $P(A\\cup B)$ vale:",
+      "options": [
+        "$0.32$",
+        "$0.8$",
+        "$0.12$",
+        "$0.4$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Al ser incompatibles, se suman directamente: $0.2+0.6=0.8$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-28",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "Dos sucesos son exhaustivos cuando:",
+      "options": [
+        "No pueden ocurrir de forma simultánea",
+        "Su intersección es el conjunto vacío",
+        "Tienen exactamente la misma probabilidad",
+        "Su unión coincide con el espacio muestral"
+      ],
+      "correctIndex": 3,
+      "explanation": "Exhaustivos cubren todos los resultados posibles; pueden o no ser incompatibles.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-29",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "En una baraja española de 40 cartas, la probabilidad de extraer un as es:",
+      "options": [
+        "$0.40$",
+        "$0.025$",
+        "$0.25$",
+        "$0.10$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hay 4 ases entre 40 cartas: $4/40=0.10$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-30",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "Al lanzar dos monedas equilibradas, la probabilidad de obtener dos caras es:",
+      "options": [
+        "$1/3$",
+        "$1/4$",
+        "$1/2$",
+        "$1/8$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Los casos posibles son CC, CX, XC y XX; solo uno es favorable.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-31",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "En una urna hay 3 bolas rojas y 2 azules. La probabilidad de extraer una azul es:",
+      "options": [
+        "$0.2$",
+        "$0.8$",
+        "$0.4$",
+        "$0.6$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hay 2 azules entre 5 bolas: $2/5=0.4$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-32",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "¿De cuántas formas pueden elegirse 3 personas de un grupo de 10 sin importar el orden?",
+      "options": [
+        "$720$",
+        "$120$",
+        "$30$",
+        "$1000$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Son combinaciones: $C_{10,3}=10!/(3!\\cdot7!)=120$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-33",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "¿De cuántas formas pueden ordenarse 4 libros distintos en una estantería?",
+      "options": [
+        "$12$",
+        "$256$",
+        "$4$",
+        "$24$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Son permutaciones de 4 elementos: $4!=24$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t2-34",
+      "tema": "Tema 2: Probabilidad y teorema de Bayes",
+      "question": "¿Cuántas variaciones de 2 elementos pueden formarse con 5 elementos distintos?",
+      "options": [
+        "$120$",
+        "$10$",
+        "$20$",
+        "$25$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$V_{5,2}=5\\cdot4=20$, pues importa el orden y no hay repetición.",
+      "source": "teoria",
+      "year": "2025-2026"
+    }
+  ]
+}

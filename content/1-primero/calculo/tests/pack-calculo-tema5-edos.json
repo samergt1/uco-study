@@ -15,7 +15,6 @@
       ],
       "correctIndex": 0,
       "explanation": "El orden es el de la derivada de mayor orden que aparece: $y''$, es decir, 2.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -31,7 +30,6 @@
       ],
       "correctIndex": 1,
       "explanation": "Al integrar una vez aparece una constante de integración; una solución particular fija su valor.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -47,7 +45,6 @@
       ],
       "correctIndex": 2,
       "explanation": "Se busca la solución particular que pasa por el punto $(x_0,y_0)$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -63,7 +60,6 @@
       ],
       "correctIndex": 3,
       "explanation": "La forma separable permite separar $dy/h(y)=g(x)\\,dx$ e integrar cada lado.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -79,7 +75,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Integrando: $y=\\int 2x\\,dx=x^2+C$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -95,7 +90,6 @@
       ],
       "correctIndex": 1,
       "explanation": "Es de variables separables: $\\frac{dy}{y}=3dx\\Rightarrow \\ln|y|=3x+C$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -111,7 +105,6 @@
       ],
       "correctIndex": 2,
       "explanation": "Su solución es $y=Ce^{-kt}$, que decrece exponencialmente.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -127,7 +120,6 @@
       ],
       "correctIndex": 3,
       "explanation": "Es lineal en $y$ y $y'$, con coeficientes funciones de $x$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -143,7 +135,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Con ese factor, el primer miembro se convierte en $(\\mu y)'$.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -159,7 +150,6 @@
       ],
       "correctIndex": 1,
       "explanation": "Es homogénea y separable: $\\frac{dy}{y}=-2dx$, luego $y=Ce^{-2x}$.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -175,7 +165,6 @@
       ],
       "correctIndex": 2,
       "explanation": "Factor integrante $e^x$: $(e^xy)'=e^{2x}$, luego $e^xy=\\frac{e^{2x}}{2}+C$ y $y=\\frac{e^x}{2}+Ce^{-x}$.",
-      "difficulty": "dificil",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -191,7 +180,6 @@
       ],
       "correctIndex": 3,
       "explanation": "La general es $y=Ce^{3x}$; con $y(0)=2$ resulta $C=2$.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -207,7 +195,6 @@
       ],
       "correctIndex": 0,
       "explanation": "$y=x^2+C$ y $y(1)=1+C=3$, de donde $C=2$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -223,7 +210,6 @@
       ],
       "correctIndex": 1,
       "explanation": "Con $f$ y $f_y$ continuas, por cada punto interior pasa una única curva integral.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -239,7 +225,6 @@
       ],
       "correctIndex": 2,
       "explanation": "La velocidad de enfriamiento es proporcional a la diferencia con la temperatura ambiente $T_m$.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -255,7 +240,6 @@
       ],
       "correctIndex": 3,
       "explanation": "El crecimiento se anula cuando $N=a/b$, que es el valor límite de la población.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -271,7 +255,6 @@
       ],
       "correctIndex": 0,
       "explanation": "$y'=ky$ tiene por solución $y=Ce^{kt}$ (crecimiento exponencial si $k>0$).",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -287,7 +270,6 @@
       ],
       "correctIndex": 1,
       "explanation": "De $e^{-kt}=1/2$ se obtiene $t=\\ln 2/k$.",
-      "difficulty": "media",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -303,7 +285,6 @@
       ],
       "correctIndex": 2,
       "explanation": "La caída de tensión en la resistencia es $Rq'$ y en el condensador $q/C$.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -319,7 +300,6 @@
       ],
       "correctIndex": 3,
       "explanation": "La inductancia aporta $L\\,dI/dt$ y la resistencia $RI$.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     }

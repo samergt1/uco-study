@@ -1,0 +1,577 @@
+{
+  "tema": "Estadística · Tema 3: Variables aleatorias y distribuciones",
+  "type": "test",
+  "source": "teoria",
+  "questions": [
+    {
+      "id": "estad-t3-01",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "Una variable aleatoria es:",
+      "options": [
+        "Un conjunto de datos numéricos obtenidos al azar",
+        "La media de los resultados de un experimento aleatorio",
+        "Una función que asigna probabilidades a cada valor de la muestra",
+        "Una función que asigna un número real a cada suceso elemental"
+      ],
+      "correctIndex": 3,
+      "explanation": "Formalmente, $X:\\Omega\\to\\mathbb{R}$ asigna un valor numérico a cada resultado del espacio muestral.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-02",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "Una variable aleatoria es continua cuando:",
+      "options": [
+        "Puede tomar cualquier valor de un intervalo de números reales",
+        "Tiene un número finito de valores posibles",
+        "Su función de cuantía es siempre constante",
+        "Solo puede tomar valores enteros y aislados"
+      ],
+      "correctIndex": 0,
+      "explanation": "Las continuas toman infinitos valores no numerables; las discretas, valores aislados.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-03",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "La función de densidad de una variable continua cumple que:",
+      "options": [
+        "Su suma en todos los puntos vale 1",
+        "Su integral en todo el campo real vale 1",
+        "Es siempre menor o igual que 1",
+        "Coincide con la probabilidad de cada punto"
+      ],
+      "correctIndex": 1,
+      "explanation": "La probabilidad es el área bajo la densidad; la densidad puede superar 1.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-04",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "La función de distribución $F(x)$ se define como:",
+      "options": [
+        "$F(x)=P(X\\ge x)$",
+        "$F(x)=P(X\\le x)$",
+        "$F(x)=1-P(X\\le x)$",
+        "$F(x)=P(X=x)$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Acumula la probabilidad hasta el valor $x$; es no decreciente y tiende a 0 y 1.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-05",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "Una función de distribución $F(x)$ es:",
+      "options": [
+        "Constante en todo su dominio de definición",
+        "Decreciente y con límites 1 y 0 en los extremos",
+        "Siempre negativa entre sus dos límites",
+        "No decreciente y con límites 0 y 1 en los extremos"
+      ],
+      "correctIndex": 3,
+      "explanation": "Por definición, $F$ acumula probabilidad: no puede disminuir y está entre 0 y 1.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-06",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "Para una variable aleatoria continua, la probabilidad de un punto concreto $P(X=a)$ es:",
+      "options": [
+        "$F(a)$",
+        "$0$",
+        "Depende del valor de $a$",
+        "$f(a)$"
+      ],
+      "correctIndex": 1,
+      "explanation": "En variables continuas la probabilidad puntual es nula; solo tienen probabilidad los intervalos.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-07",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "La esperanza de una variable discreta se calcula como:",
+      "options": [
+        "$E[X]=\\sum_i x_i^2P(X=x_i)$",
+        "$E[X]=\\sum_i P(X=x_i)$",
+        "$E[X]=\\sum_i x_iP(X=x_i)$",
+        "$E[X]=\\prod_i x_iP(X=x_i)$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Es la media ponderada de los valores por sus probabilidades.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-08",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "La varianza de una variable aleatoria se calcula como:",
+      "options": [
+        "$V(X)=(E[X^2])^2-E[X]$",
+        "$V(X)=E[X^2]-(E[X])^2$",
+        "$V(X)=E[X]-(E[X])^2$",
+        "$V(X)=E[X^2]+(E[X])^2$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Es la esperanza de las desviaciones al cuadrado; también $E[X^2]-\\mu^2$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-09",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "En una distribución de Bernoulli de parámetro $p$:",
+      "options": [
+        "La media es $p$ y la varianza es $p(1-p)$",
+        "La media es $1-p$ y la varianza es $p(1-p)$",
+        "La media es $p(1-p)$ y la varianza es $p$",
+        "La media es $p$ y la varianza es $p^2$"
+      ],
+      "correctIndex": 0,
+      "explanation": "La Bernoulli modela un único ensayo con éxito (1) o fracaso (0).",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-10",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "En una distribución binomial $B(n,p)$:",
+      "options": [
+        "La media es $np(1-p)$ y la varianza es $np$",
+        "La media es $np$ y la varianza es $np$",
+        "La media es $np$ y la varianza es $np(1-p)$",
+        "La media es $n(1-p)$ y la varianza es $np$"
+      ],
+      "correctIndex": 2,
+      "explanation": "La binomial suma $n$ Bernoulli independientes; por ello $\\mu=np$ y $\\sigma^2=npq$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-11",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "La distribución binomial modela:",
+      "options": [
+        "El número de éxitos en $n$ ensayos independientes con dos resultados",
+        "Una variable continua con distribución simétrica",
+        "El número de ocurrencias en un intervalo de tiempo",
+        "El tiempo entre dos llegadas consecutivas de un suceso"
+      ],
+      "correctIndex": 0,
+      "explanation": "Requiere $n$ pruebas independientes con probabilidad de éxito constante $p$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-12",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "En una distribución de Poisson de parámetro $\\lambda$:",
+      "options": [
+        "La media vale $\\lambda^2$ y la varianza $\\lambda$",
+        "La media vale $\\lambda$ y la varianza $\\lambda^2$",
+        "La media y la varianza valen $\\lambda$",
+        "La media vale $1/\\lambda$ y la varianza $1/\\lambda^2$"
+      ],
+      "correctIndex": 2,
+      "explanation": "En Poisson, $E[X]=V(X)=\\lambda$; es una de sus propiedades características.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-13",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "La distribución de Poisson se usa para modelar:",
+      "options": [
+        "El número de éxitos en un número fijo de ensayos",
+        "La proporción de defectuosos en una muestra pequeña",
+        "El tiempo hasta el primer éxito en ensayos repetidos",
+        "El número de ocurrencias de un suceso en un intervalo"
+      ],
+      "correctIndex": 3,
+      "explanation": "Modela recuentos de sucesos raros e independientes en tiempo o espacio.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-14",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "La binomial se aproxima por una Poisson cuando:",
+      "options": [
+        "$n$ y $p$ muy pequeños, con $\\lambda=np$ próxima a cero",
+        "$n$ grande y $p$ pequeña, con $\\lambda=np$ moderada",
+        "$n$ pequeño y $p$ próxima a 0.5, con $\\lambda=np$ pequeña",
+        "$n$ grande y $p$ próxima a 1, con $\\lambda$ muy elevada"
+      ],
+      "correctIndex": 1,
+      "explanation": "Condiciones habituales: $n\\ge50$ o $p\\le0.1$, con $\\lambda=np$ no demasiado grande.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-15",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "En una distribución geométrica de parámetro $p$, la media es:",
+      "options": [
+        "$1/(1-p)$",
+        "$p/(1-p)$",
+        "$1/p$",
+        "$p$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Es el número esperado de ensayos hasta obtener el primer éxito.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-16",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "La distribución hipergeométrica se aplica cuando:",
+      "options": [
+        "Se cuenta el número de sucesos en un intervalo",
+        "Se modela una variable continua con media y varianza",
+        "Se muestrea con reemplazamiento en ensayos independientes",
+        "Se muestrea sin reemplazamiento en una población finita"
+      ],
+      "correctIndex": 3,
+      "explanation": "Al no reponer, los ensayos no son independientes; por eso difiere de la binomial.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-17",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "En una uniforme discreta sobre los valores $1,2,\\ldots,K$, la media es:",
+      "options": [
+        "$K/2$",
+        "$(K-1)/2$",
+        "$K^2/12$",
+        "$(K+1)/2$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Es el punto medio del conjunto; la varianza es $(K^2-1)/12$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-18",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "En una uniforme continua en $(a,b)$, la varianza es:",
+      "options": [
+        "$(b-a)^2/6$",
+        "$(b-a)^2/12$",
+        "$(a+b)^2/12$",
+        "$(b-a)/12$"
+      ],
+      "correctIndex": 1,
+      "explanation": "La varianza de la uniforme continua es $(b-a)^2/12$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-19",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "La distribución normal $N(\\mu,\\sigma^2)$ es:",
+      "options": [
+        "Simétrica respecto a su varianza $\\sigma^2$",
+        "Simétrica respecto a su media $\\mu$",
+        "Asimétrica hacia la derecha siempre",
+        "Discreta y acotada entre 0 y 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "La normal es simétrica y centrada en $\\mu$; su forma depende de $\\sigma$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-20",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "La distribución normal estándar $N(0,1)$ tiene:",
+      "options": [
+        "Media 1 y varianza 1",
+        "Media 0 y varianza 0",
+        "Media 1 y varianza 0",
+        "Media 0 y varianza 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Es la normal tipificada, usada con las tablas de la normal.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-21",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "Para tipificar una normal $N(\\mu,\\sigma^2)$ se usa:",
+      "options": [
+        "$z=(x-\\mu)/\\sigma$",
+        "$z=(x+\\mu)/\\sigma$",
+        "$z=(x-\\sigma)/\\mu$",
+        "$z=(\\mu-x)/\\sigma^2$"
+      ],
+      "correctIndex": 0,
+      "explanation": "La tipificación traslada a media 0 y escala a desviación típica 1.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-22",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "En una normal, la probabilidad $P(\\mu-\\sigma<X<\\mu+\\sigma)$ es aproximadamente:",
+      "options": [
+        "$0.95$",
+        "$0.68$",
+        "$0.50$",
+        "$0.99$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Aproximadamente el 68 % de los datos cae a una desviación típica de la media.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-23",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "En una distribución exponencial de parámetro $a$, la media es:",
+      "options": [
+        "$a$",
+        "$1/a^2$",
+        "$1/a$",
+        "$a^2$"
+      ],
+      "correctIndex": 2,
+      "explanation": "La exponencial modela tiempos de espera; media $1/a$ y varianza $1/a^2$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-24",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "La distribución chi-cuadrado se utiliza principalmente en:",
+      "options": [
+        "Contrastes de varianzas y pruebas de bondad de ajuste",
+        "Modelización del número de éxitos en $n$ ensayos",
+        "Intervalos de confianza para una proporción",
+        "Contrastes de medias con varianza conocida"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surge de sumas de normales al cuadrado y se usa en inferencia sobre varianzas y tablas.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-25",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "Al aumentar los grados de libertad, la distribución $t$ de Student:",
+      "options": [
+        "Se vuelve asimétrica hacia la derecha",
+        "Se aproxima a la normal estándar",
+        "Aumenta indefinidamente su media",
+        "Se aproxima a una chi-cuadrado"
+      ],
+      "correctIndex": 1,
+      "explanation": "Con $n$ grande, la $t$ converge a $N(0,1)$; por eso se usa z en muestras grandes.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-26",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "La distribución $F$ de Snedecor se emplea para:",
+      "options": [
+        "Ajustar una recta de regresión lineal simple",
+        "Modelizar el número de fallos por unidad de tiempo",
+        "Comparar las medias de dos poblaciones normales",
+        "Comparar las varianzas de dos poblaciones normales"
+      ],
+      "correctIndex": 3,
+      "explanation": "Es el cociente de dos chi-cuadrado independientes divididas por sus grados de libertad.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-27",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "La desigualdad de Tchebycheff establece que:",
+      "options": [
+        "$P(|X-\\mu|<k\\sigma)\\ge 1-1/k^2$",
+        "$P(|X-\\mu|<k\\sigma)\\le 1-1/k^2$",
+        "$P(|X-\\mu|>k\\sigma)\\ge 1-1/k^2$",
+        "$P(X=\\mu)\\ge 1-1/k^2$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Acota la probabilidad de estar cerca de la media sin suponer normalidad.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-28",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "La binomial se aproxima por la normal cuando:",
+      "options": [
+        "$np$ y $nq$ son suficientemente grandes",
+        "$n\\le30$ y $p$ muy próxima a 0, con $np\\le5$",
+        "$\\lambda\\ge18$ y $n\\le50$, con $p$ moderada",
+        "$p=0.5$ y $n=10$, con $np=nq=5$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Se tipifica $(X-np)/\\sqrt{npq}$ y se usa la normal cuando $np,nq\\ge5$ aproximadamente.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-29",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "En $B(n=10,p=0.2)$ la media y la varianza son:",
+      "options": [
+        "$\\mu=0.2$, $\\sigma^2=1.6$",
+        "$\\mu=2$, $\\sigma^2=2$",
+        "$\\mu=2$, $\\sigma^2=1.6$",
+        "$\\mu=1.6$, $\\sigma^2=2$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\mu=np=2$ y $\\sigma^2=npq=10\\cdot0.2\\cdot0.8=1.6$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-30",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "En una Poisson con $\\lambda=3$ la media y la varianza son:",
+      "options": [
+        "$\\mu=3$, $\\sigma^2=3$",
+        "$\\mu=3$, $\\sigma^2=1$",
+        "$\\mu=3$, $\\sigma^2=9$",
+        "$\\mu=9$, $\\sigma^2=3$"
+      ],
+      "correctIndex": 0,
+      "explanation": "En Poisson ambos momentos coinciden con $\\lambda$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-31",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "Si $X\\sim N(50,10)$, la probabilidad $P(X<60)$ es aproximadamente:",
+      "options": [
+        "$0.9772$",
+        "$0.8413$",
+        "$0.1587$",
+        "$0.3413$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$z=(60-50)/10=1$ y $P(Z<1)\\approx0.8413$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-32",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "Para la normal estándar, $P(Z>1.96)$ es aproximadamente:",
+      "options": [
+        "$0.025$",
+        "$0.05$",
+        "$0.95$",
+        "$0.975$"
+      ],
+      "correctIndex": 0,
+      "explanation": "El valor 1.96 deja el 2.5 % en cada cola; se usa en intervalos al 95 %.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-33",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "Si una variable $N(60,15)$ toma el valor 75, su valor tipificado es:",
+      "options": [
+        "$1.5$",
+        "$-1$",
+        "$1$",
+        "$0$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$z=(75-60)/15=1$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-34",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "En una uniforme continua en $(0,10)$:",
+      "options": [
+        "$\\mu=5$ y $\\sigma^2=25$",
+        "$\\mu=5$ y $\\sigma^2=100$",
+        "$\\mu=5$ y $\\sigma^2=8.33$",
+        "$\\mu=10$ y $\\sigma^2=8.33$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Media $(a+b)/2=5$ y varianza $(b-a)^2/12=100/12\\approx8.33$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-35",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "Una función de densidad puede tomar valores:",
+      "options": [
+        "Valores negativos en las colas",
+        "Solo valores enteros positivos",
+        "Únicamente entre 0 y 1",
+        "Mayores que 1 en algunos puntos"
+      ],
+      "correctIndex": 3,
+      "explanation": "La densidad no es una probabilidad; solo debe ser no negativa e integrar 1.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-36",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "Para una variable continua, $P(a<X<b)$ se obtiene:",
+      "options": [
+        "Sumando $f(a)$ y $f(b)$ y dividiendo entre 2",
+        "Evaluando $f(x)$ en el punto medio del intervalo",
+        "Restando $F(b)$ de $F(a)$ y multiplicando por $n$",
+        "Integrando $f(x)$ entre $a$ y $b$"
+      ],
+      "correctIndex": 3,
+      "explanation": "La probabilidad es el área bajo la densidad: $F(b)-F(a)$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-37",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "La función de cuantía de una binomial es:",
+      "options": [
+        "$P(X=k)=\\binom{n}{k}p^k(1-p)^{n-k}$",
+        "$P(X=k)=\\binom{k}{n}p^k(1-p)^{n-k}$",
+        "$P(X=k)=p^k(1-p)^{n-k}$",
+        "$P(X=k)=\\binom{n}{k}p^{n-k}(1-p)^k$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Combina el número de ordenaciones de los éxitos con su probabilidad.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t3-38",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "La esperanza de una variable continua se calcula como:",
+      "options": [
+        "$E[X]=F(x)-f(x)$",
+        "$E[X]=\\int_{-\\infty}^{\\infty}f(x)\\,dx$",
+        "$E[X]=\\int_{-\\infty}^{\\infty}xf(x)\\,dx$",
+        "$E[X]=\\sum_i x_iP(X=x_i)$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Se sustituye la suma por la integral ponderada por la densidad.",
+      "source": "teoria",
+      "year": "2025-2026"
+    }
+  ]
+}

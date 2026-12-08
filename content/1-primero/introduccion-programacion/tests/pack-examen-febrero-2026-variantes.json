@@ -12,7 +12,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Los divisores propios de 28 son $1 + 2 + 4 + 7 + 14 = 28$. (12 da 16, 18 da 21, 24 da 36).",
-      "difficulty": "facil",
       "source": "examen",
       "year": "Febrero 2026"
     },
@@ -28,7 +27,6 @@
       ],
       "correctIndex": 1,
       "explanation": "La exclusión (diferencia simétrica) descarta el elemento común `3` y deja los no compartidos: `1, 2, 4, 5`.",
-      "difficulty": "facil",
       "source": "examen",
       "year": "Febrero 2026"
     },
@@ -44,7 +42,6 @@
       ],
       "correctIndex": 2,
       "explanation": "Los caracteres ASCII `'0'` a `'9'` tienen códigos contiguos del 48 al 57, por lo que comparar con `'0'` y `'9'` identifica cualquier dígito.",
-      "difficulty": "facil",
       "source": "examen",
       "year": "Febrero 2026"
     },
@@ -60,7 +57,6 @@
       ],
       "correctIndex": 3,
       "explanation": "Cada elemento `md[i][j]` requiere recorrer `k` de `0` a `5` acumulando `ma[i][k] * mb[k][j]`, es decir, 3 bucles anidados ($O(n^3)$).",
-      "difficulty": "facil",
       "source": "examen",
       "year": "Febrero 2026"
     },
@@ -76,7 +72,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Se avanza `i++` desde el principio y se retrocede `j--` desde el final mientras `i < j`; si en algún paso `cad[i] != cad[j]`, no es palíndromo.",
-      "difficulty": "facil",
       "source": "examen",
       "year": "Febrero 2026"
     },
@@ -92,7 +87,6 @@
       ],
       "correctIndex": 1,
       "explanation": "`+2000` significa estrictamente mayor (`> 2000`) y `mínimo 5 años` incluye el 5 (`>= 5`), debiendo cumplirse ambas condiciones (`&&`).",
-      "difficulty": "facil",
       "source": "examen",
       "year": "Febrero 2026"
     }

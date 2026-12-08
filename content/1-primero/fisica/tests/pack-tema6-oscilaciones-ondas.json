@@ -12,7 +12,6 @@
       ],
       "correctIndex": 0,
       "explanation": "El m.a.s. es un movimiento oscilatorio repetitivo en intervalos iguales de tiempo (periódico) y cuya trayectoria tiende a ser rectilínea.",
-      "difficulty": "facil",
       "source": "examen",
       "year": "2025-2026"
     },
@@ -28,7 +27,6 @@
       ],
       "correctIndex": 1,
       "explanation": "En los extremos ($x = \\pm A$) la velocidad es cero y toda la energía es potencial. Al pasar por $x = 0$, la energía potencial es nula y toda se convierte en cinética.",
-      "difficulty": "facil",
       "source": "examen",
       "year": "2025-2026"
     },
@@ -44,7 +42,6 @@
       ],
       "correctIndex": 2,
       "explanation": "Surge al resolver la ecuación diferencial del m.a.s.: $\\frac{d^2x}{dt^2} = -(k/m)x$, donde se define $\\omega^2 = k/m$.",
-      "difficulty": "facil",
       "source": "examen",
       "year": "2025-2026"
     },
@@ -60,7 +57,6 @@
       ],
       "correctIndex": 3,
       "explanation": "Cuando el coeficiente de amortiguación $\\gamma$ es menor que la frecuencia natural $\\omega_0$, el sistema oscila con una amplitud que decrece exponencialmente.",
-      "difficulty": "facil",
       "source": "examen",
       "year": "2025-2026"
     },
@@ -76,7 +72,6 @@
       ],
       "correctIndex": 0,
       "explanation": "La solución diferencial completa $x(t)$ combina un término exponencial atenuado (transitorio) y un término senoidal de la frecuencia de la fuerza (estacionario).",
-      "difficulty": "media",
       "source": "examen",
       "year": "2025-2026"
     },
@@ -92,7 +87,6 @@
       ],
       "correctIndex": 1,
       "explanation": "A diferencia de las ondas mecánicas (sonido, muelles) que requieren medio elástico, las electromagnéticas pueden propagarse en el vacío.",
-      "difficulty": "facil",
       "source": "examen",
       "year": "2025-2026"
     },
@@ -108,7 +102,6 @@
       ],
       "correctIndex": 2,
       "explanation": "En la ecuación del oscilador amortiguado $\\ddot{x} + 2\\gamma\\dot{x} + \\omega_0^2 x = 0$ con $F_{\\text{roz}} = -b\\dot{x}$, se cumple $2\\gamma = b/m \\implies \\gamma = b/(2m)$.",
-      "difficulty": "media",
       "source": "teoria"
     },
     {
@@ -123,7 +116,6 @@
       ],
       "correctIndex": 3,
       "explanation": "La onda recorre una distancia $\\lambda$ en un periodo $T$, luego $v_{\\text{prop}} = \\lambda/T = \\lambda \\cdot f$.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -138,7 +130,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Cada componente depende solo de su propia variable, por lo que $\\nabla \\times \\vec{F} = \\vec{0}$ (es irrotacional/conservativa). Su divergencia es $2x + 2y + 1 \\neq 0$, luego no es solenoidal.",
-      "difficulty": "media",
       "source": "examen",
       "year": "2025-2026"
     },
@@ -154,7 +145,6 @@
       ],
       "correctIndex": 1,
       "explanation": "Con $d\\vec{S} = dx\\,dy\\,\\vec{k}$, tenemos $\\vec{F}\\cdot d\\vec{S} = z\\,dx\\,dy = 2\\,dx\\,dy$. El área es $(2-0)(4-1) = 6$, luego $\\Phi = 2 \\cdot 6 = 12$.",
-      "difficulty": "media",
       "source": "examen",
       "year": "2025-2026"
     },
@@ -170,7 +160,6 @@
       ],
       "correctIndex": 2,
       "explanation": "Un campo es solenoidal cuando su divergencia es nula en todo punto ($\\nabla \\cdot \\vec{A} = 0$). Si su rotacional es nulo, es irrotacional/conservativo.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -185,7 +174,6 @@
       ],
       "correctIndex": 3,
       "explanation": "En serie: $C_s = \\frac{3 \\cdot 6}{3 + 6} = 2\\,\\mu\\text{F}$. En paralelo con el de $2\\,\\mu\\text{F}$: $C_{\\text{eq}} = 2 + 2 = 4\\,\\mu\\text{F}$.",
-      "difficulty": "facil",
       "source": "examen",
       "year": "2025-2026"
     }

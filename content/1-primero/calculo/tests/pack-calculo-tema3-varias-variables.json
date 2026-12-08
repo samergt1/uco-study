@@ -15,7 +15,6 @@
       ],
       "correctIndex": 0,
       "explanation": "El argumento del logaritmo debe ser estrictamente positivo: $x+y-1>0$.",
-      "difficulty": "facil",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -31,7 +30,6 @@
       ],
       "correctIndex": 1,
       "explanation": "El radicando debe ser no negativo: $1-x^2-4y^2-36z^2\\ge 0$.",
-      "difficulty": "media",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -47,7 +45,6 @@
       ],
       "correctIndex": 2,
       "explanation": "Se deriva respecto de $x$ tratando $y$ como constante: $2xy^3$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -63,7 +60,6 @@
       ],
       "correctIndex": 3,
       "explanation": "Se deriva respecto de $y$ tratando $x$ como constante: $3x^2y^2$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -79,7 +75,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Tratando $y$ como constante, $\\frac{\\partial}{\\partial x}(x/y)=1/y$.",
-      "difficulty": "facil",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -95,7 +90,6 @@
       ],
       "correctIndex": 1,
       "explanation": "$\\nabla f=(2x,2y)$, evaluado en $(1,2)$ da $(2,4)$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -111,7 +105,6 @@
       ],
       "correctIndex": 2,
       "explanation": "$\\nabla f=(y,x)$, evaluado en $(2,3)$ da $(3,2)$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -127,7 +120,6 @@
       ],
       "correctIndex": 3,
       "explanation": "Si $f$ es diferenciable, $D_{\\vec u}f(P)=\\nabla f(P)\\cdot\\vec u$, con $\\vec u$ unitario.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -143,7 +135,6 @@
       ],
       "correctIndex": 0,
       "explanation": "El máximo de $\\nabla f\\cdot\\vec u$ se alcanza cuando $\\vec u$ es paralelo al gradiente y vale $|\\nabla f|$.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -159,7 +150,6 @@
       ],
       "correctIndex": 1,
       "explanation": "El gradiente apunta en la dirección de máximo crecimiento; su opuesto, de máximo decrecimiento.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -175,7 +165,6 @@
       ],
       "correctIndex": 2,
       "explanation": "Si $\\vec u\\perp\\nabla f$, entonces $D_{\\vec u}f=\\nabla f\\cdot\\vec u=0$.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -191,7 +180,6 @@
       ],
       "correctIndex": 3,
       "explanation": "Es un paraboloide abierto hacia arriba: el origen es el mínimo absoluto.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -207,7 +195,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Su Hessiano en el origen tiene determinante $-4<0$, luego es un punto de silla.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -223,7 +210,6 @@
       ],
       "correctIndex": 1,
       "explanation": "Criterio del Hessiano: determinante positivo y $f''_{xx}>0$ indican mínimo local.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -239,7 +225,6 @@
       ],
       "correctIndex": 2,
       "explanation": "Determinante hessiano negativo implica punto de silla.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -255,7 +240,6 @@
       ],
       "correctIndex": 3,
       "explanation": "Con determinante nulo el criterio es inconcluyente y se estudia localmente el signo del incremento.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -271,7 +255,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Un punto crítico o estacionario anula todas las derivadas parciales primeras.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -287,7 +270,6 @@
       ],
       "correctIndex": 1,
       "explanation": "Es la linealización de $f$ en el punto: $z=f(a,b)+f_x(a,b)(x-a)+f_y(a,b)(y-b)$.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -303,7 +285,6 @@
       ],
       "correctIndex": 2,
       "explanation": "El vector normal al plano tangente es $(f_x,f_y,-1)$.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -319,7 +300,6 @@
       ],
       "correctIndex": 3,
       "explanation": "$f_x=2x$, $f_y=2y$; en $(1,1)$ valen 2. Así $z-2=2(x-1)+2(y-1)$, es decir, $z=2x+2y-2$.",
-      "difficulty": "media",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -335,7 +315,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Si las derivadas parciales segundas cruzadas son continuas, coinciden.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -351,7 +330,6 @@
       ],
       "correctIndex": 1,
       "explanation": "Derivando $F(x,y,z(x,y))=0$ respecto de $x$: $F_x+F_z z_x=0$, de donde $z_x=-F_x/F_z$.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -367,7 +345,6 @@
       ],
       "correctIndex": 2,
       "explanation": "Los gradientes son paralelos: $\\nabla f=\\lambda\\nabla g$, junto con $g=0$.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -383,7 +360,6 @@
       ],
       "correctIndex": 3,
       "explanation": "Por Cauchy-Schwarz, $2x+y\\le\\sqrt{2^2+1^2}\\sqrt{x^2+y^2}=\\sqrt5$.",
-      "difficulty": "dificil",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -399,7 +375,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Existen funciones con parciales en un punto que no son continuas allí; la diferenciabilidad sí implica continuidad.",
-      "difficulty": "dificil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -415,7 +390,6 @@
       ],
       "correctIndex": 1,
       "explanation": "$\\nabla f=(2x-2,2y)=\\vec0$ da $(1,0)$; el Hessiano es definido positivo, luego mínimo.",
-      "difficulty": "media",
       "source": "boletin",
       "year": "2025-2026"
     }

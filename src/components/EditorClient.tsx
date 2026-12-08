@@ -80,7 +80,6 @@ export function EditorClient({ repository }: { repository: StudyRepository }) {
   const [editingQId, setEditingQId] = useState<string>(initialEditQuestion?.id ?? '');
   const [qTemaRaw, setQTema] = useState<string>(initialEditQuestion?.tema ?? '');
   const [qSource, setQSource] = useState<QuestionSource>(initialEditQuestion?.source ?? 'examen');
-  const [qDifficulty, setQDifficulty] = useState<Difficulty>(initialEditQuestion?.difficulty ?? 'media');
   const [qYear, setQYear] = useState<string>(initialEditQuestion?.year ?? '2024-2025');
   const [qText, setQText] = useState<string>(initialEditQuestion?.question ?? '');
   const [qCode, setQCode] = useState<string>(initialEditQuestion?.code ?? '');
@@ -138,7 +137,6 @@ export function EditorClient({ repository }: { repository: StudyRepository }) {
     options: qOptions.map((o) => o.trim()).filter(Boolean),
     correctIndex: qCorrectIdx,
     explanation: qExplanation.trim() || 'Revisa los apuntes del tema.',
-    difficulty: qDifficulty,
     source: qSource,
     year: qYear.trim() || undefined,
   });
@@ -362,7 +360,7 @@ export function EditorClient({ repository }: { repository: StudyRepository }) {
                   ))}
                 </select>
               </div>
-              <div>
+              <div className="sm:col-span-2">
                 <label className="block text-xs font-semibold text-slate-500 uppercase mb-1">
                   Origen
                 </label>
@@ -375,20 +373,6 @@ export function EditorClient({ repository }: { repository: StudyRepository }) {
                   <option value="teoria">Teoría</option>
                   <option value="boletin">Boletín</option>
                   <option value="practica">Práctica</option>
-                </select>
-              </div>
-              <div>
-                <label className="block text-xs font-semibold text-slate-500 uppercase mb-1">
-                  Dificultad
-                </label>
-                <select
-                  value={qDifficulty}
-                  onChange={(e) => setQDifficulty(e.target.value as Difficulty)}
-                  className="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-sm"
-                >
-                  <option value="facil">Fácil</option>
-                  <option value="media">Media</option>
-                  <option value="dificil">Difícil</option>
                 </select>
               </div>
             </div>
@@ -536,7 +520,6 @@ export function EditorClient({ repository }: { repository: StudyRepository }) {
                           setEditingQId(q.id);
                           setQTema(q.tema);
                           setQSource(q.source);
-                          setQDifficulty(q.difficulty);
                           setQYear(q.year ?? '');
                           setQText(q.question);
                           setQCode(q.code ?? '');

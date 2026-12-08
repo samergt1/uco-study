@@ -83,7 +83,6 @@ export interface TestQuestion {
   options: string[];
   correctIndex: number;
   explanation: string;
-  difficulty: Difficulty;
   source: QuestionSource;
   year?: string;
   tags?: string[];

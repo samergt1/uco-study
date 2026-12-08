@@ -4,10 +4,14 @@
       "id": "alg-t1-01",
       "tema": "Tema 1: Matrices, determinantes y sistemas lineales",
       "question": "Si $A$ es una matriz cuadrada $3 \\times 3$ con $\\det(A) = 4$, ¿cuánto vale $\\det(2A)$?",
-      "options": ["$32$", "$8$", "$16$", "$12$"],
+      "options": [
+        "$32$",
+        "$8$",
+        "$16$",
+        "$12$"
+      ],
       "correctIndex": 0,
       "explanation": "Para una matriz $n \\times n$, $\\det(kA) = k^n \\det(A)$. Aquí $n=3$ y $k=2$, luego $2^3 \\cdot 4 = 8 \\cdot 4 = 32$.",
-      "difficulty": "facil",
       "source": "examen",
       "year": "2024-2025"
     },
@@ -23,17 +27,20 @@
       ],
       "correctIndex": 0,
       "explanation": "Si los rangos coinciden es compatible, y si además es estrictamente menor que el número de incógnitas $n$, existen infinitas soluciones.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
       "id": "alg-t2-01",
       "tema": "Tema 2: Espacios vectoriales y subespacios",
       "question": "En $\\mathbb{R}^4$, si $U$ es un subespacio de dimensión $3$ y $W$ de dimensión $2$, ¿cuál es la dimensión mínima posible de $U \\cap W$?",
-      "options": ["$1$", "$0$", "$2$", "$3$"],
+      "options": [
+        "$1$",
+        "$0$",
+        "$2$",
+        "$3$"
+      ],
       "correctIndex": 0,
       "explanation": "Por la fórmula de Grassmann: $\\dim(U \\cap W) = \\dim U + \\dim W - \\dim(U + W) \\ge 3 + 2 - 4 = 1$.",
-      "difficulty": "media",
       "source": "examen",
       "year": "2023-2024"
     },
@@ -49,7 +56,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Todo subespacio vectorial debe contener al vector nulo $(0,0)$, y $(0,0)$ no cumple $0 + 0 = 1$.",
-      "difficulty": "facil",
       "source": "boletin"
     },
     {
@@ -64,7 +70,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Por el Teorema de las Dimensiones: $\\dim(\\operatorname{Im} f) = 5 - \\dim(\\ker f) = 3 = \\dim(\\mathbb{R}^3)$, luego es sobreyectiva.",
-      "difficulty": "media",
       "source": "examen",
       "year": "2024-2025"
     },
@@ -72,10 +77,14 @@
       "id": "alg-t4-01",
       "tema": "Tema 4: Autovalores, diagonalización y espacio euclídeo",
       "question": "Si la suma de los autovalores de una matriz $3 \\times 3$ es $7$ y la matriz es $A = \\begin{pmatrix} 2 & 1 & 0 \\\\ 0 & a & 3 \\\\ 1 & 0 & 4 \\end{pmatrix}$, ¿cuánto vale $a$?",
-      "options": ["$1$", "$2$", "$0$", "$3$"],
+      "options": [
+        "$1$",
+        "$2$",
+        "$0$",
+        "$3$"
+      ],
       "correctIndex": 0,
       "explanation": "La traza de una matriz es igual a la suma de sus autovalores: $2 + a + 4 = 7 \\implies a = 1$.",
-      "difficulty": "media",
       "source": "examen",
       "year": "2024-2025"
     },
@@ -91,7 +100,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Por el Teorema Espectral, toda matriz simétrica real tiene autovalores reales y admite una base ortonormal de autovectores.",
-      "difficulty": "facil",
       "source": "teoria"
     }
   ]

@@ -15,7 +15,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Con $f$ continua y $f(a)f(b)<0$, la bisección siempre converge, aunque lentamente (convergencia lineal).",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -31,7 +30,6 @@
       ],
       "correctIndex": 1,
       "explanation": "Se toma el punto medio y se conserva el subintervalo donde hay cambio de signo.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -47,7 +45,6 @@
       ],
       "correctIndex": 2,
       "explanation": "El cambio de signo asegura al menos una raíz; la unicidad requiere condiciones adicionales.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -63,7 +60,6 @@
       ],
       "correctIndex": 3,
       "explanation": "Se sustituye la curva por su tangente y se toma su corte con el eje $X$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -79,7 +75,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Cada iteración duplica aproximadamente el número de cifras decimales exactas.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -95,7 +90,6 @@
       ],
       "correctIndex": 1,
       "explanation": "Cerca de extremos o puntos de inflexión la tangente puede alejarse de la raíz o anular el denominador.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -111,7 +105,6 @@
       ],
       "correctIndex": 2,
       "explanation": "Se elige el extremo del intervalo donde $f$ y $f''$ tienen el mismo signo.",
-      "difficulty": "dificil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -127,7 +120,6 @@
       ],
       "correctIndex": 3,
       "explanation": "El error absoluto es la distancia entre la raíz exacta y la aproximación.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -143,7 +135,6 @@
       ],
       "correctIndex": 0,
       "explanation": "La condición estándar es que el error absoluto no supere $10^{-p}$.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -159,7 +150,6 @@
       ],
       "correctIndex": 1,
       "explanation": "Se deduce del teorema del valor medio y es válida para cualquier método.",
-      "difficulty": "dificil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -175,7 +165,6 @@
       ],
       "correctIndex": 2,
       "explanation": "Los coeficientes son las derivadas sucesivas divididas por el factorial correspondiente.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -191,7 +180,6 @@
       ],
       "correctIndex": 3,
       "explanation": "El caso particular $x_0=0$ recibe el nombre de desarrollo de MacLaurin.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -207,7 +195,6 @@
       ],
       "correctIndex": 0,
       "explanation": "$T_1(x)=f(x_0)+f'(x_0)(x-x_0)$ es la recta tangente en $x_0$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -223,7 +210,6 @@
       ],
       "correctIndex": 1,
       "explanation": "Con $c$ entre $x_0$ y $x$, el resto adopta esa forma lagrangiana.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -239,7 +225,6 @@
       ],
       "correctIndex": 2,
       "explanation": "Es la cota que se obtiene al mayorar el resto de Lagrange.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -255,7 +240,6 @@
       ],
       "correctIndex": 3,
       "explanation": "$e^x=1+x+\\frac{x^2}{2!}+\\frac{x^3}{3!}+\\cdots$ para todo $x$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -271,7 +255,6 @@
       ],
       "correctIndex": 0,
       "explanation": "$\\operatorname{sen}x=x-\\frac{x^3}{3!}+\\frac{x^5}{5!}-\\cdots$",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -287,7 +270,6 @@
       ],
       "correctIndex": 1,
       "explanation": "$\\cos x=1-\\frac{x^2}{2!}+\\frac{x^4}{4!}-\\cdots$",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -303,7 +285,6 @@
       ],
       "correctIndex": 2,
       "explanation": "$\\ln(1+x)=x-\\frac{x^2}{2}+\\frac{x^3}{3}-\\cdots$, válido para $-1<x\\le1$.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -319,7 +300,6 @@
       ],
       "correctIndex": 3,
       "explanation": "$T_2(x)=1+x+\\frac{x^2}{2!}$.",
-      "difficulty": "facil",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -335,7 +315,6 @@
       ],
       "correctIndex": 0,
       "explanation": "$T_2(x)=x-\\frac{x^2}{2}$.",
-      "difficulty": "media",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -351,7 +330,6 @@
       ],
       "correctIndex": 1,
       "explanation": "Existe un único polinomio de grado $\\le n$ que pasa por los $n+1$ puntos.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -367,7 +345,6 @@
       ],
       "correctIndex": 2,
       "explanation": "Así el polinomio $\\sum y_kL_k$ toma el valor $y_j$ en cada nodo $x_j$.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -383,7 +360,6 @@
       ],
       "correctIndex": 3,
       "explanation": "Más nodos no garantiza menos error; en los extremos pueden crecer las oscilaciones.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -399,7 +375,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Aproxima el área por un trapecio de bases $f(a)$ y $f(b)$ y altura $b-a$.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -415,7 +390,6 @@
       ],
       "correctIndex": 1,
       "explanation": "Simpson agrupa los subintervalos de dos en dos, por lo que $n$ debe ser par.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -431,7 +405,6 @@
       ],
       "correctIndex": 2,
       "explanation": "El intervalo de convergencia es $(x_0-r,x_0+r)$; en los extremos hay que estudiarlo aparte.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -447,7 +420,6 @@
       ],
       "correctIndex": 3,
       "explanation": "Su radio de convergencia es 1; fuera de $(-1,1)$ diverge.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -463,7 +435,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Por el criterio del cociente, la serie converge cuando $\\rho|x-x_0|<1$.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -479,7 +450,6 @@
       ],
       "correctIndex": 1,
       "explanation": "La convergencia de la serie no basta: hace falta que el resto tienda a cero.",
-      "difficulty": "dificil",
       "source": "teoria",
       "year": "2025-2026"
     }

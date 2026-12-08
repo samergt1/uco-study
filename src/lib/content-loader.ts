@@ -203,7 +203,6 @@ export function loadStudyRepository(): StudyRepository {
               options: item.options,
               correctIndex: typeof item.correctIndex === 'number' ? item.correctIndex : 0,
               explanation: item.explanation ?? 'Revisa los apuntes del tema para ampliar esta respuesta.',
-              difficulty: (item.difficulty as Difficulty) ?? 'media',
               source: (item.source as QuestionSource) ?? packSource ?? 'teoria',
               year: item.year,
               tags: item.tags,

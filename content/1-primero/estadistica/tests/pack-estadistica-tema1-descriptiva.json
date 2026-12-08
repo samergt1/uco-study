@@ -1,0 +1,517 @@
+{
+  "tema": "Estadística · Tema 1: Descriptiva y regresión",
+  "type": "test",
+  "source": "teoria",
+  "questions": [
+    {
+      "id": "estad-t1-01",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "En Estadística, se denomina población al:",
+      "options": [
+        "Parte representativa del conjunto que se selecciona",
+        "Conjunto de valores que toma una única variable",
+        "Resultado numérico obtenido después del muestreo",
+        "Conjunto completo de individuos u objetos que se estudia"
+      ],
+      "correctIndex": 3,
+      "explanation": "La población es el conjunto total de elementos objeto de estudio; la muestra es la parte seleccionada de esa población.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-02",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "Una variable cuantitativa discreta es aquella que:",
+      "options": [
+        "Expresa cualidades o categorías sin orden natural",
+        "Solo puede tomar los valores cero y uno",
+        "Toma cualquier valor dentro de un intervalo real",
+        "Toma valores numéricos aislados y contables"
+      ],
+      "correctIndex": 3,
+      "explanation": "Las variables discretas toman valores numerables (número de hijos, de piezas); las continuas, cualquier valor de un intervalo.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-03",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "La frecuencia relativa $f_i$ de un valor se obtiene:",
+      "options": [
+        "Sumando las frecuencias absolutas anteriores",
+        "Dividiendo su frecuencia absoluta entre el tamaño muestral",
+        "Restando la frecuencia acumulada del total",
+        "Multiplicando su frecuencia absoluta por el total"
+      ],
+      "correctIndex": 1,
+      "explanation": "La frecuencia relativa es $f_i=n_i/n$ y expresa la proporción de observaciones de ese valor.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-04",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "La frecuencia acumulada absoluta $N_i$ es:",
+      "options": [
+        "El cociente entre la frecuencia absoluta y el total",
+        "La suma de las frecuencias absolutas hasta ese valor",
+        "La diferencia entre el valor máximo y el mínimo",
+        "El número de veces que aparece el último valor"
+      ],
+      "correctIndex": 1,
+      "explanation": "Se obtiene acumulando las frecuencias absolutas de los valores menores o iguales que el considerado.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-05",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "La mediana de una muestra es el valor que:",
+      "options": [
+        "Deja igual número de observaciones por debajo y por encima",
+        "Corresponde siempre al valor máximo de la muestra",
+        "Aparece con mayor frecuencia absoluta en la muestra",
+        "Resulta de dividir la suma entre el número de datos"
+      ],
+      "correctIndex": 0,
+      "explanation": "La mediana es el valor central de los datos ordenados; con un número par se promedian los dos centrales.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-06",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "La moda de una distribución es:",
+      "options": [
+        "El valor central de la muestra una vez ordenada",
+        "El valor que presenta la mayor frecuencia absoluta",
+        "La media aritmética de los valores extremos",
+        "El valor que divide la muestra en cuatro partes iguales"
+      ],
+      "correctIndex": 1,
+      "explanation": "La moda es el valor más frecuente; una distribución puede tener más de una moda.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-07",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "El tercer cuartil $Q_3$ deja por debajo de sí:",
+      "options": [
+        "El 25 % de las observaciones ordenadas",
+        "El 100 % de las observaciones ordenadas",
+        "El 75 % de las observaciones ordenadas",
+        "El 50 % de las observaciones ordenadas"
+      ],
+      "correctIndex": 2,
+      "explanation": "Los cuartiles dividen la muestra ordenada en cuatro partes iguales; $Q_3$ acumula el 75 %.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-08",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "El rango o recorrido de una variable es:",
+      "options": [
+        "La diferencia entre el tercer y el primer cuartil",
+        "La diferencia entre el valor máximo y el mínimo",
+        "La media de las desviaciones respecto a la media",
+        "El cociente entre la desviación típica y la media"
+      ],
+      "correctIndex": 1,
+      "explanation": "El rango mide la amplitud total de los datos: $R=\\max x_i-\\min x_i$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-09",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "Si todos los datos de una muestra son iguales, su varianza es:",
+      "options": [
+        "Igual a la desviación típica",
+        "Igual a la media aritmética",
+        "Igual al recorrido de la muestra",
+        "Exactamente cero"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sin variabilidad respecto a la media, todas las desviaciones son nulas y la varianza vale 0.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-10",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "La cuasivarianza se diferencia de la varianza en que:",
+      "options": [
+        "Divide la suma de cuadrados entre $n$ en lugar de $n-1$",
+        "Utiliza la mediana en lugar de la media aritmética",
+        "Toma valores negativos cuando la muestra es pequeña",
+        "Divide la suma de cuadrados entre $n-1$ en lugar de $n$"
+      ],
+      "correctIndex": 3,
+      "explanation": "La cuasivarianza $S^2=\\sum(x_i-\\bar{x})^2/(n-1)$ es el estimador insesgado de la varianza poblacional.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-11",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "El coeficiente de variación de Pearson se define como:",
+      "options": [
+        "$CV=S^2/\\bar{x}$",
+        "$CV=\\bar{x}/S^2$",
+        "$CV=S/\\bar{x}$",
+        "$CV=\\bar{x}/S$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Es el cociente entre la desviación típica y la media; suele expresarse en porcentaje.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-12",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "El coeficiente de variación permite:",
+      "options": [
+        "Medir la asimetría de una distribución de frecuencias",
+        "Obtener la moda de una distribución de variable continua",
+        "Calcular la mediana de una variable agrupada en intervalos",
+        "Comparar la dispersión de variables con medias o unidades distintas"
+      ],
+      "correctIndex": 3,
+      "explanation": "Al ser adimensional, permite comparar dispersiones relativas entre variables heterogéneas.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-13",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "Un coeficiente de asimetría positivo indica que la distribución es:",
+      "options": [
+        "Asimétrica hacia la derecha",
+        "Menos apuntada que la distribución normal",
+        "Simétrica respecto a la media aritmética",
+        "Asimétrica hacia la izquierda"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un valor positivo indica cola derecha más larga; un valor negativo, asimetría hacia la izquierda.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-14",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "El coeficiente de curtosis mide:",
+      "options": [
+        "El grado de apuntamiento de la distribución",
+        "La concentración alrededor de la mediana",
+        "La dispersión relativa de la variable",
+        "El grado de asimetría de la distribución"
+      ],
+      "correctIndex": 0,
+      "explanation": "La curtosis compara el apuntamiento con la normal: positiva leptocúrtica, negativa platicúrtica.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-15",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "El error estándar de la media se calcula como:",
+      "options": [
+        "$es=n/S$",
+        "$es=\\sqrt{n}/S$",
+        "$es=S/\\sqrt{n}$",
+        "$es=S^2/n$"
+      ],
+      "correctIndex": 2,
+      "explanation": "El error estándar de la media es la desviación típica de la distribución muestral de la media.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-16",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "La covarianza entre dos variables mide:",
+      "options": [
+        "El número de pares de observaciones repetidos",
+        "La dispersión interna de cada variable por separado",
+        "La variación conjunta lineal de ambas variables",
+        "La diferencia entre sus respectivas medias aritméticas"
+      ],
+      "correctIndex": 2,
+      "explanation": "La covarianza indica el sentido de la relación lineal conjunta entre X e Y.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-17",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "El coeficiente de correlación lineal de Pearson toma valores:",
+      "options": [
+        "Entre $-1$ y $0$, ambos inclusive",
+        "Entre $0$ y el tamaño de la muestra",
+        "Entre $0$ y $1$, ambos inclusive",
+        "Entre $-1$ y $1$, ambos inclusive"
+      ],
+      "correctIndex": 3,
+      "explanation": "Su valor está acotado en $[-1,1]$; el signo indica el sentido de la relación lineal.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-18",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "Si el coeficiente de correlación lineal es cero, entonces:",
+      "options": [
+        "Las dos variables son necesariamente independientes",
+        "No existe relación lineal entre las dos variables",
+        "La pendiente de la recta de regresión es la unidad",
+        "La covarianza coincide con la varianza de X"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correlación nula implica ausencia de relación lineal, pero puede existir otro tipo de dependencia.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-19",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "En la recta de regresión $\\hat{y}=a+bx$, la pendiente vale:",
+      "options": [
+        "$b=S_{xy}/S_x^2$",
+        "$b=S_xS_y/S_{xy}$",
+        "$b=S_{xy}/(S_xS_y)$",
+        "$b=S_x^2/S_{xy}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "La pendiente es la covarianza dividida entre la varianza de X; el cociente con ambas desviaciones es la correlación.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-20",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "El coeficiente de determinación $R^2$ representa:",
+      "options": [
+        "La proporción de varianza de $X$ explicada por $Y$",
+        "La proporción de varianza de $Y$ explicada por la regresión",
+        "El valor absoluto del coeficiente de correlación",
+        "La pendiente de la recta de regresión ajustada"
+      ],
+      "correctIndex": 1,
+      "explanation": "En la regresión lineal simple, $R^2=r_{xy}^2$ y mide la bondad del ajuste.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-21",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "Tipificar una variable consiste en:",
+      "options": [
+        "Elevar al cuadrado la diferencia respecto a su media",
+        "Restar su desviación típica y dividir entre su media",
+        "Restar su media y dividir entre su desviación típica",
+        "Sumar su media y multiplicar por su desviación típica"
+      ],
+      "correctIndex": 2,
+      "explanation": "La variable tipificada es $z_i=(x_i-\\bar{x})/S$; elimina unidades y fija media 0 y desviación 1.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-22",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "Al tipificar una variable, la nueva variable $Z$ tiene:",
+      "options": [
+        "Media 1 y varianza 1",
+        "Media 1 y desviación típica 0",
+        "Media 0 y desviación típica 1",
+        "Media 0 y varianza 0"
+      ],
+      "correctIndex": 2,
+      "explanation": "Por construcción, $E[Z]=0$ y $V(Z)=1$ para cualquier variable tipificada.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-23",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "La media aritmética de los datos $4, 6, 8, 10$ es:",
+      "options": [
+        "$7$",
+        "$7.5$",
+        "$8$",
+        "$6$"
+      ],
+      "correctIndex": 0,
+      "explanation": "La suma es 28 y hay 4 datos: $28/4=7$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-24",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "La mediana de los datos $3, 5, 7, 9, 11$ es:",
+      "options": [
+        "$6$",
+        "$5$",
+        "$7$",
+        "$9$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Con cinco datos ordenados, la mediana es el tercero: 7.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-25",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "La varianza poblacional de los datos $2, 4, 4, 6$ es:",
+      "options": [
+        "$2$",
+        "$4$",
+        "$2.5$",
+        "$1$"
+      ],
+      "correctIndex": 0,
+      "explanation": "La media es 4; la suma de desviaciones al cuadrado es 8, y $8/4=2$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-26",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "Si la varianza de una variable es 16, su desviación típica es:",
+      "options": [
+        "$2$",
+        "$256$",
+        "$8$",
+        "$4$"
+      ],
+      "correctIndex": 3,
+      "explanation": "La desviación típica es la raíz cuadrada de la varianza: $\\sqrt{16}=4$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-27",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "Una variable tiene media 50 y desviación típica 5. Su coeficiente de variación es:",
+      "options": [
+        "$1.00$",
+        "$0.10$",
+        "$0.05$",
+        "$0.20$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$CV=S/\\bar{x}=5/50=0.10$, es decir, el 10 %.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-28",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "Si una observación vale 70, la media es 60 y la desviación típica 10, su valor tipificado es:",
+      "options": [
+        "$0.5$",
+        "$2$",
+        "$-1$",
+        "$1$"
+      ],
+      "correctIndex": 3,
+      "explanation": "$z=(70-60)/10=1$: está una desviación típica por encima de la media.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-29",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "Si $S_{xy}=8$, $S_x=2$ y $S_y=5$, el coeficiente de correlación vale:",
+      "options": [
+        "$0.8$",
+        "$0.2$",
+        "$0.4$",
+        "$1.25$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$r=S_{xy}/(S_xS_y)=8/(2\\cdot5)=0.8$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-30",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "Con $\\bar{x}=3$, $\\bar{y}=10$, $S_{xy}=8$ y $S_x^2=4$, la recta de regresión de $Y$ sobre $X$ es:",
+      "options": [
+        "$\\hat{y}=4+2x$",
+        "$\\hat{y}=2+4x$",
+        "$\\hat{y}=10+2x$",
+        "$\\hat{y}=4+0.5x$"
+      ],
+      "correctIndex": 0,
+      "explanation": "La pendiente es $b=8/4=2$ y la ordenada $a=\\bar{y}-b\\bar{x}=10-6=4$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-31",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "Si el coeficiente de correlación es $r=0.9$, el coeficiente de determinación vale:",
+      "options": [
+        "$0.90$",
+        "$0.81$",
+        "$0.95$",
+        "$0.09$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$R^2=r^2=0.9^2=0.81$: el 81 % de la varianza de Y queda explicada.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-32",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "En una tabla de contingencia, la frecuencia esperada de la casilla $(i,j)$ es:",
+      "options": [
+        "$fe_{ij}=n_{i\\cdot}n_{\\cdot j}/n$",
+        "$fe_{ij}=n_{ij}-n_{i\\cdot}$",
+        "$fe_{ij}=n_{i\\cdot}+n_{\\cdot j}$",
+        "$fe_{ij}=n_{ij}/n$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bajo independencia, la frecuencia esperada es el producto de los totales marginales dividido entre el total.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-33",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "El coeficiente $V$ de Cramer se emplea para:",
+      "options": [
+        "Medir la dispersión de una variable cuantitativa",
+        "Medir la asociación entre dos variables cualitativas",
+        "Calcular la recta de regresión entre dos variables",
+        "Comparar las medias de dos muestras independientes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Está basado en $\\chi^2$ y toma valores entre 0 y 1; mide la intensidad de la asociación.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t1-34",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
+      "question": "La varianza residual de un modelo de regresión mide:",
+      "options": [
+        "La variabilidad de $Y$ explicada por la recta ajustada",
+        "La variabilidad total de la variable dependiente",
+        "La variabilidad de $Y$ no explicada por la regresión",
+        "La diferencia entre la media y la mediana de $Y$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Es la parte de la variación de $Y$ que queda sin explicar por el modelo ajustado.",
+      "source": "teoria",
+      "year": "2025-2026"
+    }
+  ]
+}

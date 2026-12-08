@@ -12,7 +12,6 @@
       ],
       "correctIndex": 1,
       "explanation": "Si $\\text{VAN} > 0$, los flujos de caja actualizados superan el desembolso inicial, generando riqueza neta (equivale a $\\text{TIR} > k$).",
-      "difficulty": "facil",
       "source": "examen",
       "year": "2024-2025"
     },
@@ -28,7 +27,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Todo lo que la empresa posee (Activo) se financia con recursos propios (Patrimonio Neto) o ajenos (Pasivo).",
-      "difficulty": "facil",
       "source": "teoria"
     }
   ]

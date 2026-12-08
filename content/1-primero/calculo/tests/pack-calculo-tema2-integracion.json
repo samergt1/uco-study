@@ -15,7 +15,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Regla de la potencia para integrales: $\\int x^n dx=\\frac{x^{n+1}}{n+1}+C$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -31,7 +30,6 @@
       ],
       "correctIndex": 1,
       "explanation": "La primitiva de $1/x$ es $\\ln|x|$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -47,7 +45,6 @@
       ],
       "correctIndex": 2,
       "explanation": "Por sustitución $u=2x$: $\\frac12 e^{2x}+C$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -63,7 +60,6 @@
       ],
       "correctIndex": 3,
       "explanation": "La derivada de $\\operatorname{sen} x$ es $\\cos x$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -79,7 +75,6 @@
       ],
       "correctIndex": 0,
       "explanation": "La derivada de $-\\cos x$ es $\\operatorname{sen} x$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -95,7 +90,6 @@
       ],
       "correctIndex": 1,
       "explanation": "La derivada de $\\tan x$ es $\\sec^2 x$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -111,7 +105,6 @@
       ],
       "correctIndex": 2,
       "explanation": "Es una integral inmediata: $\\arctan x+C$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -127,7 +120,6 @@
       ],
       "correctIndex": 3,
       "explanation": "Integrando por partes con $u=x$, $dv=e^x dx$: $xe^x-\\int e^x dx=(x-1)e^x+C$.",
-      "difficulty": "media",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -143,7 +135,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Por partes con $u=\\ln x$, $dv=dx$: $x\\ln x-\\int x\\cdot\\frac1x dx=x\\ln x-x+C$.",
-      "difficulty": "media",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -159,7 +150,6 @@
       ],
       "correctIndex": 1,
       "explanation": "Por partes: $x\\operatorname{sen} x-\\int \\operatorname{sen}x\\,dx=x\\operatorname{sen}x+\\cos x+C$.",
-      "difficulty": "media",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -175,7 +165,6 @@
       ],
       "correctIndex": 2,
       "explanation": "Con $u=x^2$, $du=2x\\,dx$: $\\int\\cos u\\,du=\\operatorname{sen}(x^2)+C$.",
-      "difficulty": "media",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -191,7 +180,6 @@
       ],
       "correctIndex": 3,
       "explanation": "El numerador es la mitad de la derivada del denominador, de ahí el factor $1/2$.",
-      "difficulty": "media",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -207,7 +195,6 @@
       ],
       "correctIndex": 0,
       "explanation": "$\\left[\\frac{x^3}{3}\\right]_0^1=\\frac13$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -223,7 +210,6 @@
       ],
       "correctIndex": 1,
       "explanation": "$[-\\cos x]_0^{\\pi}=-(-1)-(-1)=2$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -239,7 +225,6 @@
       ],
       "correctIndex": 2,
       "explanation": "$[e^x]_0^1=e^1-e^0=e-1$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -255,7 +240,6 @@
       ],
       "correctIndex": 3,
       "explanation": "$[\\ln x]_1^e=\\ln e-\\ln 1=1$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -271,7 +255,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Se deduce de la regla del producto: $\\int u\\,dv=uv-\\int v\\,du$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -287,7 +270,6 @@
       ],
       "correctIndex": 1,
       "explanation": "Teorema fundamental del cálculo: la derivada de la integral acumulada es el integrando.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -303,7 +285,6 @@
       ],
       "correctIndex": 2,
       "explanation": "TFC más regla de la cadena: $\\cos(x^2)\\cdot 2x$.",
-      "difficulty": "media",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -319,7 +300,6 @@
       ],
       "correctIndex": 3,
       "explanation": "El área se obtiene integrando la diferencia de la función superior menos la inferior.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -335,7 +315,6 @@
       ],
       "correctIndex": 0,
       "explanation": "$\\int_0^1(x-x^2)dx=\\frac12-\\frac13=\\frac16$.",
-      "difficulty": "media",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -351,7 +330,6 @@
       ],
       "correctIndex": 1,
       "explanation": "$\\int_{-2}^{2}(4-x^2)dx=\\left[4x-\\frac{x^3}{3}\\right]_{-2}^{2}=\\frac{32}{3}$.",
-      "difficulty": "dificil",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -367,7 +345,6 @@
       ],
       "correctIndex": 2,
       "explanation": "Método de los discos: $V=\\pi\\int_a^b f(x)^2 dx$.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -383,7 +360,6 @@
       ],
       "correctIndex": 3,
       "explanation": "$V=\\pi\\int_0^1 x^4 dx=\\frac{\\pi}{5}$.",
-      "difficulty": "media",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -399,7 +375,6 @@
       ],
       "correctIndex": 0,
       "explanation": "El valor medio es la integral dividida entre la longitud del intervalo.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -415,7 +390,6 @@
       ],
       "correctIndex": 1,
       "explanation": "$\\frac{1}{2}\\int_0^2 x\\,dx=\\frac{1}{2}\\cdot 2=1$.",
-      "difficulty": "facil",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -431,7 +405,6 @@
       ],
       "correctIndex": 2,
       "explanation": "$\\int\\frac{\\operatorname{sen}x}{\\cos x}dx=-\\ln|\\cos x|+C$.",
-      "difficulty": "media",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -447,7 +420,6 @@
       ],
       "correctIndex": 3,
       "explanation": "Con $x=a\\operatorname{sen}t$ se usa $1-\\operatorname{sen}^2t=\\cos^2t$ y desaparece la raíz.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     }

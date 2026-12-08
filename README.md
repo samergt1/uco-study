@@ -6,7 +6,7 @@ Plataforma de estudio estática / sin backend pesado diseñada para estudiantes 
 
 - **Inicio (`/`)**: Panel con cursos (1º a 4º), asignaturas reales de la EPSC, créditos ECTS, cuatrimestres y progreso local.
 - **Apuntes (`/apuntes`)**: Apuntes en Markdown + fórmulas LaTeX y visor/descarga automática de PDFs organizados por asignatura y tipo (`Temario`, `Exámenes`, `Ejercicios`, `Resúmenes`, `Prácticas`).
-- **Tests (`/tests`)**: Creador de tests configurable por temas, origen (`examen`, `teoria`, `boletin`, `practica`), dificultad, penalización UCO (`-0.25`, `-0.33`, `0`) y motor **anti-repetición** que prioriza preguntas no vistas.
+- **Tests (`/tests`)**: Creador de tests configurable por temas, origen (`examen`, `teoria`, `boletin`, `practica`), penalización UCO (`-0.25`, `-0.33`, `0`) y motor **anti-repetición** que prioriza preguntas no vistas.
 - **Ejercicios (`/ejercicios`)**: Problemas de exámenes, boletines y trazas de código con pistas progresivas, comprobación rápida y solución paso a paso.
 - **Editor / Subir (`/editor`)**: Editor visual para crear o modificar preguntas de test, ejercicios y apuntes Markdown con guardado instantáneo en navegador o exportación `.json` / `.md`.
 

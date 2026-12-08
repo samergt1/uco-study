@@ -14,7 +14,6 @@
       ],
       "correctIndex": 1,
       "explanation": "El objeto material son los hechos o fenómenos estudiados; el formal es la perspectiva desde la que se estudian.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -29,7 +28,6 @@
       ],
       "correctIndex": 1,
       "explanation": "La eficiencia técnica compara cantidades físicas de salidas y entradas; la económica compara sus valores monetarios.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -44,7 +42,6 @@
       ],
       "correctIndex": 2,
       "explanation": "La empresa retribuye a los factores de producción antes de recuperar el capital mediante la venta: es la función de descuento o anticipo.",
-      "difficulty": "media",
       "source": "teoria"
     },
     {
@@ -59,7 +56,6 @@
       ],
       "correctIndex": 3,
       "explanation": "Los factores pasivos son los bienes y recursos materiales/financieros; los activos son las personas (propietarios, directivos y trabajadores).",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -74,7 +70,6 @@
       ],
       "correctIndex": 3,
       "explanation": "Schumpeter considera al empresario innovador como motor del desarrollo económico capitalista.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -89,7 +84,6 @@
       ],
       "correctIndex": 0,
       "explanation": "En la S.A. el capital se divide en acciones, títulos negociables; en la S.L. se divide en participaciones no negociables.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -104,7 +98,6 @@
       ],
       "correctIndex": 1,
       "explanation": "Taylor y Fayol buscan la eficiencia mediante la racionalización del trabajo y el diseño formal de la estructura.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -119,7 +112,6 @@
       ],
       "correctIndex": 1,
       "explanation": "Mayo y sus colaboradores mostraron que las normas sociales del grupo y las relaciones humanas influyen en el rendimiento.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -134,7 +126,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Weber describe la burocracia como una organización legal-racional: normas escritas, jerarquía, división del trabajo, procedimientos y selección por mérito.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -149,7 +140,6 @@
       ],
       "correctIndex": 2,
       "explanation": "La empresa es un sistema abierto formado por subsistemas interrelacionados que interactúan con el entorno.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -164,7 +154,6 @@
       ],
       "correctIndex": 3,
       "explanation": "No hay una única forma óptima de organizarse: la solución adecuada depende del entorno, la tecnología y la situación.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -179,7 +168,6 @@
       ],
       "correctIndex": 2,
       "explanation": "Los inputs son los factores (materiales, energía, mano de obra...) que entran en el proceso de transformación para dar lugar a los outputs.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -194,7 +182,6 @@
       ],
       "correctIndex": 0,
       "explanation": "La productividad mide la producción obtenida por unidad de factor empleado; es la expresión de la eficiencia técnica.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -209,7 +196,6 @@
       ],
       "correctIndex": 2,
       "explanation": "La eficiencia económica relaciona el valor monetario de la producción con el coste de los factores empleados.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -224,7 +210,6 @@
       ],
       "correctIndex": 0,
       "explanation": "En la producción continua el flujo de conversión de factores en productos se mantiene ininterrumpidamente en el tiempo.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -239,7 +224,6 @@
       ],
       "correctIndex": 1,
       "explanation": "El bien no se mueve: son las máquinas y operarios quienes van hasta él (construcción de barcos, edificios...).",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -254,7 +238,6 @@
       ],
       "correctIndex": 3,
       "explanation": "Los costes fijos se mantienen constantes dentro de un intervalo relevante de producción y de un periodo de tiempo.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -269,7 +252,6 @@
       ],
       "correctIndex": 1,
       "explanation": "Los costes directos se imputan de forma inequívoca a un producto, servicio o sección; los indirectos requieren criterios de reparto.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -284,7 +266,6 @@
       ],
       "correctIndex": 2,
       "explanation": "En el punto muerto (umbral de rentabilidad) ingresos = costes totales y el beneficio es cero.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -299,7 +280,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Si los ingresos no cubren los costes totales, el resultado es negativo: hay pérdidas hasta alcanzar el punto muerto.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -314,7 +294,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Se trata de equilibrar el coste de almacenamiento con el riesgo de rotura, garantizando disponibilidad.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -329,7 +308,6 @@
       ],
       "correctIndex": 2,
       "explanation": "La D.P. ordena máquinas, puestos, departamentos y flujos para mejorar la eficiencia y seguridad del proceso.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -344,7 +322,6 @@
       ],
       "correctIndex": 0,
       "explanation": "JIT busca fabricar lo necesario, en la cantidad necesaria y en el momento necesario, eliminando desperdicios.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -359,7 +336,6 @@
       ],
       "correctIndex": 3,
       "explanation": "En el sistema pull (Kanban) es el proceso siguiente quien «tira» de la producción retirando piezas al anterior.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -374,7 +350,6 @@
       ],
       "correctIndex": 2,
       "explanation": "Los recursos propios incluyen capital social, reservas y beneficios retenidos (autofinanciación).",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -389,7 +364,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Los recursos ajenos proceden de terceros y llevan asociada la obligación de devolución y/o pago de intereses.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -404,7 +378,6 @@
       ],
       "correctIndex": 2,
       "explanation": "La autofinanciación son beneficios retenidos y otras partidas generadas internamente por la empresa.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -419,7 +392,6 @@
       ],
       "correctIndex": 1,
       "explanation": "El leasing es un arrendamiento financiero (u operativo) con opción de compra al final del contrato.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -434,7 +406,6 @@
       ],
       "correctIndex": 0,
       "explanation": "La segmentación geográfica agrupa consumidores por región, localidad, clima, carácter rural o urbano, etc.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -449,7 +420,6 @@
       ],
       "correctIndex": 1,
       "explanation": "Las cuatro fases clásicas del ciclo de vida son introducción, crecimiento, madurez y declive.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -464,7 +434,6 @@
       ],
       "correctIndex": 1,
       "explanation": "Posicionar es conseguir una determinada percepción del producto en la mente del consumidor; diferenciar es dotarlo de atributos distintivos.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -479,7 +448,6 @@
       ],
       "correctIndex": 3,
       "explanation": "SEO (Search Engine Optimization) es posicionamiento orgánico; SEA es publicidad pagada en buscadores.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -494,7 +462,6 @@
       ],
       "correctIndex": 1,
       "explanation": "El marketing mix clásico son las «4 P»: Producto, Precio, Promoción y Distribución (Place).",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -509,7 +476,6 @@
       ],
       "correctIndex": 2,
       "explanation": "La P.E. concreta en un plan la misión, objetivos y medios de la empresa a largo plazo.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -524,7 +490,6 @@
       ],
       "correctIndex": 1,
       "explanation": "El análisis interno identifica recursos, capacidades, fortalezas y debilidades de la propia empresa.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -539,7 +504,6 @@
       ],
       "correctIndex": 2,
       "explanation": "El liderazgo en costes persigue una posición de costes bajos mediante economías de escala, experiencia y control de gastos.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -554,7 +518,6 @@
       ],
       "correctIndex": 3,
       "explanation": "La diferenciación busca que el consumidor perciba el producto o servicio como diferente, generando lealtad y menor sensibilidad al precio.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -569,7 +532,6 @@
       ],
       "correctIndex": 3,
       "explanation": "Decidir es seleccionar y ejecutar una acción entre alternativas para resolver un problema y alcanzar unos objetivos.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -584,7 +546,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Simon señala que el decisor tiene capacidad cognitiva, información y tiempo limitados, por lo que busca soluciones satisfactorias, no siempre óptimas.",
-      "difficulty": "media",
       "source": "teoria"
     },
     {
@@ -599,7 +560,6 @@
       ],
       "correctIndex": 3,
       "explanation": "En certeza se conocen con seguridad los estados de la naturaleza y las consecuencias de cada alternativa; en riesgo se conocen probabilidades.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -614,7 +574,6 @@
       ],
       "correctIndex": 0,
       "explanation": "La teoría de juegos estudia situaciones en las que el resultado de cada decisor depende también de las decisiones de los demás.",
-      "difficulty": "facil",
       "source": "teoria"
     },
     {
@@ -629,7 +588,6 @@
       ],
       "correctIndex": 3,
       "explanation": "Cada jugador tiene incentivo a traicionar; si ambos lo hacen obtienen un resultado peor que si hubieran cooperado.",
-      "difficulty": "media",
       "source": "teoria"
     }
   ]

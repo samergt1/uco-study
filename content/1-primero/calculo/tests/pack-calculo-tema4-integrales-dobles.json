@@ -15,7 +15,6 @@
       ],
       "correctIndex": 0,
       "explanation": "La integral doble de una función no negativa mide el volumen comprendido entre la superficie y el plano $XY$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -31,7 +30,6 @@
       ],
       "correctIndex": 1,
       "explanation": "Integrar la función constante 1 sobre una región plana da su área.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -47,7 +45,6 @@
       ],
       "correctIndex": 2,
       "explanation": "Si $f$ es continua y las integrales iteradas son finitas, coinciden con la integral doble.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -63,7 +60,6 @@
       ],
       "correctIndex": 3,
       "explanation": "La integral se separa: $\\left(\\int_0^1x\\,dx\\right)\\left(\\int_0^1y\\,dy\\right)=\\frac12\\cdot\\frac12=\\frac14$.",
-      "difficulty": "facil",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -79,7 +75,6 @@
       ],
       "correctIndex": 0,
       "explanation": "$\\int_0^1\\int_0^1(x+y)\\,dy\\,dx=\\int_0^1\\left(x+\\frac12\\right)dx=\\frac12+\\frac12=1$.",
-      "difficulty": "media",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -95,7 +90,6 @@
       ],
       "correctIndex": 1,
       "explanation": "$\\left(\\int_0^2x^2dx\\right)\\left(\\int_0^1y\\,dy\\right)=\\frac83\\cdot\\frac12=\\frac43$.",
-      "difficulty": "media",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -111,7 +105,6 @@
       ],
       "correctIndex": 2,
       "explanation": "El jacobiano del cambio a polares es $r$, por eso $dA=r\\,dr\\,d\\theta$.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -127,7 +120,6 @@
       ],
       "correctIndex": 3,
       "explanation": "Las coordenadas polares estándar son $x=r\\cos\\theta$, $y=r\\operatorname{sen}\\theta$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -143,7 +135,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Es el área del círculo unidad: $\\pi R^2=\\pi$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -159,7 +150,6 @@
       ],
       "correctIndex": 1,
       "explanation": "En polares: $\\int_0^{2\\pi}\\int_0^1 r^2\\cdot r\\,dr\\,d\\theta=2\\pi\\cdot\\frac14=\\frac{\\pi}{2}$.",
-      "difficulty": "media",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -175,7 +165,6 @@
       ],
       "correctIndex": 2,
       "explanation": "El determinante del cambio es $ab\\,r$.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -191,7 +180,6 @@
       ],
       "correctIndex": 3,
       "explanation": "Con polares generalizadas: $\\int_0^{2\\pi}\\int_0^1 ab\\,r\\,dr\\,d\\theta=\\pi ab$.",
-      "difficulty": "media",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -207,7 +195,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Se promedia la función repartiendo su integral entre el área de la región.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -223,7 +210,6 @@
       ],
       "correctIndex": 1,
       "explanation": "$\\int_0^{2\\pi}\\int_0^1(1-r^2)r\\,dr\\,d\\theta=2\\pi\\left(\\frac12-\\frac14\\right)=\\frac{\\pi}{2}$.",
-      "difficulty": "dificil",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -239,7 +225,6 @@
       ],
       "correctIndex": 2,
       "explanation": "$\\int_0^1\\int_0^{1-x}x\\,dy\\,dx=\\int_0^1x(1-x)dx=\\frac12-\\frac13=\\frac16$.",
-      "difficulty": "dificil",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -255,7 +240,6 @@
       ],
       "correctIndex": 3,
       "explanation": "El área de una superficie se obtiene integrando $\\sqrt{1+f_x^2+f_y^2}$ sobre su proyección.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     }

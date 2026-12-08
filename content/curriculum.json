@@ -77,8 +77,8 @@
           "category": "FB",
           "description": "Estadística descriptiva, probabilidad, variables aleatorias, distribuciones notables e inferencia estadística.",
           "accentColor": "violet",
-          "testTrust": "partial",
-          "testNote": "Preguntas de repaso de probabilidad y distribuciones. Sirven para practicar, pero no están verificadas contra un examen de este año.",
+          "testTrust": "current",
+          "testNote": "140 preguntas basadas en los formularios, boletines y tests de la asignatura del curso actual (temas 1–4). Opciones revisadas para que sean plausibles y de longitud similar, sin pistas por descarte.",
           "temas": [
             "Tema 1: Estadística descriptiva y regresión",
             "Tema 2: Probabilidad y teorema de Bayes",

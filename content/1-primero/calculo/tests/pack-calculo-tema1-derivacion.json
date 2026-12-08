@@ -15,7 +15,6 @@
       ],
       "correctIndex": 0,
       "explanation": "La derivada es el límite del cociente incremental cuando h tiende a 0.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -31,7 +30,6 @@
       ],
       "correctIndex": 1,
       "explanation": "Derivable implica continua. El recíproco no es cierto (por ejemplo, $|x|$ en 0).",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -47,7 +45,6 @@
       ],
       "correctIndex": 2,
       "explanation": "Regla de la potencia: $(x^n)'=n x^{n-1}$, luego $(x^5)'=5x^4$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -63,7 +60,6 @@
       ],
       "correctIndex": 3,
       "explanation": "Se deriva término a término: $3x^2-3$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -79,7 +75,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Expandiendo: $f(x)=x^4+2x^3-3x^2-6x$, y derivando: $4x^3+6x^2-6x-6$.",
-      "difficulty": "media",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -95,7 +90,6 @@
       ],
       "correctIndex": 1,
       "explanation": "Regla del cociente: $\\frac{2x(x-1)-x^2}{(x-1)^2}=\\frac{x^2-2x}{(x-1)^2}$.",
-      "difficulty": "media",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -111,7 +105,6 @@
       ],
       "correctIndex": 2,
       "explanation": "Regla de la cadena: $\\cos(x^2)\\cdot 2x$.",
-      "difficulty": "media",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -127,7 +120,6 @@
       ],
       "correctIndex": 3,
       "explanation": "Regla de la cadena: $\\frac{1}{x^2+1}\\cdot 2x$.",
-      "difficulty": "media",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -143,7 +135,6 @@
       ],
       "correctIndex": 0,
       "explanation": "$(e^{3x})'=e^{3x}\\cdot 3$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -159,7 +150,6 @@
       ],
       "correctIndex": 1,
       "explanation": "La derivada de la arcotangente es $\\frac{1}{1+x^2}$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -175,7 +165,6 @@
       ],
       "correctIndex": 2,
       "explanation": "La derivada del arcocoseno es $-\\frac{1}{\\sqrt{1-x^2}}$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -191,7 +180,6 @@
       ],
       "correctIndex": 3,
       "explanation": "$(\\tan x)'=1+\\tan^2 x=\\sec^2 x$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -207,7 +195,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Escribiendo $x^x=e^{x\\ln x}$ y aplicando la cadena: $x^x(\\ln x+1)$.",
-      "difficulty": "dificil",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -223,7 +210,6 @@
       ],
       "correctIndex": 1,
       "explanation": "Derivando: $2x+2yy'=0\\Rightarrow y'=-x/y$.",
-      "difficulty": "media",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -239,7 +225,6 @@
       ],
       "correctIndex": 2,
       "explanation": "Teorema de la función inversa: $(f^{-1})'(3)=\\frac{1}{f'(2)}=\\frac14$.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -255,7 +240,6 @@
       ],
       "correctIndex": 3,
       "explanation": "Es un límite notable y vale 1.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -271,7 +255,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Con $1-\\cos x\\sim \\frac{x^2}{2}$, el límite es $\\frac12$.",
-      "difficulty": "media",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -287,7 +270,6 @@
       ],
       "correctIndex": 1,
       "explanation": "L'Hôpital se aplica a $0/0$ o $\\infty/\\infty$; los demás tipos deben transformarse antes.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -303,7 +285,6 @@
       ],
       "correctIndex": 2,
       "explanation": "Con $f$ continua en $[a,b]$, derivable en $(a,b)$ y $f(a)=f(b)$, existe $c$ con $f'(c)=0$.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -319,7 +300,6 @@
       ],
       "correctIndex": 3,
       "explanation": "La pendiente de la tangente en $c$ iguala la pendiente media de la secante.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -335,7 +315,6 @@
       ],
       "correctIndex": 0,
       "explanation": "El signo de la primera derivada determina la monotonía: positiva implica crecimiento.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -351,7 +330,6 @@
       ],
       "correctIndex": 1,
       "explanation": "El criterio de la segunda derivada: concavidad hacia arriba en un punto crítico indica mínimo.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -367,7 +345,6 @@
       ],
       "correctIndex": 2,
       "explanation": "$f''>0$ indica convexidad; $f''<0$ indica concavidad.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -383,7 +360,6 @@
       ],
       "correctIndex": 3,
       "explanation": "En un punto de inflexión cambia el signo de $f''$ (si existe), es decir, cambia la concavidad.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -399,7 +375,6 @@
       ],
       "correctIndex": 0,
       "explanation": "$f'(x)=\\frac{x^2-2x}{(x-1)^2}=\\frac{x(x-2)}{(x-1)^2}$, que se anula en $x=0$ y $x=2$.",
-      "difficulty": "dificil",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -415,7 +390,6 @@
       ],
       "correctIndex": 1,
       "explanation": "$f'(x)=x(2-x)e^{-x}$, que se anula en $x=0$ y $x=2$.",
-      "difficulty": "dificil",
       "source": "boletin",
       "year": "2025-2026"
     },
@@ -431,7 +405,6 @@
       ],
       "correctIndex": 2,
       "explanation": "Con perímetro fijo $2(x+y)=P$, el área $xy$ se maximiza cuando $x=y$, es decir, un cuadrado.",
-      "difficulty": "media",
       "source": "boletin",
       "year": "2025-2026"
     }

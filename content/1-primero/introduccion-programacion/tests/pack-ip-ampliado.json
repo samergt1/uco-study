@@ -15,7 +15,6 @@
       ],
       "correctIndex": 0,
       "explanation": "int almacena enteros. float es para reales, char para un carácter y string (en C++/std) para cadenas; en C se usan arrays de char.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -31,7 +30,6 @@
       ],
       "correctIndex": 1,
       "explanation": "`a % b` devuelve el resto de dividir a entre b. Solo se aplica a enteros. Por ejemplo, 7 % 2 = 1.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -47,7 +45,6 @@
       ],
       "correctIndex": 2,
       "explanation": "La multiplicación tiene mayor precedencia que la suma: 3*4 = 12 y 2+12 = 14.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -63,7 +60,6 @@
       ],
       "correctIndex": 3,
       "explanation": "Sin `break`, la ejecución continúa en los casos siguientes (fall-through). `break` termina el switch tras ejecutar el caso correspondiente.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -79,7 +75,6 @@
       ],
       "correctIndex": 0,
       "explanation": "`while` evalúa la condición antes de entrar; `do-while` la evalúa después (se ejecuta al menos una vez).",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -95,7 +90,6 @@
       ],
       "correctIndex": 1,
       "explanation": "En C los argumentos se pasan por valor (copia). Para modificar la variable original hay que pasar su dirección y usar un puntero.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -111,7 +105,6 @@
       ],
       "correctIndex": 2,
       "explanation": "Se pasa `&variable` y la función recibe `tipo *p`; dentro se accede con `*p`. Así los cambios afectan a la variable original.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -127,7 +120,6 @@
       ],
       "correctIndex": 3,
       "explanation": "Sin caso base la recursión no termina y provoca desbordamiento de la pila (stack overflow).",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -143,7 +135,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Un array decae a puntero al pasar a una función; `sizeof(v)` da el tamaño del puntero. Por eso se pasa `n` con el número de elementos.",
-      "difficulty": "dificil",
       "source": "examen",
       "year": "2025-2026"
     },
@@ -159,7 +150,6 @@
       ],
       "correctIndex": 1,
       "explanation": "`void` indica que la función no devuelve ningún valor; se usa por sus efectos (modificar parámetros, imprimir, etc.).",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -175,7 +165,6 @@
       ],
       "correctIndex": 2,
       "explanation": "Los arrays en C están indexados desde 0; un array de n elementos usa índices 0..n-1.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -191,7 +180,6 @@
       ],
       "correctIndex": 3,
       "explanation": "El carácter nulo '\\0' marca el final de la cadena. Por eso se reserva un espacio extra al declarar char[].",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -207,7 +195,6 @@
       ],
       "correctIndex": 0,
       "explanation": "`strlen` recorre hasta encontrar '\\0' y devuelve la longitud sin contar el terminador. `sizeof` daría el tamaño del array.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -223,7 +210,6 @@
       ],
       "correctIndex": 1,
       "explanation": "Una matriz de 3 filas por 4 columnas tiene 3·4 = 12 elementos.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -239,7 +225,6 @@
       ],
       "correctIndex": 2,
       "explanation": "Se usan dos índices (i desde el inicio, j desde el final) avanzando hasta cruzarse; si todos coinciden, es palíndromo.",
-      "difficulty": "media",
       "source": "examen",
       "year": "2025-2026"
     },
@@ -255,7 +240,6 @@
       ],
       "correctIndex": 3,
       "explanation": "Una struct es un tipo compuesto que agrupa campos relacionados, por ejemplo los datos de un Empleado.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -271,7 +255,6 @@
       ],
       "correctIndex": 0,
       "explanation": "Con una variable se usa el punto: `e.salario`. Con un puntero a struct se usa la flecha: `p->salario`.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -287,7 +270,6 @@
       ],
       "correctIndex": 1,
       "explanation": "`fopen` devuelve un `FILE*` o `NULL` si no puede abrir el archivo. Siempre hay que comprobar el resultado.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -303,7 +285,6 @@
       ],
       "correctIndex": 2,
       "explanation": "`\"w\"` abre para escritura: crea el archivo si no existe y borra su contenido si ya existía. Para añadir se usa `\"a\"`.",
-      "difficulty": "media",
       "source": "teoria",
       "year": "2025-2026"
     },
@@ -319,7 +300,6 @@
       ],
       "correctIndex": 3,
       "explanation": "`fclose` cierra el flujo, vuelca los búferes pendientes y libera el recurso. Es buena práctica cerrar siempre los archivos.",
-      "difficulty": "facil",
       "source": "teoria",
       "year": "2025-2026"
     }

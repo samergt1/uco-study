@@ -1,0 +1,517 @@
+{
+  "tema": "Estadística · Tema 4: Estimación, intervalos y contrastes",
+  "type": "test",
+  "source": "teoria",
+  "questions": [
+    {
+      "id": "estad-t4-01",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "Un estimador es:",
+      "options": [
+        "El valor exacto del parámetro obtenido con la muestra",
+        "La media de todas las muestras posibles del estudio",
+        "Un estadístico muestral que aproxima un parámetro poblacional",
+        "Un parámetro fijo de la población que se desconoce"
+      ],
+      "correctIndex": 2,
+      "explanation": "El estimador es la regla de cálculo basada en la muestra; el parámetro es el valor poblacional.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-02",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "Un estimador es insesgado cuando:",
+      "options": [
+        "Su distribución es exactamente normal",
+        "Su varianza es siempre igual a cero",
+        "Su esperanza coincide con el parámetro que estima",
+        "Coincide con el parámetro en todas las muestras"
+      ],
+      "correctIndex": 2,
+      "explanation": "Insesgado significa $E[\\hat{\\theta}]=\\theta$, sin error sistemático medio.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-03",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "La media muestral es un estimador de la media poblacional que:",
+      "options": [
+        "Tiene varianza nula",
+        "Es insesgado",
+        "Es siempre sesgado",
+        "No depende del tamaño muestral"
+      ],
+      "correctIndex": 1,
+      "explanation": "La media muestral cumple $E[\\bar{X}]=\\mu$; además su varianza es $\\sigma^2/n$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-04",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "La varianza de la media muestral es:",
+      "options": [
+        "$\\sigma^2/n$",
+        "$\\sigma^2$",
+        "$\\sigma^2n$",
+        "$\\sigma/n$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Al promediar $n$ observaciones independientes, la varianza se reduce en factor $n$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-05",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "El error estándar de la media es:",
+      "options": [
+        "$\\sqrt{n}/\\sigma$",
+        "$\\sigma^2/n$",
+        "$\\sigma/\\sqrt{n}$",
+        "$\\sigma n$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Es la desviación típica de la distribución muestral de la media.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-06",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "Al aumentar el tamaño de la muestra, el error estándar de la media:",
+      "options": [
+        "Se vuelve infinito",
+        "Disminuye",
+        "No cambia",
+        "Aumenta"
+      ],
+      "correctIndex": 1,
+      "explanation": "El error estándar es inversamente proporcional a $\\sqrt{n}$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-07",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "El teorema central del límite afirma que:",
+      "options": [
+        "La población se vuelve normal al aumentar la muestra",
+        "La media muestral se aproxima a una normal al crecer $n$",
+        "La varianza muestral tiende a cero siempre",
+        "La media poblacional depende del tamaño muestral"
+      ],
+      "correctIndex": 1,
+      "explanation": "Para $n$ grande, $\\bar{X}$ es aproximadamente $N(\\mu,\\sigma^2/n)$ sea cual sea la población.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-08",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "Un intervalo de confianza del 95 % para la media indica:",
+      "options": [
+        "Que el 95 % de las muestras producirían intervalos que contienen $\\mu$",
+        "Que el error de estimación es menor que 0.05",
+        "Que el 95 % de los datos están dentro del intervalo",
+        "Que la media muestral está dentro con probabilidad 0.95"
+      ],
+      "correctIndex": 0,
+      "explanation": "La confianza es sobre el procedimiento de construcción, no sobre los datos individuales.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-09",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "Al aumentar el nivel de confianza, la amplitud del intervalo:",
+      "options": [
+        "Disminuye",
+        "Aumenta",
+        "Se reduce a la mitad",
+        "No cambia"
+      ],
+      "correctIndex": 1,
+      "explanation": "Para mayor confianza se necesita un valor crítico mayor y el intervalo se ensancha.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-10",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "Al aumentar el tamaño muestral, manteniendo la confianza, el intervalo:",
+      "options": [
+        "Se hace más estrecho",
+        "Se hace más amplio",
+        "Se desplaza siempre a la derecha",
+        "Mantiene la misma amplitud"
+      ],
+      "correctIndex": 0,
+      "explanation": "El error estándar disminuye con $\\sqrt{n}$, reduciendo la amplitud.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-11",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "Si la varianza poblacional es desconocida y $n$ es pequeño, el intervalo para la media usa:",
+      "options": [
+        "La distribución $t$ de Student con $n-1$ grados de libertad",
+        "La distribución $F$ con $n-1$ y $n-1$ grados",
+        "La distribución normal estándar sin corrección",
+        "La distribución chi-cuadrado con $n$ grados de libertad"
+      ],
+      "correctIndex": 0,
+      "explanation": "Se sustituye $\\sigma$ por la cuasidesviación y se usa $t_{n-1}$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-12",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "Los grados de libertad de la $t$ en un intervalo para la media con $n$ datos son:",
+      "options": [
+        "$n$",
+        "$2n$",
+        "$n-1$",
+        "$n+1$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Al estimar la media se pierde un grado de libertad.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-13",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "El error estándar de una proporción muestral es:",
+      "options": [
+        "$\\sqrt{n/(\\hat{p}\\hat{q})}$",
+        "$\\hat{p}\\hat{q}/n$",
+        "$\\sqrt{\\hat{p}\\hat{q}/n}$",
+        "$\\sqrt{\\hat{p}\\hat{q}}\\,n$"
+      ],
+      "correctIndex": 2,
+      "explanation": "La varianza de $\\hat{p}$ es $pq/n$; su raíz es el error estándar.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-14",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "La hipótesis nula $H_0$ es:",
+      "options": [
+        "El valor del nivel de significación del contraste",
+        "La conclusión que se acepta cuando se rechaza $H_0$",
+        "La probabilidad de cometer un error de tipo II",
+        "La afirmación que se contrasta y se mantiene salvo evidencia en contra"
+      ],
+      "correctIndex": 3,
+      "explanation": "El contraste busca evidencia muestral suficiente para rechazar $H_0$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-15",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "El error de tipo I consiste en:",
+      "options": [
+        "Aceptar $H_0$ cuando es falsa",
+        "No poder calcular el estadístico de contraste",
+        "Rechazar $H_0$ cuando es verdadera",
+        "Rechazar $H_1$ cuando es verdadera"
+      ],
+      "correctIndex": 2,
+      "explanation": "Su probabilidad es el nivel de significación $\\alpha$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-16",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "El error de tipo II consiste en:",
+      "options": [
+        "Elegir un nivel de significación demasiado alto",
+        "Rechazar $H_0$ cuando es verdadera",
+        "Rechazar $H_1$ cuando es falsa",
+        "No rechazar $H_0$ cuando es falsa"
+      ],
+      "correctIndex": 3,
+      "explanation": "Su probabilidad se denota $\\beta$; la potencia es $1-\\beta$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-17",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "El nivel de significación $\\alpha$ es:",
+      "options": [
+        "La probabilidad de que $H_0$ sea verdadera",
+        "La potencia del contraste de hipótesis",
+        "La probabilidad de cometer un error de tipo I",
+        "La probabilidad de cometer un error de tipo II"
+      ],
+      "correctIndex": 2,
+      "explanation": "Se fija antes del contraste y determina la región crítica.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-18",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "El $p$-valor de un contraste es:",
+      "options": [
+        "La probabilidad de que $H_0$ sea verdadera antes del contraste",
+        "El valor del estadístico de contraste una vez estandarizado",
+        "La probabilidad de cometer un error de tipo II en el contraste",
+        "La probabilidad de obtener un resultado al menos tan extremo bajo $H_0$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Cuanto menor es el $p$-valor, mayor es la evidencia contra $H_0$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-19",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "Si el $p$-valor es menor que $\\alpha$, la decisión es:",
+      "options": [
+        "Aceptar la hipótesis nula",
+        "Cambiar la hipótesis alternativa",
+        "Aumentar el tamaño de la muestra",
+        "Rechazar la hipótesis nula"
+      ],
+      "correctIndex": 3,
+      "explanation": "El resultado observado cae en la región crítica al nivel $\\alpha$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-20",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "En un contraste bilateral $H_1:\\mu\\ne\\mu_0$, la región crítica:",
+      "options": [
+        "Se concentra solo en la cola izquierda",
+        "Se reparte entre las dos colas de la distribución",
+        "Ocupa todo el intervalo de valores posibles",
+        "Se concentra solo en la cola derecha"
+      ],
+      "correctIndex": 1,
+      "explanation": "Al ser bilateral, se divide $\\alpha$ entre las dos colas.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-21",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "En un contraste $H_1:\\mu>\\mu_0$, se rechaza $H_0$ para valores:",
+      "options": [
+        "Grandes del estadístico de contraste",
+        "Próximos a cero del estadístico",
+        "Negativos del estadístico de contraste",
+        "Pequeños del estadístico de contraste"
+      ],
+      "correctIndex": 0,
+      "explanation": "La alternativa indica que la evidencia está en la cola derecha.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-22",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "Con $\\sigma$ conocida, el estadístico para contrastar la media es:",
+      "options": [
+        "$z=(\\mu_0-\\bar{x})/(\\sigma^2/n)$",
+        "$z=(\\bar{x}-\\mu_0)/(\\sigma\\sqrt{n})$",
+        "$z=(\\bar{x}-\\mu_0)/(\\sigma/\\sqrt{n})$",
+        "$z=(\\bar{x}-\\mu_0)/(S^2/\\sqrt{n})$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Se tipifica la media muestral usando su error estándar.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-23",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "Si el estadístico de contraste cae en la región crítica:",
+      "options": [
+        "Debe repetirse el contraste con otra muestra",
+        "Se rechaza $H_0$ al nivel de significación fijado",
+        "Se comete con seguridad un error de tipo II",
+        "Se acepta $H_0$ como verdadera"
+      ],
+      "correctIndex": 1,
+      "explanation": "La región crítica es el conjunto de valores que llevan al rechazo.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-24",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "La potencia de un contraste es:",
+      "options": [
+        "La probabilidad de rechazar $H_0$ cuando es falsa",
+        "El nivel de significación $\\alpha$ del contraste",
+        "La probabilidad de rechazar $H_0$ cuando es verdadera",
+        "La probabilidad de aceptar $H_0$ cuando es cierta"
+      ],
+      "correctIndex": 0,
+      "explanation": "Potencia $=1-\\beta$, donde $\\beta$ es la probabilidad de error tipo II.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-25",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "La amplitud de un intervalo de confianza bilateral para la media es:",
+      "options": [
+        "$2z_{\\alpha/2}\\sigma/\\sqrt{n}$",
+        "$z_{\\alpha/2}\\sqrt{n}/\\sigma$",
+        "$2z_{\\alpha/2}\\sigma^2/n$",
+        "$z_{\\alpha/2}\\sigma/\\sqrt{n}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "El margen de error es $z_{\\alpha/2}\\sigma/\\sqrt{n}$ y se suma y resta a la media.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-26",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "Para un intervalo de confianza del 95 % bilateral se usa aproximadamente:",
+      "options": [
+        "$z=1.645$",
+        "$z=1.00$",
+        "$z=2.576$",
+        "$z=1.96$"
+      ],
+      "correctIndex": 3,
+      "explanation": "El 95 % central deja 2.5 % en cada cola; el valor crítico es 1.96.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-27",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "Con $\\bar{x}=50$, $\\sigma=10$ y $n=100$, el intervalo al 95 % para la media es:",
+      "options": [
+        "$(48.04,\\ 51.96)$",
+        "$(48.00,\\ 52.00)$",
+        "$(49.80,\\ 50.20)$",
+        "$(40.40,\\ 59.60)$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Margen $=1.96\\cdot10/\\sqrt{100}=1.96$; intervalo $50\\pm1.96$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-28",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "Con $\\bar{x}=52$, $\\mu_0=50$, $\\sigma=10$ y $n=100$, el estadístico $z$ vale:",
+      "options": [
+        "$2$",
+        "$0.2$",
+        "$1.96$",
+        "$20$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$z=(52-50)/(10/\\sqrt{100})=2/1=2$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-29",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "Si en el contraste anterior $z=2$ y $\\alpha=0.05$ bilateral, la decisión es:",
+      "options": [
+        "Rechazar $H_0$, pues $2<1.96$",
+        "No rechazar $H_0$, pues $2>1.96$",
+        "No se puede decidir sin conocer la media poblacional",
+        "Rechazar $H_0$, pues $2>1.96$"
+      ],
+      "correctIndex": 3,
+      "explanation": "El valor 2 supera el crítico 1.96 y cae en la región crítica.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-30",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "Si se reduce $\\alpha$ de 0.05 a 0.01, la probabilidad de error de tipo I:",
+      "options": [
+        "Se iguala a la potencia",
+        "Disminuye",
+        "Aumenta",
+        "No cambia"
+      ],
+      "correctIndex": 1,
+      "explanation": "El nivel de significación es precisamente la probabilidad de error de tipo I.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-31",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "Un intervalo de confianza del 99 % es, frente al del 95 %:",
+      "options": [
+        "De la misma amplitud",
+        "Siempre centrado en cero",
+        "Más estrecho",
+        "Más amplio"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mayor confianza exige un valor crítico mayor y, por tanto, mayor amplitud.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-32",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "En un contraste bilateral con $\\alpha=0.05$, se rechaza $H_0$ si el estadístico $z$:",
+      "options": [
+        "Es menor que $-1.645$ o mayor que $1.645$",
+        "Es menor que $-1.96$ o mayor que $1.96$",
+        "Es igual a la media poblacional",
+        "Está entre $-1.96$ y $1.96$"
+      ],
+      "correctIndex": 1,
+      "explanation": "La región crítica bilateral es $(-\\infty,-1.96)\\cup(1.96,\\infty)$.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-33",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "Si no se rechaza $H_0$, la conclusión correcta es:",
+      "options": [
+        "Se acepta automáticamente $H_1$",
+        "No hay evidencia suficiente para rechazarla",
+        "Se comete siempre un error de tipo I",
+        "Se demuestra que $H_0$ es verdadera"
+      ],
+      "correctIndex": 1,
+      "explanation": "No rechazar no prueba la hipótesis nula; solo indica falta de evidencia en contra.",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "estad-t4-34",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "En un intervalo para una proporción con $n\\ge30$, se utiliza:",
+      "options": [
+        "La chi-cuadrado con $n$ grados de libertad",
+        "La distribución $F$ con $n$ y $n$ grados de libertad",
+        "La $t$ de Student con $n-1$ grados de libertad",
+        "La normal estándar con $\\hat{p}$ y su error estándar"
+      ],
+      "correctIndex": 3,
+      "explanation": "Para muestras grandes, $\\hat{p}$ se aproxima a una normal por el teorema central del límite.",
+      "source": "teoria",
+      "year": "2025-2026"
+    }
+  ]
+}

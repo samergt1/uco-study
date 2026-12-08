@@ -22,7 +22,6 @@ import {
   XCircle,
 } from 'lucide-react';
 import type {
-  Difficulty,
   QuestionSource,
   StudyRepository,
   TestQuestion,
@@ -136,7 +135,6 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
   const [subjectId, setSubjectId] = useState<string>(initialSubject);
   const [temasBySubject, setTemasBySubject] = useState<Record<string, string[]>>({});
   const [sourceFilter, setSourceFilter] = useState<'all' | QuestionSource>('all');
-  const [difficultyFilter, setDifficultyFilter] = useState<'all' | Difficulty>('all');
   const [repeatStrategy, setRepeatStrategy] = useState<RepeatStrategy>('smart');
   const [questionCount, setQuestionCount] = useState<number>(0);
   const [shuffleOptions, setShuffleOptions] = useState<boolean>(true);
@@ -196,10 +194,9 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
       if (q.subjectId !== currentSubject.id) return false;
       if (!selectedTemas.includes(q.tema)) return false;
       if (sourceFilter !== 'all' && q.source !== sourceFilter) return false;
-      if (difficultyFilter !== 'all' && q.difficulty !== difficultyFilter) return false;
       return true;
     });
-  }, [allMergedQuestions, currentSubject, selectedTemas, sourceFilter, difficultyFilter]);
+  }, [allMergedQuestions, currentSubject, selectedTemas, sourceFilter]);
 
   const seenSet = useMemo(
     () => new Set(userState?.seenQuestionIds ?? []),
@@ -658,9 +655,6 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
               <span className="px-2 py-0.5 rounded-md bg-slate-100 text-slate-700 font-semibold uppercase">
                 {currentQ.source}
               </span>
-              <span className="px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 font-semibold">
-                {currentQ.difficulty}
-              </span>
               {currentQ.year && (
                 <span className="text-slate-500">{currentQ.year}</span>
               )}
@@ -819,7 +813,7 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
               Tests Personalizables · Sin repetición
             </h1>
             <p className="text-sm sm:text-[15px] leading-relaxed text-emerald-50/90">
-              Elige asignatura, temas, dificultad y tipo de preguntas. La web prioriza automáticamente
+              Elige asignatura, temas y tipo de preguntas. La web prioriza automáticamente
               las que todavía no has visto para que aproveches cada minuto.
             </p>
           </div>
@@ -994,40 +988,22 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
             </div>
           </div>
 
-          {/* Source and Difficulty */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 border-t border-slate-100">
-            <div>
-              <label className="block text-xs font-semibold text-slate-500 uppercase mb-1.5">
-                Origen de las preguntas
-              </label>
-              <select
-                value={sourceFilter}
-                onChange={(e) => setSourceFilter(e.target.value as 'all' | QuestionSource)}
-                className="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-sm text-slate-800"
-              >
-                <option value="all">Mezclar todo (Exámenes + Teoría + Boletines)</option>
-                <option value="examen">Solo preguntas de Examen</option>
-                <option value="teoria">Solo Teoría</option>
-                <option value="boletin">Boletines / Ejercicios</option>
-                <option value="practica">Prácticas / Código</option>
-              </select>
-            </div>
-
-            <div>
-              <label className="block text-xs font-semibold text-slate-500 uppercase mb-1.5">
-                Dificultad
-              </label>
-              <select
-                value={difficultyFilter}
-                onChange={(e) => setDifficultyFilter(e.target.value as 'all' | Difficulty)}
-                className="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-sm text-slate-800"
-              >
-                <option value="all">Todas las dificultades</option>
-                <option value="facil">Fácil (repaso rápido)</option>
-                <option value="media">Media</option>
-                <option value="dificil">Difícil (nivel examen final)</option>
-              </select>
-            </div>
+          {/* Origen de las preguntas */}
+          <div className="pt-2 border-t border-slate-100">
+            <label className="block text-xs font-semibold text-slate-500 uppercase mb-1.5">
+              Origen de las preguntas
+            </label>
+            <select
+              value={sourceFilter}
+              onChange={(e) => setSourceFilter(e.target.value as 'all' | QuestionSource)}
+              className="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-sm text-slate-800"
+            >
+              <option value="all">Mezclar todo (Exámenes + Teoría + Boletines)</option>
+              <option value="examen">Solo preguntas de Examen</option>
+              <option value="teoria">Solo Teoría</option>
+              <option value="boletin">Boletines / Ejercicios</option>
+              <option value="practica">Prácticas / Código</option>
+            </select>
           </div>
         </div>
 
