@@ -8,7 +8,7 @@
       "id": "1-primero",
       "number": 1,
       "name": "1º Curso",
-      "subtitle": "Formación Básica (60 ECTS) · Prioritario",
+      "subtitle": "5 asignaturas · 1er cuatrimestre",
       "subjects": [
         {
           "id": "calculo",
@@ -47,24 +47,6 @@
           ]
         },
         {
-          "id": "fundamentos-estructura-computadores",
-          "name": "Fundamentos y Estructura de Computadores",
-          "shortName": "FEC",
-          "credits": 6,
-          "semester": "1C",
-          "category": "FB",
-          "description": "Sistemas de numeración, aritmética binaria, álgebra de Boole, circuitos combinacionales, secuenciales y arquitectura básica.",
-          "accentColor": "indigo",
-          "testTrust": "partial",
-          "testNote": "Preguntas de repaso de binario y Boole. Útiles para practicar, pero sin verificar contra un examen de este año.",
-          "temas": [
-            "Tema 1: Representación de datos y aritmética binaria",
-            "Tema 2: Álgebra de Boole, Karnaugh y puertas lógicas",
-            "Tema 3: Circuitos combinacionales y secuenciales",
-            "Tema 4: Estructura del computador y ciclo de instrucción"
-          ]
-        },
-        {
           "id": "fisica",
           "name": "Física",
           "shortName": "Física",
@@ -85,29 +67,11 @@
           ]
         },
         {
-          "id": "metodologia-programacion",
-          "name": "Metodología de la Programación",
-          "shortName": "MP",
-          "credits": 6,
-          "semester": "2C",
-          "category": "FB",
-          "description": "Punteros, gestión dinámica de memoria en C, TADs básicos, ficheros binarios, programación modular y depuración.",
-          "accentColor": "blue",
-          "testTrust": "partial",
-          "testNote": "Preguntas de repaso de punteros y memoria. Útiles, pero no contrastadas con un examen oficial de este año.",
-          "temas": [
-            "Tema 1: Punteros, aritmética de punteros y memoria dinámica",
-            "Tema 2: Programación modular, cabeceras y Makefiles",
-            "Tema 3: Ficheros binarios y ordenación/búsqueda",
-            "Tema 4: Listas enlazadas, pilas, colas y recursividad"
-          ]
-        },
-        {
           "id": "estadistica",
           "name": "Estadística",
           "shortName": "Estadística",
           "credits": 6,
-          "semester": "2C",
+          "semester": "1C",
           "category": "FB",
           "description": "Estadística descriptiva, probabilidad, variables aleatorias, distribuciones notables e inferencia estadística.",
           "accentColor": "violet",
@@ -121,34 +85,16 @@
           ]
         },
         {
-          "id": "circuitos-sistemas-electronicos",
-          "name": "Circuitos y Sistemas Electrónicos",
-          "shortName": "Circuitos (CSE)",
-          "credits": 6,
-          "semester": "2C",
-          "category": "FB",
-          "description": "Análisis de circuitos en continua y alterna, Thevenin/Norton, diodos, transistores BJT/MOSFET y amplificadores.",
-          "accentColor": "orange",
-          "testTrust": "sparse",
-          "testNote": "Todavía no hay preguntas de test cargadas para esta asignatura. Usa los apuntes y ejercicios mientras tanto.",
-          "temas": [
-            "Tema 1: Leyes de Kirchhoff, mallas, nodos y Thevenin",
-            "Tema 2: Régimen transitorio y corriente alterna (fasores)",
-            "Tema 3: Diodos y amplificadores operacionales",
-            "Tema 4: Transistores y familias lógicas"
-          ]
-        },
-        {
           "id": "economia-empresa",
           "name": "Economía y Administración de Empresas",
           "shortName": "Economía",
           "credits": 6,
-          "semester": "2C",
+          "semester": "1C",
           "category": "FB",
           "description": "La ciencia económica de la empresa, teorías de la administración, producción, costes, financiación-inversión, marketing, estrategia y toma de decisiones.",
           "accentColor": "rose",
           "testTrust": "verified",
-          "testNote": "104 preguntas verificadas por humano y basadas en tus apuntes y en el documento que nos pasaste (temas 1–9). Test muy fiable.",
+          "testNote": "106 preguntas verificadas por humano y basadas en tus apuntes y en el documento que nos pasaste (temas 1–9). Test muy fiable.",
           "temas": [
             "Tema 1: La ciencia económica de la empresa",
             "Tema 2: Principales teorías de la administración",
