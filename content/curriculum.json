@@ -29,24 +29,6 @@
           ]
         },
         {
-          "id": "matematica-discreta",
-          "name": "Matemática Discreta",
-          "shortName": "Discreta",
-          "credits": 6,
-          "semester": "1C",
-          "category": "FB",
-          "description": "Lógica proposicional y de predicados, inducción, conjuntos, relaciones, congruencias, combinatoria y grafos.",
-          "accentColor": "cyan",
-          "testTrust": "partial",
-          "testNote": "Preguntas de repaso basadas en el temario. Sirven para practicar, pero no están contrastadas con un examen oficial de este año.",
-          "temas": [
-            "Tema 1: Lógica proposicional y de predicados",
-            "Tema 2: Conjuntos, relaciones, funciones e inducción",
-            "Tema 3: Divisibilidad y aritmética modular",
-            "Tema 4: Combinatoria, recurrencias y teoría de grafos"
-          ]
-        },
-        {
           "id": "introduccion-programacion",
           "name": "Introducción a la Programación",
           "shortName": "Intro. Prog (IP)",
@@ -159,19 +141,24 @@
         {
           "id": "economia-empresa",
           "name": "Economía y Administración de Empresas",
-          "shortName": "Empresa",
+          "shortName": "Economía",
           "credits": 6,
           "semester": "2C",
           "category": "FB",
-          "description": "Conceptos económicos, estructura empresarial, contabilidad básica, análisis de inversiones (VAN/TIR) y gestión.",
+          "description": "La ciencia económica de la empresa, teorías de la administración, producción, costes, financiación-inversión, marketing, estrategia y toma de decisiones.",
           "accentColor": "rose",
           "testTrust": "verified",
-          "testNote": "42 preguntas verificadas por humano y específicas de este año (temario, VAN/TIR, contabilidad), a partir de los datos que nos aportaste. Test muy fiable.",
+          "testNote": "104 preguntas verificadas por humano y basadas en tus apuntes y en el documento que nos pasaste (temas 1–9). Test muy fiable.",
           "temas": [
-            "Tema 1: La empresa, mercado y entorno económico",
-            "Tema 2: Balance, cuenta de resultados y ratios",
-            "Tema 3: Selección de inversiones: VAN, TIR y Payback",
-            "Tema 4: Dirección, producción y costes"
+            "Tema 1: La ciencia económica de la empresa",
+            "Tema 2: Principales teorías de la administración",
+            "Tema 3: El sistema de producción",
+            "Tema 4: El coste y la dimensión empresarial",
+            "Tema 5: Otras variables del subsistema de producción",
+            "Tema 6: Subsistema de financiación-inversión",
+            "Tema 7: La actividad comercial y el marketing",
+            "Tema 8: Estrategia y planificación estratégica",
+            "Tema 9: Las decisiones empresariales"
           ]
         }
       ]

@@ -1,0 +1,1007 @@
+{
+  "tema": "Economía de la Empresa · Preguntas cortas convertidas a test",
+  "type": "test",
+  "source": "teoria",
+  "questions": [
+    {
+      "id": "eae-corto-01",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "¿Qué diferencia existe entre el objeto material y el objeto formal de una ciencia?",
+      "options": [
+        "El material son los hechos estudiados y el formal es la perspectiva desde la que se estudian",
+        "El material es la perspectiva de estudio y el formal son los hechos estudiados",
+        "Ambos términos son sinónimos y se refieren a los instrumentos de la ciencia",
+        "El material son los resultados y el formal son los métodos"
+      ],
+      "correctIndex": 0,
+      "explanation": "El objeto material son los hechos o fenómenos que se estudian; el objeto formal es el punto de vista o perspectiva desde la que se abordan esos hechos.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-02",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "¿Cuál es el objeto material y cuál el objeto formal de la Economía de la Empresa?",
+      "options": [
+        "Material: la realidad económico-social de la empresa; formal: sus leyes de equilibrio y comportamiento microeconómico",
+        "Material: los beneficios contables; formal: la fiscalidad de la empresa",
+        "Material: los mercados financieros; formal: la contabilidad nacional",
+        "Material: la producción industrial; formal: la distribución comercial"
+      ],
+      "correctIndex": 0,
+      "explanation": "La Economía de la Empresa estudia materialmente la realidad económico-social de la empresa y formalmente sus leyes de equilibrio y comportamiento desde un enfoque microeconómico.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-03",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "¿Cuál de estas correspondencias entre concepto y definición es correcta?",
+      "options": [
+        "Productividad: outputs/inputs; economicidad: valor outputs/valor inputs; rentabilidad: resultado/capital",
+        "Productividad: resultado/capital; economicidad: outputs/inputs; rentabilidad: valor outputs/valor inputs",
+        "Productividad: valor outputs/valor inputs; economicidad: resultado/capital; rentabilidad: outputs/inputs",
+        "Productividad: capital/resultado; economicidad: outputs/inputs; rentabilidad: valor inputs/valor outputs"
+      ],
+      "correctIndex": 0,
+      "explanation": "La productividad relaciona outputs e inputs (eficiencia técnica), la economicidad relaciona el valor de outputs con el valor de inputs (eficiencia económica) y la rentabilidad relaciona el resultado con el capital.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-04",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "¿Qué entiende el temario por Economía de la Empresa?",
+      "options": [
+        "La ciencia social que estudia microeconómicamente la empresa, sus leyes de equilibrio y sus interrelaciones con el exterior",
+        "La disciplina que solo estudia la contabilidad y los impuestos de la empresa",
+        "La técnica de gestión de almacenes y existencias",
+        "La rama de la macroeconomía que analiza los mercados nacionales"
+      ],
+      "correctIndex": 0,
+      "explanation": "Es una ciencia social que estudia la empresa desde un enfoque microeconómico, sus leyes de equilibrio y las interrelaciones entre sus elementos y con el entorno exterior.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-05",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "¿En qué consiste el método analítico y en qué se diferencia del sintético?",
+      "options": [
+        "El analítico descompone el todo en partes y el sintético reúne las partes en una explicación unitaria",
+        "El analítico reúne las partes y el sintético las descompone",
+        "Ambos descomponen el todo, pero el sintético añade estadística",
+        "El analítico solo se usa en ciencias naturales y el sintético en ciencias sociales"
+      ],
+      "correctIndex": 0,
+      "explanation": "El método analítico descompone el todo en sus partes para conocer sus elementos; el sintético reúne esas partes para obtener una explicación unitaria del conjunto.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-06",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "¿Cuáles son las cinco dimensiones conceptuales de la empresa?",
+      "options": [
+        "Unidad de producción, organización, unidad financiera, unidad de decisión o dirección y sistema social",
+        "Producción, marketing, contabilidad, fiscalidad y recursos humanos",
+        "Activo, pasivo, patrimonio neto, ingresos y gastos",
+        "Materias primas, maquinaria, trabajadores, clientes y proveedores"
+      ],
+      "correctIndex": 0,
+      "explanation": "La empresa se concibe como una combinación coordinada de factores productivos con cinco dimensiones: unidad de producción, organización, unidad financiera, unidad de decisión/dirección y sistema social.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-07",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "¿Cuáles son las cuatro funciones específicas de la empresa en la economía de mercado?",
+      "options": [
+        "Dirección y control del proceso productivo, descuento o anticipo del producto, asunción del riesgo y función social",
+        "Comprar, vender, financiarse y pagar impuestos",
+        "Producir, almacenar, transportar y publicitar",
+        "Planificar, organizar, dirigir y controlar"
+      ],
+      "correctIndex": 0,
+      "explanation": "Las funciones específicas son: dirección, coordinación y control del proceso productivo; descuento o anticipo del producto; asunción del riesgo; y función social.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-08",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "¿Cómo se clasifican los factores pasivos, los activos y los elementos inmateriales de la empresa?",
+      "options": [
+        "Pasivos: recursos materiales y financieros; activos: las personas; inmateriales: imagen, know-how y cultura",
+        "Pasivos: las personas; activos: los recursos materiales; inmateriales: los beneficios",
+        "Pasivos: la maquinaria; activos: el dinero; inmateriales: los proveedores",
+        "Pasivos: los clientes; activos: los productos; inmateriales: las instalaciones"
+      ],
+      "correctIndex": 0,
+      "explanation": "Los factores pasivos son los recursos materiales y financieros; los activos son las personas; y los elementos inmateriales incluyen imagen, know-how y cultura empresarial.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-09",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "¿Qué diferencia hay entre una sociedad colectiva y una sociedad comanditaria?",
+      "options": [
+        "En la colectiva todos los socios responden ilimitadamente y gestionan; en la comanditaria hay socios colectivos gestores y comanditarios que limitan su responsabilidad a su aportación",
+        "En la colectiva solo responde un socio y en la comanditaria responden todos ilimitadamente",
+        "En la colectiva el capital se divide en acciones y en la comanditaria en participaciones",
+        "No existe ninguna diferencia legal entre ambas formas societarias"
+      ],
+      "correctIndex": 0,
+      "explanation": "En la sociedad colectiva los socios responden de forma ilimitada y participan en la gestión. En la comanditaria conviven socios colectivos (gestores, responsabilidad ilimitada) y comanditarios (aportan capital y limitan su responsabilidad a la aportación).",
+      "difficulty": "dificil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-10",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "¿Qué aportan las teorías del empresario riesgo y del empresario innovador?",
+      "options": [
+        "Knight destaca la asunción del riesgo y Schumpeter considera al empresario innovador como motor del desarrollo económico",
+        "Knight defiende la innovación y Schumpeter la asunción del riesgo",
+        "Ambas teorías niegan el papel del empresario en la economía",
+        "Solo explican la figura del directivo asalariado de las grandes empresas"
+      ],
+      "correctIndex": 0,
+      "explanation": "La teoría del empresario riesgo (Knight) subraya la asunción de riesgo; la del empresario innovador (Schumpeter) lo considera el motor de la innovación y del desarrollo económico.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+
+    {
+      "id": "eae-corto-11",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "¿Qué se entiende por organización y por administración?",
+      "options": [
+        "Organización: conjunto coordinado de personas y recursos orientado a objetivos; administración: planificación, organización, dirección y control de esos recursos",
+        "Organización: la jerarquía de la empresa; administración: el pago de salarios",
+        "Organización: el edificio de la empresa; administración: la contabilidad",
+        "Organización: el departamento comercial; administración: el departamento financiero"
+      ],
+      "correctIndex": 0,
+      "explanation": "La organización es un conjunto coordinado de personas y recursos orientado a objetivos; la administración es el proceso de planificar, organizar, dirigir y controlar esos recursos.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-12",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "¿Cuáles son las ideas centrales de la escuela clásica de la administración?",
+      "options": [
+        "Buscar la eficiencia mediante la estructura, la división del trabajo, la autoridad, la coordinación y los principios administrativos",
+        "Priorizar exclusivamente las emociones y las relaciones informales",
+        "Eliminar la jerarquía y la especialización",
+        "Aplicar únicamente incentivos monetarios individuales"
+      ],
+      "correctIndex": 0,
+      "explanation": "La escuela clásica busca la eficiencia a través de la estructura, la división del trabajo, la autoridad, la coordinación y los principios administrativos.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-13",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "¿Qué importancia concedió la escuela de relaciones humanas a los grupos de trabajo?",
+      "options": [
+        "Destacó que los grupos, las relaciones sociales, la motivación y los factores humanos influyen en el comportamiento y el rendimiento",
+        "Consideró que los grupos solo sirven para repartir tareas sin influir en el rendimiento",
+        "Defendió que solo importan los incentivos económicos individuales",
+        "Negó la existencia de motivación en el trabajo"
+      ],
+      "correctIndex": 0,
+      "explanation": "La escuela de relaciones humanas puso el foco en los grupos, las relaciones sociales, la motivación y los factores humanos como determinantes del comportamiento y del rendimiento.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-14",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "¿Qué caracteriza al modelo burocrático de Weber?",
+      "options": [
+        "Normas y reglamentos formales, división del trabajo, jerarquía, procedimientos estandarizados y selección por mérito y competencia",
+        "Ausencia de normas y de procedimientos escritos",
+        "Autoridad basada únicamente en el carisma personal",
+        "Eliminación de la especialización y de la jerarquía"
+      ],
+      "correctIndex": 0,
+      "explanation": "El modelo burocrático se basa en normas formales, división del trabajo, jerarquía, procedimientos estandarizados y selección por mérito y competencia.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-15",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "¿Qué estudia el enfoque de sistemas aplicado a la empresa?",
+      "options": [
+        "La organización como un sistema de elementos o subsistemas interrelacionados y abierto al entorno",
+        "Solo las máquinas que intervienen en la producción",
+        "Únicamente los mercados financieros externos",
+        "La empresa como un elemento aislado del entorno"
+      ],
+      "correctIndex": 0,
+      "explanation": "El enfoque de sistemas analiza la organización como un sistema formado por elementos o subsistemas interrelacionados y abierto al entorno.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-16",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "¿Qué plantea el enfoque contingente sobre la forma de administrar?",
+      "options": [
+        "Que no existe una única solución administrativa válida: la forma adecuada depende de las circunstancias y del entorno",
+        "Que existe una única forma óptima de administrar en cualquier situación",
+        "Que la estructura nunca debe cambiar",
+        "Que el entorno no influye en la administración"
+      ],
+      "correctIndex": 0,
+      "explanation": "El enfoque contingente sostiene que la administración adecuada depende de las circunstancias y del entorno; no hay una única forma óptima.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+
+    {
+      "id": "eae-corto-17",
+      "tema": "Tema 3: El sistema de producción",
+      "question": "¿Qué es el subsistema de producción y cuáles son sus elementos básicos?",
+      "options": [
+        "El conjunto de actividades que transforma factores productivos en bienes o servicios; incluye entradas, proceso de transformación, salidas y retroalimentación",
+        "El departamento que solo compra materias primas",
+        "El conjunto de acciones comerciales para vender el producto",
+        "La función financiera que obtiene recursos para la empresa"
+      ],
+      "correctIndex": 0,
+      "explanation": "El subsistema de producción transforma factores productivos en bienes o servicios e incluye entradas, proceso de transformación, salidas y retroalimentación.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-18",
+      "tema": "Tema 3: El sistema de producción",
+      "question": "¿Qué diferencia existe entre inputs y outputs?",
+      "options": [
+        "Los inputs son los recursos que entran en el proceso y los outputs los bienes o servicios que resultan",
+        "Los inputs son los productos terminados y los outputs las materias primas",
+        "Los inputs son los beneficios y los outputs los costes",
+        "Los inputs son los clientes y los outputs los proveedores"
+      ],
+      "correctIndex": 0,
+      "explanation": "Los inputs son los recursos o factores que entran en el proceso productivo; los outputs son los bienes o servicios que se obtienen.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-19",
+      "tema": "Tema 3: El sistema de producción",
+      "question": "¿Qué expresa la productividad y cómo se relaciona con la eficiencia técnica?",
+      "options": [
+        "La relación entre la producción obtenida y los factores utilizados; se vincula a la eficiencia técnica",
+        "La relación entre los beneficios y el capital; se vincula a la rentabilidad",
+        "El valor monetario de las ventas y los costes",
+        "La diferencia entre ingresos y gastos del periodo"
+      ],
+      "correctIndex": 0,
+      "explanation": "La productividad mide la producción obtenida por unidad de factor utilizado y se asocia a la eficiencia técnica.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-20",
+      "tema": "Tema 3: El sistema de producción",
+      "question": "¿Qué diferencia hay entre eficiencia técnica y eficiencia económica?",
+      "options": [
+        "La técnica compara cantidades físicas de outputs e inputs; la económica compara sus valores monetarios",
+        "La técnica compara valores monetarios y la económica cantidades físicas",
+        "Ambas comparan exclusivamente el tiempo de trabajo",
+        "La eficiencia económica solo considera la calidad del producto"
+      ],
+      "correctIndex": 0,
+      "explanation": "La eficiencia técnica relaciona cantidades físicas de producción y factores; la económica compara los valores monetarios de salidas y entradas.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-21",
+      "tema": "Tema 3: El sistema de producción",
+      "question": "¿Cuáles son los principales objetivos del subsistema de producción?",
+      "options": [
+        "Productividad, calidad, confiabilidad y flexibilidad",
+        "Solo la reducción de salarios",
+        "Únicamente el aumento del almacén",
+        "Maximizar la publicidad y las ventas"
+      ],
+      "correctIndex": 0,
+      "explanation": "Entre los objetivos del subsistema de producción figuran la productividad, la calidad, la confiabilidad y la flexibilidad.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-22",
+      "tema": "Tema 3: El sistema de producción",
+      "question": "¿En qué se diferencian la producción continua y la intermitente?",
+      "options": [
+        "La continua mantiene un flujo productivo sostenido; la intermitente se organiza por lotes o con interrupciones según la demanda",
+        "La continua produce solo por pedido y la intermitente sin parar",
+        "La continua se usa solo en talleres artesanales",
+        "No existe diferencia entre ambas"
+      ],
+      "correctIndex": 0,
+      "explanation": "La producción continua mantiene un flujo sostenido; la intermitente se organiza por lotes o con interrupciones adaptándose a las necesidades o a la demanda.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-23",
+      "tema": "Tema 3: El sistema de producción",
+      "question": "¿Cuál es la diferencia entre producción simple y producción múltiple?",
+      "options": [
+        "La simple obtiene un único producto y la múltiple obtiene varios productos",
+        "La simple obtiene varios productos y la múltiple uno solo",
+        "La simple usa máquinas y la múltiple solo trabajo manual",
+        "La simple es continua y la múltiple siempre intermitente"
+      ],
+      "correctIndex": 0,
+      "explanation": "La producción simple obtiene un único producto; la múltiple obtiene varios productos, ya sean conjuntos o alternativos.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-24",
+      "tema": "Tema 3: El sistema de producción",
+      "question": "¿Qué distingue la producción por talleres, en cadena y en posición fija?",
+      "options": [
+        "En talleres se agrupan recursos por función; en cadena las operaciones siguen una secuencia; en posición fija el producto permanece y se desplazan recursos y trabajadores",
+        "En talleres el producto se mueve y en cadena permanece fijo",
+        "En posición fija los trabajadores nunca se desplazan",
+        "En cadena cada operario fabrica el producto completo"
+      ],
+      "correctIndex": 0,
+      "explanation": "En talleres los recursos se agrupan por función; en cadena las operaciones siguen una secuencia; en posición fija el producto no se mueve y son los recursos y trabajadores los que se desplazan.",
+      "difficulty": "dificil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+
+    {
+      "id": "eae-corto-25",
+      "tema": "Tema 4: El coste y la dimensión empresarial",
+      "question": "¿Qué es un coste para la empresa?",
+      "options": [
+        "El valor de los recursos consumidos para producir bienes o prestar servicios",
+        "El dinero que entra por las ventas",
+        "El beneficio obtenido en el ejercicio",
+        "El capital aportado por los socios"
+      ],
+      "correctIndex": 0,
+      "explanation": "El coste es el valor de los recursos consumidos en la producción de bienes o en la prestación de servicios.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-26",
+      "tema": "Tema 4: El coste y la dimensión empresarial",
+      "question": "¿Qué diferencia existe entre costes fijos y costes variables?",
+      "options": [
+        "Los fijos no varían con el volumen de actividad dentro de un intervalo; los variables cambian con el nivel de producción",
+        "Los fijos cambian con la producción y los variables no",
+        "Los fijos son siempre directos y los variables siempre indirectos",
+        "Los variables no se contabilizan"
+      ],
+      "correctIndex": 0,
+      "explanation": "Los costes fijos se mantienen dentro de un intervalo de actividad; los variables varían con el nivel de producción.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-27",
+      "tema": "Tema 4: El coste y la dimensión empresarial",
+      "question": "¿Qué diferencia existe entre costes directos e indirectos?",
+      "options": [
+        "Los directos se asignan claramente a un producto y los indirectos requieren criterios de reparto",
+        "Los directos requieren criterios de reparto y los indirectos se asignan directamente",
+        "Los directos son siempre fijos y los indirectos siempre variables",
+        "Los indirectos no forman parte del coste total"
+      ],
+      "correctIndex": 0,
+      "explanation": "Los costes directos pueden asignarse de forma clara a un producto o servicio; los indirectos necesitan criterios de reparto entre productos.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-28",
+      "tema": "Tema 4: El coste y la dimensión empresarial",
+      "question": "¿Qué se entiende por dimensión o tamaño de la empresa?",
+      "options": [
+        "La capacidad productiva o escala de actividad que la empresa decide instalar o mantener",
+        "El número de socios que forman la sociedad",
+        "El beneficio anual obtenido",
+        "La antigüedad de la empresa en el mercado"
+      ],
+      "correctIndex": 0,
+      "explanation": "La dimensión o tamaño de la empresa es la capacidad productiva o escala de actividad que decide instalar o mantener.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-29",
+      "tema": "Tema 4: El coste y la dimensión empresarial",
+      "question": "¿Qué es el umbral de rentabilidad o punto crítico?",
+      "options": [
+        "El nivel de actividad en el que los ingresos totales igualan a los costes totales",
+        "El nivel de producción en el que el beneficio es máximo",
+        "El punto en el que los costes variables son cero",
+        "El momento en el que la empresa deja de producir"
+      ],
+      "correctIndex": 0,
+      "explanation": "El umbral de rentabilidad es el nivel de actividad en el que los ingresos totales igualan a los costes totales.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-30",
+      "tema": "Tema 4: El coste y la dimensión empresarial",
+      "question": "¿Qué representa el punto muerto en términos de ingresos, costes y resultado?",
+      "options": [
+        "El resultado es cero: no hay ni beneficio ni pérdida",
+        "El beneficio es máximo",
+        "Los ingresos son nulos",
+        "Los costes fijos se anulan"
+      ],
+      "correctIndex": 0,
+      "explanation": "En el punto muerto los ingresos igualan a los costes totales, por lo que el resultado es cero: ni beneficio ni pérdida.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+
+    {
+      "id": "eae-corto-31",
+      "tema": "Tema 5: Otras variables del subsistema de producción",
+      "question": "¿Qué se entiende por gestión económica de stocks?",
+      "options": [
+        "Planificar y controlar las existencias para asegurar disponibilidad y evitar costes excesivos",
+        "Acumular el máximo de existencias posible",
+        "Eliminar por completo los inventarios",
+        "Comprar siempre al proveedor más barato sin planificación"
+      ],
+      "correctIndex": 0,
+      "explanation": "La gestión de stocks planifica y controla las existencias para garantizar su disponibilidad evitando costes excesivos.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-32",
+      "tema": "Tema 5: Otras variables del subsistema de producción",
+      "question": "¿Qué costes se relacionan con la gestión de inventarios?",
+      "options": [
+        "Costes de adquisición o aprovisionamiento, de emisión de pedidos y de almacenamiento o posesión",
+        "Solo los costes de publicidad",
+        "Únicamente los salarios de los directivos",
+        "Los costes de financiación ajena exclusivamente"
+      ],
+      "correctIndex": 0,
+      "explanation": "Los principales costes asociados a los inventarios son los de adquisición o aprovisionamiento, los de emisión de pedidos y los de almacenamiento o posesión.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-33",
+      "tema": "Tema 5: Otras variables del subsistema de producción",
+      "question": "¿Qué factores pueden motivar una decisión de localización empresarial?",
+      "options": [
+        "La capacidad productiva, los costes y la disponibilidad de inputs, la cercanía a la demanda, las infraestructuras y los cambios de mercado",
+        "Solo el precio del alquiler del local",
+        "Únicamente la fiscalidad del país",
+        "Exclusivamente las preferencias personales del directivo"
+      ],
+      "correctIndex": 0,
+      "explanation": "La localización depende de factores como la capacidad productiva, los costes y la disponibilidad de inputs, la cercanía a la demanda, las infraestructuras y los cambios de mercado.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-34",
+      "tema": "Tema 5: Otras variables del subsistema de producción",
+      "question": "¿Qué es la distribución en planta y qué pretende conseguir?",
+      "options": [
+        "La ordenación física de máquinas, puestos, departamentos y flujos para facilitar el proceso y aprovechar recursos y espacio",
+        "La elección de los accionistas de la empresa",
+        "La política de precios y promoción",
+        "La selección de proveedores financieros"
+      ],
+      "correctIndex": 0,
+      "explanation": "La distribución en planta ordena físicamente máquinas, puestos, departamentos y flujos para facilitar el proceso productivo y aprovechar recursos y espacio.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-35",
+      "tema": "Tema 5: Otras variables del subsistema de producción",
+      "question": "¿En qué consiste la filosofía Just in Time (JIT)?",
+      "options": [
+        "Producir y suministrar lo necesario, en la cantidad y el momento necesarios, reduciendo inventarios y desperdicios",
+        "Acumular grandes inventarios para evitar faltas",
+        "Fabricar sin ninguna planificación",
+        "Aumentar los tiempos de espera entre etapas"
+      ],
+      "correctIndex": 0,
+      "explanation": "El JIT busca producir y suministrar lo necesario, en la cantidad y el momento precisos, reduciendo inventarios y desperdicios.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-36",
+      "tema": "Tema 5: Otras variables del subsistema de producción",
+      "question": "¿Qué diferencia existe entre un sistema de producción pull y uno push?",
+      "options": [
+        "En el pull la demanda real tira de la producción; en el push la producción se programa por previsiones y empuja hacia etapas posteriores",
+        "En el pull la producción se programa por previsiones y en el push la demanda tira de ella",
+        "Ambos funcionan exactamente igual",
+        "El pull solo se usa en producción continua y el push en talleres"
+      ],
+      "correctIndex": 0,
+      "explanation": "En el sistema pull la demanda real activa la producción; en el push la producción se programa según previsiones y se empuja hacia las etapas siguientes.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+
+    {
+      "id": "eae-corto-37",
+      "tema": "Tema 6: Subsistema de financiación-inversión",
+      "question": "¿Cuáles son los objetivos financieros básicos de la empresa?",
+      "options": [
+        "Alcanzar rentabilidad y equilibrio económico-financiero manteniendo recursos y fuentes de financiación adecuados",
+        "Maximizar el número de empleados",
+        "Reducir a cero la inversión",
+        "Aumentar siempre el endeudamiento a corto plazo"
+      ],
+      "correctIndex": 0,
+      "explanation": "Los objetivos financieros básicos son alcanzar rentabilidad y equilibrio económico-financiero, manteniendo una estructura adecuada de recursos y fuentes de financiación.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-38",
+      "tema": "Tema 6: Subsistema de financiación-inversión",
+      "question": "¿Qué se entiende por inversión desde el punto de vista empresarial?",
+      "options": [
+        "El gasto que se consume en más de un periodo económico",
+        "Cualquier gasto corriente del día a día",
+        "El dinero que se reparte como dividendos",
+        "La deuda contraída con los proveedores"
+      ],
+      "correctIndex": 0,
+      "explanation": "Desde el punto de vista empresarial, la inversión es el gasto que se consume en más de un periodo económico.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-39",
+      "tema": "Tema 6: Subsistema de financiación-inversión",
+      "question": "¿Qué diferencia existe entre financiación propia y financiación ajena?",
+      "options": [
+        "La propia procede de los propietarios y de recursos internos; la ajena procede de terceros y supone obligaciones de devolución o pago",
+        "La propia procede de terceros y la ajena de los propietarios",
+        "La propia genera obligaciones de devolución y la ajena no",
+        "Ambas proceden exclusivamente de préstamos bancarios"
+      ],
+      "correctIndex": 0,
+      "explanation": "La financiación propia procede de los propietarios y de los recursos generados internamente; la ajena procede de terceros y genera obligaciones de devolución o pago.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-40",
+      "tema": "Tema 6: Subsistema de financiación-inversión",
+      "question": "¿Qué es la autofinanciación?",
+      "options": [
+        "La financiación generada dentro de la propia empresa, por ejemplo mediante beneficios retenidos",
+        "La financiación obtenida mediante préstamos bancarios",
+        "La emisión de nuevas acciones en el mercado",
+        "El pago de dividendos a los accionistas"
+      ],
+      "correctIndex": 0,
+      "explanation": "La autofinanciación es la financiación generada internamente por la empresa, como los beneficios retenidos y otras partidas internas.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-41",
+      "tema": "Tema 6: Subsistema de financiación-inversión",
+      "question": "¿En qué consiste el leasing?",
+      "options": [
+        "En el arrendamiento de un bien con las condiciones y la opción de compra pactadas",
+        "En la contratación de trabajadores temporales",
+        "En la segmentación del mercado por edades",
+        "En la ordenación física de la planta productiva"
+      ],
+      "correctIndex": 0,
+      "explanation": "El leasing es una fórmula de financiación mediante el arrendamiento de un bien, con condiciones y opción de compra pactadas.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-42",
+      "tema": "Tema 6: Subsistema de financiación-inversión",
+      "question": "¿Por qué debe existir una relación adecuada entre los activos y sus fuentes de financiación?",
+      "options": [
+        "Porque la duración y liquidez de los activos deben ser coherentes con el vencimiento y la estabilidad de los recursos que los financian",
+        "Porque todos los activos deben financiarse con deuda a corto plazo",
+        "Porque la financiación propia siempre es más caro que la ajena",
+        "Porque el activo y el pasivo deben tener siempre el mismo importe"
+      ],
+      "correctIndex": 0,
+      "explanation": "La coherencia financiera exige que la duración y liquidez de los activos encajen con el vencimiento y la estabilidad de las fuentes que los financian.",
+      "difficulty": "dificil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+
+    {
+      "id": "eae-corto-43",
+      "tema": "Tema 7: La actividad comercial y el marketing",
+      "question": "¿Qué es la segmentación de mercados y para qué sirve?",
+      "options": [
+        "Dividir el mercado en grupos de consumidores con características o necesidades semejantes para adaptar la oferta",
+        "Aumentar el precio de todos los productos por igual",
+        "Eliminar las diferencias entre consumidores",
+        "Reducir el mercado a un único cliente"
+      ],
+      "correctIndex": 0,
+      "explanation": "La segmentación divide el mercado en grupos de consumidores con características o necesidades similares para adaptar mejor la oferta.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-44",
+      "tema": "Tema 7: La actividad comercial y el marketing",
+      "question": "¿Cuáles son cuatro criterios de segmentación de mercados?",
+      "options": [
+        "Demográfica, geográfica, sociológica y psicográfica",
+        "Producto, precio, promoción y distribución",
+        "Fija, variable, directa e indirecta",
+        "Certeza, riesgo, incertidumbre y juego"
+      ],
+      "correctIndex": 0,
+      "explanation": "Los criterios de segmentación son demográfico, geográfico, sociológico y psicográfico.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-45",
+      "tema": "Tema 7: La actividad comercial y el marketing",
+      "question": "¿Qué diferencia existe entre diferenciación y posicionamiento de un producto?",
+      "options": [
+        "Diferenciar es dotar al producto de características distintivas; posicionar es lograr una determinada percepción en la mente del consumidor",
+        "Diferenciar es fijar el precio y posicionar es distribuirlo",
+        "Diferenciar es segmentar el mercado y posicionar es producirlo",
+        "Ambos términos significan exactamente lo mismo"
+      ],
+      "correctIndex": 0,
+      "explanation": "La diferenciación dota al producto de características distintivas; el posicionamiento busca una percepción concreta del producto en la mente del consumidor.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-46",
+      "tema": "Tema 7: La actividad comercial y el marketing",
+      "question": "¿Cuáles son las fases del ciclo de vida del producto?",
+      "options": [
+        "Introducción, crecimiento, madurez y declive",
+        "Diseño, compra, venta y liquidación",
+        "Producción, financiación, auditoría y cierre",
+        "Segmentación, costes, stocks y precios"
+      ],
+      "correctIndex": 0,
+      "explanation": "El ciclo de vida del producto comprende introducción o lanzamiento, crecimiento, madurez y declive.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-47",
+      "tema": "Tema 7: La actividad comercial y el marketing",
+      "question": "¿Cuáles son las etapas habituales del proceso de creación de nuevos productos?",
+      "options": [
+        "Búsqueda de ideas, selección, análisis de viabilidad, desarrollo, prueba y comercialización",
+        "Compra, almacenamiento, venta y cobro",
+        "Segmentación, posicionamiento, precio y distribución",
+        "Planificación, organización, dirección y control"
+      ],
+      "correctIndex": 0,
+      "explanation": "El proceso de creación de nuevos productos incluye búsqueda de ideas, selección, análisis de viabilidad, desarrollo, prueba y comercialización.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-48",
+      "tema": "Tema 7: La actividad comercial y el marketing",
+      "question": "¿Qué variables forman parte del marketing mix?",
+      "options": [
+        "Producto, precio, promoción y distribución",
+        "Dirección, coordinación, control y riesgo",
+        "Recursos, capacidades, fortalezas y debilidades",
+        "Certeza, riesgo, incertidumbre y decisión"
+      ],
+      "correctIndex": 0,
+      "explanation": "El marketing mix clásico lo forman las cuatro P: producto, precio, promoción y distribución (place).",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-49",
+      "tema": "Tema 7: La actividad comercial y el marketing",
+      "question": "¿Qué diferencia existe entre SEO y SEA?",
+      "options": [
+        "El SEO mejora la visibilidad orgánica en buscadores; el SEA utiliza publicidad pagada en buscadores",
+        "El SEO es publicidad pagada y el SEA visibilidad orgánica",
+        "Ambos son técnicas de distribución en planta",
+        "El SEO solo se aplica a redes sociales y el SEA a la televisión"
+      ],
+      "correctIndex": 0,
+      "explanation": "El SEO optimiza la visibilidad orgánica en buscadores; el SEA se basa en publicidad pagada en buscadores.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+
+    {
+      "id": "eae-corto-50",
+      "tema": "Tema 8: Estrategia y planificación estratégica",
+      "question": "¿Qué es un objetivo empresarial y qué características debe tener?",
+      "options": [
+        "Un resultado concreto que la empresa pretende alcanzar; debe orientar la actividad y servir para evaluar resultados",
+        "Una idea general sin posibilidad de evaluación",
+        "El beneficio contable del último ejercicio",
+        "La Misión de la competencia"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un objetivo empresarial es un resultado concreto que se pretende alcanzar; debe orientar la actividad y permitir evaluar los resultados.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-51",
+      "tema": "Tema 8: Estrategia y planificación estratégica",
+      "question": "¿Qué se entiende por estrategia empresarial?",
+      "options": [
+        "El conjunto de decisiones y acciones de largo alcance que orientan a la empresa para alcanzar sus objetivos y adaptarse al entorno",
+        "Las decisiones rutinarias del día a día",
+        "El plan de vacaciones de los empleados",
+        "El listado de proveedores habituales"
+      ],
+      "correctIndex": 0,
+      "explanation": "La estrategia empresarial es el conjunto de decisiones y acciones de largo alcance que orientan a la empresa hacia sus objetivos y su adaptación al entorno.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-52",
+      "tema": "Tema 8: Estrategia y planificación estratégica",
+      "question": "¿Qué finalidad tiene la planificación estratégica?",
+      "options": [
+        "Establecer objetivos y definir las acciones y recursos necesarios para orientar el futuro de la organización",
+        "Resolver solo las tareas rutinarias del día a día",
+        "Fijar únicamente los salarios de los empleados",
+        "Eliminar el análisis del entorno"
+      ],
+      "correctIndex": 0,
+      "explanation": "La planificación estratégica establece objetivos y define las acciones y recursos necesarios para orientar el futuro de la organización.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-53",
+      "tema": "Tema 8: Estrategia y planificación estratégica",
+      "question": "¿Qué es el análisis estratégico interno?",
+      "options": [
+        "El examen de los recursos y capacidades propios para identificar fortalezas y debilidades",
+        "El estudio exclusivo de los competidores",
+        "El análisis de la inflación y los tipos de interés",
+        "El estudio únicamente de los clientes"
+      ],
+      "correctIndex": 0,
+      "explanation": "El análisis interno examina los recursos y capacidades de la empresa para identificar sus fortalezas y debilidades.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-54",
+      "tema": "Tema 8: Estrategia y planificación estratégica",
+      "question": "¿Qué diferencia existe entre recursos y capacidades?",
+      "options": [
+        "Los recursos son los activos disponibles; las capacidades son la habilidad para combinarlos y utilizarlos eficazmente",
+        "Los recursos son las habilidades y las capacidades los activos",
+        "Ambos son sinónimos en el análisis estratégico",
+        "Los recursos son siempre financieros y las capacidades siempre humanas"
+      ],
+      "correctIndex": 0,
+      "explanation": "Los recursos son los activos disponibles; las capacidades son la habilidad de la empresa para combinarlos y utilizarlos eficazmente.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-55",
+      "tema": "Tema 8: Estrategia y planificación estratégica",
+      "question": "¿En qué consisten las estrategias genéricas de liderazgo en costes y diferenciación?",
+      "options": [
+        "El liderazgo en costes busca operar con costes inferiores; la diferenciación busca que el cliente perciba la oferta como singular",
+        "El liderazgo en costes busca diferenciarse y la diferenciación reducir costes",
+        "Ambas estrategias renuncian a la ventaja competitiva",
+        "El liderazgo en costes solo se aplica a productos de lujo"
+      ],
+      "correctIndex": 0,
+      "explanation": "El liderazgo en costes persigue operar con costes inferiores a los competidores; la diferenciación busca que el cliente perciba la oferta como singular o distinta.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+
+    {
+      "id": "eae-corto-56",
+      "tema": "Tema 9: Las decisiones empresariales",
+      "question": "¿Qué es una decisión empresarial?",
+      "options": [
+        "La elección de una alternativa entre varias para resolver un problema o aprovechar una oportunidad",
+        "Aceptar siempre la primera opción disponible",
+        "Evitar establecer objetivos",
+        "Delegar toda la responsabilidad en el mercado"
+      ],
+      "correctIndex": 0,
+      "explanation": "Una decisión empresarial supone elegir una alternativa entre varias para resolver un problema o aprovechar una oportunidad.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-57",
+      "tema": "Tema 9: Las decisiones empresariales",
+      "question": "¿Cuáles son las etapas generales del proceso de decisión?",
+      "options": [
+        "Identificar el problema, establecer objetivos y criterios, generar alternativas, evaluarlas, elegir, implantar y controlar",
+        "Comprar, vender, cobrar y pagar",
+        "Planificar, producir, almacenar y distribuir",
+        "Segmentar, posicionar, fijar el precio y promocionar"
+      ],
+      "correctIndex": 0,
+      "explanation": "El proceso de decisión incluye identificar el problema, fijar objetivos y criterios, generar alternativas, evaluarlas, elegir, implantar la decisión y controlar los resultados.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-58",
+      "tema": "Tema 9: Las decisiones empresariales",
+      "question": "¿Qué diferencia existe entre decisiones programadas y no programadas?",
+      "options": [
+        "Las programadas son rutinarias y repetitivas; las no programadas afrontan situaciones nuevas o poco estructuradas",
+        "Las programadas son nuevas y las no programadas repetitivas",
+        "Las programadas solo las toma la dirección y las no programadas los operarios",
+        "No existe diferencia entre ambas"
+      ],
+      "correctIndex": 0,
+      "explanation": "Las decisiones programadas son rutinarias y repetitivas; las no programadas abordan situaciones nuevas o poco estructuradas.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-59",
+      "tema": "Tema 9: Las decisiones empresariales",
+      "question": "¿Qué significa racionalidad limitada?",
+      "options": [
+        "Que quien decide tiene límites de información, tiempo y capacidad de cálculo, por lo que no siempre alcanza una solución óptima",
+        "Que se dispone de información y capacidad ilimitadas",
+        "Que todas las decisiones son perfectas",
+        "Que no se pueden comparar alternativas"
+      ],
+      "correctIndex": 0,
+      "explanation": "La racionalidad limitada reconoce que el decisor tiene límites de información, tiempo y capacidad de cálculo, por lo que no siempre logra la solución óptima.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-60",
+      "tema": "Tema 9: Las decisiones empresariales",
+      "question": "¿Qué diferencia existe entre decidir en condiciones de certeza, riesgo e incertidumbre?",
+      "options": [
+        "En certeza se conocen los resultados; en riesgo se conocen las probabilidades; en incertidumbre no se conocen suficientemente los resultados ni sus probabilidades",
+        "En certeza no se conoce nada y en incertidumbre todo",
+        "En riesgo no existen alternativas",
+        "En certeza solo se conocen probabilidades"
+      ],
+      "correctIndex": 0,
+      "explanation": "En certeza se conocen los resultados de las alternativas; en riesgo se conocen sus probabilidades; en incertidumbre no se conocen suficientemente ni los resultados ni las probabilidades.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-61",
+      "tema": "Tema 9: Las decisiones empresariales",
+      "question": "¿Qué estudia la teoría de juegos?",
+      "options": [
+        "Decisiones estratégicas en situaciones de interdependencia, donde el resultado de cada participante depende también de las decisiones de los demás",
+        "Únicamente los juegos de azar",
+        "La gestión de inventarios",
+        "La contabilidad de costes"
+      ],
+      "correctIndex": 0,
+      "explanation": "La teoría de juegos analiza decisiones estratégicas en situaciones de interdependencia: el resultado de cada participante depende también de lo que decidan los demás.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "eae-corto-62",
+      "tema": "Tema 9: Las decisiones empresariales",
+      "question": "¿En qué consiste el dilema del prisionero?",
+      "options": [
+        "En que decisiones individuales racionales pueden conducir a un resultado conjunto peor que la cooperación mutua",
+        "En que la cooperación está siempre garantizada",
+        "En que no existen incentivos para decidir",
+        "En que el resultado es siempre óptimo para ambos"
+      ],
+      "correctIndex": 0,
+      "explanation": "En el dilema del prisionero, dos personas que actúan racionalmente según su interés individual pueden acabar en un resultado peor para ambas que si hubieran cooperado.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    }
+  ]
+}
