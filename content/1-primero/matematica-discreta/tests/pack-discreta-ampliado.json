@@ -1,0 +1,194 @@
+{
+  "tema": "Matemática Discreta · Repaso ampliado",
+  "type": "test",
+  "source": "teoria",
+  "questions": [
+    {
+      "id": "md-t1-01",
+      "tema": "Tema 1: Lógica proposicional y de predicados",
+      "question": "Una proposición es una tautología cuando:",
+      "options": [
+        "Es verdadera para cualquier valor de verdad de sus variables",
+        "Es siempre falsa",
+        "Es verdadera solo a veces",
+        "No tiene variables"
+      ],
+      "correctIndex": 0,
+      "explanation": "Una tautología es verdadera en todos los casos (por ejemplo, p ∨ ¬p). Una contradicción es siempre falsa.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "md-t1-02",
+      "tema": "Tema 1: Lógica proposicional y de predicados",
+      "question": "La negación de $p \\land q$ es, por las leyes de De Morgan:",
+      "options": [
+        "$\\neg p \\lor \\neg q$",
+        "$\\neg p \\land \\neg q$",
+        "$p \\lor q$",
+        "$p \\land \\neg q$"
+      ],
+      "correctIndex": 0,
+      "explanation": "De Morgan: ¬(p ∧ q) = ¬p ∨ ¬q, y ¬(p ∨ q) = ¬p ∧ ¬q.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "md-t1-03",
+      "tema": "Tema 1: Lógica proposicional y de predicados",
+      "question": "La implicación $p \\to q$ es falsa únicamente cuando:",
+      "options": [
+        "$p$ es verdadera y $q$ es falsa",
+        "$p$ es falsa y $q$ es verdadera",
+        "ambas son verdaderas",
+        "ambas son falsas"
+      ],
+      "correctIndex": 0,
+      "explanation": "p → q solo es falsa si el antecedente p es verdadero y el consecuente q es falso. En los demás casos es verdadera.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "md-t2-04",
+      "tema": "Tema 2: Conjuntos, relaciones, funciones e inducción",
+      "question": "Una relación es de equivalencia si es:",
+      "options": [
+        "Reflexiva, simétrica y transitiva",
+        "Reflexiva y antisimétrica",
+        "Simétrica y antisimétrica",
+        "Solo transitiva"
+      ],
+      "correctIndex": 0,
+      "explanation": "Las relaciones de equivalencia cumplen reflexividad, simetría y transitividad; particionan el conjunto en clases de equivalencia.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "md-t2-05",
+      "tema": "Tema 2: Conjuntos, relaciones, funciones e inducción",
+      "question": "El principio de inducción matemática sirve para demostrar propiedades de:",
+      "options": [
+        "Los números naturales (y conjuntos bien ordenados)",
+        "Los números complejos",
+        "Las matrices invertibles",
+        "Los grafos no conexos"
+      ],
+      "correctIndex": 0,
+      "explanation": "Se prueba el caso base y el paso inductivo (si vale para n, vale para n+1), concluyendo que vale para todo n natural.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "md-t3-06",
+      "tema": "Tema 3: Divisibilidad y aritmética modular",
+      "question": "El algoritmo de Euclides se utiliza para calcular:",
+      "options": [
+        "El máximo común divisor de dos enteros",
+        "El mínimo común múltiplo directamente",
+        "Las raíces de un polinomio",
+        "Los valores propios"
+      ],
+      "correctIndex": 0,
+      "explanation": "Euclides obtiene el mcd mediante divisiones sucesivas: mcd(a,b) = mcd(b, a mod b). El mcm se obtiene como ab/mcd.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "md-t3-07",
+      "tema": "Tema 3: Divisibilidad y aritmética modular",
+      "question": "Decir que $a \\equiv b \\pmod{n}$ significa que:",
+      "options": [
+        "$n$ divide a $a - b$",
+        "$a$ divide a $n$",
+        "$a = b$",
+        "$n = a + b$"
+      ],
+      "correctIndex": 0,
+      "explanation": "a ≡ b (mod n) si y solo si n | (a − b), es decir, a y b dejan el mismo resto al dividir por n.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "md-t4-08",
+      "tema": "Tema 4: Combinatoria, recurrencias y teoría de grafos",
+      "question": "El número de permutaciones de n elementos distintos es:",
+      "options": ["$n!$", "$n^2$", "$2^n$", "$n(n-1)/2$"],
+      "correctIndex": 0,
+      "explanation": "Permutaciones = n! = n·(n−1)·…·1. El número de combinaciones de n en k es C(n,k) = n!/(k!(n−k)!).",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "md-t4-09",
+      "tema": "Tema 4: Combinatoria, recurrencias y teoría de grafos",
+      "question": "El número de combinaciones de n elementos tomados de k en k es:",
+      "options": [
+        "$\\dfrac{n!}{k!(n-k)!}$",
+        "$\\dfrac{n!}{(n-k)!}$",
+        "$n^k$",
+        "$\\dfrac{k!}{n!}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "C(n,k) = n!/(k!(n−k)!). No importa el orden; si importara sería P(n,k) = n!/(n−k)!.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "md-t4-10",
+      "tema": "Tema 4: Combinatoria, recurrencias y teoría de grafos",
+      "question": "En un grafo, la suma de los grados de todos los vértices es igual a:",
+      "options": [
+        "El doble del número de aristas",
+        "El número de vértices",
+        "El número de aristas",
+        "Siempre cero"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lema del apretón de manos: Σ grados = 2|E|, porque cada arista contribuye al grado de dos vértices.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "md-t4-11",
+      "tema": "Tema 4: Combinatoria, recurrencias y teoría de grafos",
+      "question": "Un grafo tiene un camino (o circuito) de Euler si:",
+      "options": [
+        "Es conexo y tiene a lo sumo dos vértices de grado impar (circuito: todos pares)",
+        "Tiene todos los vértices de grado par o impar indistintamente",
+        "Es un árbol",
+        "No tiene aristas"
+      ],
+      "correctIndex": 0,
+      "explanation": "Euler: recorrido que usa cada arista una vez. Existe camino euleriano si hay 0 o 2 vértices de grado impar; circuito si todos son pares.",
+      "difficulty": "dificil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "md-t4-12",
+      "tema": "Tema 4: Combinatoria, recurrencias y teoría de grafos",
+      "question": "Un árbol es un grafo:",
+      "options": [
+        "Conexo y sin ciclos",
+        "Con ciclos y desconexo",
+        "Completo",
+        "Con todos los vértices de grado par"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un árbol es conexo y acíclico. Con n vértices tiene exactamente n−1 aristas.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    }
+  ]
+}

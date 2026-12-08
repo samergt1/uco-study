@@ -1,0 +1,971 @@
+{
+  "tema": "Física · Electromagnetismo y circuitos (Temas 1-5)",
+  "type": "examen",
+  "source": "examen",
+  "questions": [
+    {
+      "id": "fis-t1-01",
+      "tema": "Tema 1: Campos vectoriales, flujo, rotacional y divergencia",
+      "question": "La divergencia de un campo vectorial en un punto indica:",
+      "options": [
+        "La tendencia del campo a rotar alrededor de ese punto",
+        "La existencia de fuentes (positiva) o sumideros (negativa) en ese punto",
+        "El valor absoluto del campo en ese punto",
+        "La dirección de máximo crecimiento de un potencial"
+      ],
+      "correctIndex": 1,
+      "explanation": "La divergencia mide el flujo neto por unidad de volumen: si es positiva hay una fuente, si es negativa un sumidero, y si es nula el campo es solenoidal.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t1-02",
+      "tema": "Tema 1: Campos vectoriales, flujo, rotacional y divergencia",
+      "question": "Si el rotacional de un campo vectorial es nulo en todos los puntos, el campo es:",
+      "options": [
+        "Solenoidal",
+        "Conservativo (irrotacional)",
+        "Divergente",
+        "No estacionario"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un rotacional nulo implica que el campo deriva de un potencial escalar y que la circulación cerrada es nula: es conservativo.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t1-03",
+      "tema": "Tema 1: Campos vectoriales, flujo, rotacional y divergencia",
+      "question": "El teorema de Gauss-Ostrogradski relaciona:",
+      "options": [
+        "La circulación de un campo con el flujo de su rotacional",
+        "El flujo de un campo a través de una superficie cerrada con la integral de su divergencia en el volumen",
+        "El gradiente de un potencial con su laplaciano",
+        "La divergencia con la circulación de un campo"
+      ],
+      "correctIndex": 1,
+      "explanation": "Gauss-Ostrogradski: ∮ A·dS = ∫ (∇·A) dV. Convierte una integral de superficie cerrada en una de volumen de la divergencia.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t1-04",
+      "tema": "Tema 1: Campos vectoriales, flujo, rotacional y divergencia",
+      "question": "Para el campo $\\vec{A} = xy\\,\\vec{i} + y^2\\,\\vec{j} - xz\\,\\vec{k}$, su divergencia vale:",
+      "options": [
+        "$3y - x$",
+        "$y - x$",
+        "$3y + x$",
+        "$2y - z$"
+      ],
+      "correctIndex": 0,
+      "explanation": "∇·A = ∂(xy)/∂x + ∂(y²)/∂y + ∂(-xz)/∂z = y + 2y - x = 3y - x. Al no ser nula, el campo no es solenoidal.",
+      "difficulty": "media",
+      "source": "examen",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t1-05",
+      "tema": "Tema 1: Campos vectoriales, flujo, rotacional y divergencia",
+      "question": "El rotacional del campo $\\vec{A} = xy\\,\\vec{i} + y^2\\,\\vec{j} - xz\\,\\vec{k}$ es:",
+      "options": [
+        "$z\\,\\vec{j} - x\\,\\vec{k}$",
+        "$\\vec{0}$",
+        "$-2x\\,\\vec{k}$",
+        "$x\\,\\vec{j} + z\\,\\vec{k}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "∇×A = (∂A_z/∂y − ∂A_y/∂z) i + (∂A_x/∂z − ∂A_z/∂x) j + (∂A_y/∂x − ∂A_x/∂y) k = z j − x k. No es nulo, luego no es conservativo.",
+      "difficulty": "dificil",
+      "source": "examen",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t1-06",
+      "tema": "Tema 1: Campos vectoriales, flujo, rotacional y divergencia",
+      "question": "Un campo con divergencia nula en todo punto se denomina:",
+      "options": [
+        "Irrotacional",
+        "Solenoidal",
+        "Conservativo",
+        "Gradiente"
+      ],
+      "correctIndex": 1,
+      "explanation": "Divergencia nula significa que no hay fuentes ni sumideros: las líneas de campo no nacen ni mueren, campo solenoidal.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t1-07",
+      "tema": "Tema 1: Campos vectoriales, flujo, rotacional y divergencia",
+      "question": "El teorema de Stokes relaciona:",
+      "options": [
+        "La circulación de un campo a lo largo de una curva cerrada con el flujo de su rotacional a través de una superficie apoyada en ella",
+        "El flujo cerrado con la divergencia",
+        "El gradiente con el potencial",
+        "La divergencia con el rotacional"
+      ],
+      "correctIndex": 0,
+      "explanation": "Stokes: ∮ A·dl = ∫∫ (∇×A)·dS. Es la versión 'de circulación' del teorema de Gauss para el rotacional.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t1-08",
+      "tema": "Tema 1: Campos vectoriales, flujo, rotacional y divergencia",
+      "question": "El gradiente de un potencial escalar apunta:",
+      "options": [
+        "En la dirección de máximo decrecimiento del potencial",
+        "En la dirección de máximo crecimiento del potencial",
+        "Siempre perpendicular al potencial",
+        "En la dirección de la divergencia"
+      ],
+      "correctIndex": 1,
+      "explanation": "El gradiente señala hacia donde el potencial crece más rápido. El campo eléctrico es E = −∇V, por eso apunta hacia potenciales decrecientes.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t1-09",
+      "tema": "Tema 1: Campos vectoriales, flujo, rotacional y divergencia",
+      "question": "La circulación de un campo conservativo a lo largo de cualquier camino cerrado es:",
+      "options": [
+        "Igual al flujo del campo",
+        "Cero",
+        "Máxima",
+        "Igual al potencial en el origen"
+      ],
+      "correctIndex": 1,
+      "explanation": "En un campo conservativo el trabajo (circulación) depende solo de los extremos; en un lazo cerrado los extremos coinciden y la circulación es nula.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t1-10",
+      "tema": "Tema 1: Campos vectoriales, flujo, rotacional y divergencia",
+      "question": "El flujo del campo $\\vec{A}$ a través de un cubo de lado $L$ (esquinas en el origen) con $\\nabla\\cdot\\vec{A} = 3y - x$ vale:",
+      "options": [
+        "$L^4$",
+        "$L^3$",
+        "$3L^2$",
+        "$0$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Φ = ∫∫∫(3y − x)dV = L³(3·L/2 − L/2) = L⁴. Con L = 2 m resulta Φ = 16.",
+      "difficulty": "dificil",
+      "source": "examen",
+      "year": "2025-2026"
+    },
+
+    {
+      "id": "fis-t2-01",
+      "tema": "Tema 2: Electrostática, Ley de Gauss, potencial y dipolos",
+      "question": "La Ley de Coulomb para dos cargas puntuales en el vacío se escribe:",
+      "options": [
+        "$F = k\\dfrac{q_1 q_2}{r}$",
+        "$F = k\\dfrac{q_1 q_2}{r^2}$",
+        "$F = k\\dfrac{q_1 + q_2}{r^2}$",
+        "$F = k\\,q_1 q_2\\,r^2$"
+      ],
+      "correctIndex": 1,
+      "explanation": "F = k q₁q₂/r², con k = 1/(4πε₀) ≈ 9·10⁹ N·m²/C². La fuerza decrece con el cuadrado de la distancia.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t2-02",
+      "tema": "Tema 2: Electrostática, Ley de Gauss, potencial y dipolos",
+      "question": "La unidad del campo eléctrico en el SI es:",
+      "options": [
+        "El voltio (V)",
+        "El culombio (C)",
+        "El newton por culombio (N/C)",
+        "El faradio (F)"
+      ],
+      "correctIndex": 2,
+      "explanation": "E = F/q se mide en N/C, equivalente a V/m. El potencial se mide en voltios y la carga en culombios.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t2-03",
+      "tema": "Tema 2: Electrostática, Ley de Gauss, potencial y dipolos",
+      "question": "El potencial eléctrico creado por una carga puntual q a distancia r es:",
+      "options": [
+        "$V = k\\dfrac{q}{r}$",
+        "$V = k\\dfrac{q}{r^2}$",
+        "$V = k\\,q\\,r$",
+        "$V = \\dfrac{q}{k\\,r}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "V = k q / r es un escalar. El campo es E = −dV/dr, radial. Superficie equipotencial para carga puntual: esferas centradas en la carga.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t2-04",
+      "tema": "Tema 2: Electrostática, Ley de Gauss, potencial y dipolos",
+      "question": "Las superficies equipotenciales son, en todo punto:",
+      "options": [
+        "Paralelas al campo eléctrico",
+        "Perpendiculares al campo eléctrico",
+        "Paralelas a la carga",
+        "Independientes del campo"
+      ],
+      "correctIndex": 1,
+      "explanation": "Al moverse por una equipotencial el trabajo es nulo, luego E·dl = 0: el campo es perpendicular a la superficie equipotencial.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t2-05",
+      "tema": "Tema 2: Electrostática, Ley de Gauss, potencial y dipolos",
+      "question": "Según la Ley de Gauss, el flujo del campo eléctrico a través de una superficie cerrada es:",
+      "options": [
+        "$Q_{\\text{encerrada}}/\\varepsilon_0$",
+        "$\\varepsilon_0 Q_{\\text{encerrada}}$",
+        "Siempre cero",
+        "$Q_{\\text{encerrada}}\\cdot\\varepsilon_0$"
+      ],
+      "correctIndex": 0,
+      "explanation": "∮E·dS = Q_enc/ε₀. Solo cuenta la carga encerrada, no la externa a la superficie gaussiana.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t2-06",
+      "tema": "Tema 2: Electrostática, Ley de Gauss, potencial y dipolos",
+      "question": "El campo eléctrico en el exterior de una esfera con carga Q uniforme, a distancia r > R, es:",
+      "options": [
+        "$E = kQ/r^2$",
+        "$E = kQr/R^3$",
+        "$E = 0$",
+        "$E = kQ/R^2$ constante"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fuera de una distribución esférica el campo es como si toda la carga estuviera en el centro: E = kQ/r². Dentro de una esfera conductora en equilibrio, E = 0.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t2-07",
+      "tema": "Tema 2: Electrostática, Ley de Gauss, potencial y dipolos",
+      "question": "El campo eléctrico en el interior de un conductor en equilibrio electrostático es:",
+      "options": [
+        "Igual al exterior",
+        "Nulo",
+        "Máximo en el centro",
+        "Proporcional a la carga total"
+      ],
+      "correctIndex": 1,
+      "explanation": "En equilibrio las cargas se distribuyen en la superficie y el campo interior es cero. Por eso una jaula de Faraday protege de campos externos.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t2-08",
+      "tema": "Tema 2: Electrostática, Ley de Gauss, potencial y dipolos",
+      "question": "El momento de fuerza sobre un dipolo $\\vec{p}$ en un campo uniforme $\\vec{E}$ es:",
+      "options": [
+        "$\\vec{\\tau} = \\vec{p}\\cdot\\vec{E}$",
+        "$\\vec{\\tau} = \\vec{p}\\times\\vec{E}$",
+        "$\\vec{\\tau} = \\vec{E}/\\vec{p}$",
+        "$\\vec{\\tau} = -\\vec{p}\\cdot\\vec{E}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "τ = p×E, con módulo pE·senθ. Es máximo cuando p es perpendicular a E (θ = 90°) y nulo cuando son paralelos.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t2-09",
+      "tema": "Tema 2: Electrostática, Ley de Gauss, potencial y dipolos",
+      "question": "La energía potencial de un dipolo en un campo eléctrico es:",
+      "options": [
+        "$U = +\\vec{p}\\cdot\\vec{E}$",
+        "$U = -\\vec{p}\\cdot\\vec{E}$",
+        "$U = |\\vec{p}\\times\\vec{E}|$",
+        "$U = pE\\,\\text{sen}\\,\\theta$"
+      ],
+      "correctIndex": 1,
+      "explanation": "U = −p·E = −pE·cosθ. Es mínima cuando p es paralelo a E (θ = 0, configuración estable) y máxima cuando es antiparalelo.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t2-10",
+      "tema": "Tema 2: Electrostática, Ley de Gauss, potencial y dipolos",
+      "question": "El trabajo realizado por el campo eléctrico al mover una carga entre dos puntos:",
+      "options": [
+        "Depende del camino seguido",
+        "Solo depende de los puntos inicial y final",
+        "Es siempre nulo",
+        "Depende solo del tiempo"
+      ],
+      "correctIndex": 1,
+      "explanation": "El campo electrostático es conservativo: W = q(V_A − V_B) y no depende del camino. Por eso existe un potencial escalar.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t2-11",
+      "tema": "Tema 2: Electrostática, Ley de Gauss, potencial y dipolos",
+      "question": "Dos cargas del mismo signo colocadas a cierta distancia:",
+      "options": [
+        "Se atraen",
+        "Se repelen",
+        "No interactúan",
+        "Giran indefinidamente"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cargas del mismo signo se repelen y de signo opuesto se atraen, según la Ley de Coulomb, a lo largo de la línea que las une.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t2-12",
+      "tema": "Tema 2: Electrostática, Ley de Gauss, potencial y dipolos",
+      "question": "El valor aproximado de la constante de Coulomb en el vacío es:",
+      "options": [
+        "$9\\cdot10^{9}\\ \\text{N·m}^2/\\text{C}^2$",
+        "$8{,}85\\cdot10^{-12}\\ \\text{N·m}^2/\\text{C}^2$",
+        "$6{,}67\\cdot10^{-11}\\ \\text{N·m}^2/\\text{kg}^2$",
+        "$1{,}6\\cdot10^{-19}\\ \\text{C}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "k = 1/(4πε₀) ≈ 9·10⁹ N·m²/C². El valor 8,85·10⁻¹² es ε₀ (permitividad del vacío) y 1,6·10⁻¹⁹ es la carga elemental.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t2-13",
+      "tema": "Tema 2: Electrostática, Ley de Gauss, potencial y dipolos",
+      "question": "En un condensador cilíndrico coaxial, el campo eléctrico entre los conductores varía con la distancia r como:",
+      "options": [
+        "Constante",
+        "Proporcional a r",
+        "Proporcional a 1/r",
+        "Proporcional a 1/r²"
+      ],
+      "correctIndex": 2,
+      "explanation": "Aplicando Gauss a un cilindro de radio r entre R₁ y R₂: E·2πrL = Q_enc/ε₀ ⇒ E ∝ 1/r.",
+      "difficulty": "dificil",
+      "source": "examen",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t2-14",
+      "tema": "Tema 2: Electrostática, Ley de Gauss, potencial y dipolos",
+      "question": "Para una esfera de radio R = 7 cm y densidad volumétrica ρ = 0,018 C/m³, la carga total aproximada es:",
+      "options": [
+        "$2{,}59\\cdot10^{-5}\\ \\text{C}$",
+        "$1{,}8\\cdot10^{-2}\\ \\text{C}$",
+        "$7\\cdot10^{-7}\\ \\text{C}$",
+        "$3{,}39\\cdot10^{7}\\ \\text{C}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Q = ρ·(4/3)πR³ = 0,018·(4/3)π·(0,07)³ ≈ 2,586·10⁻⁵ C.",
+      "difficulty": "dificil",
+      "source": "examen",
+      "year": "2025-2026"
+    },
+
+    {
+      "id": "fis-t3-01",
+      "tema": "Tema 3: Condensadores, capacidad y energía electrostática",
+      "question": "La capacidad de un condensador se define como:",
+      "options": [
+        "$C = Q\\cdot V$",
+        "$C = Q/V$",
+        "$C = V/Q$",
+        "$C = Q^2/V$"
+      ],
+      "correctIndex": 1,
+      "explanation": "C = Q/V. La capacidad se mide en faradios (F = C/V) y depende de la geometría y del dieléctrico, no de la carga.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t3-02",
+      "tema": "Tema 3: Condensadores, capacidad y energía electrostática",
+      "question": "Para dos condensadores en serie, la capacidad equivalente:",
+      "options": [
+        "Es la suma de las capacidades",
+        "Cumple $1/C_{eq} = 1/C_1 + 1/C_2$ y es menor que la menor",
+        "Es el producto de las capacidades",
+        "Es siempre nula"
+      ],
+      "correctIndex": 1,
+      "explanation": "En serie la inversa de la equivalente es la suma de inversas: C_eq = C₁C₂/(C₁+C₂). Siempre resulta menor que la capacidad más pequeña.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t3-03",
+      "tema": "Tema 3: Condensadores, capacidad y energía electrostática",
+      "question": "Para dos condensadores en paralelo, la capacidad equivalente es:",
+      "options": [
+        "El producto de las capacidades",
+        "La suma de las capacidades",
+        "La mitad de la mayor",
+        "La inversa de la suma de inversas"
+      ],
+      "correctIndex": 1,
+      "explanation": "En paralelo todos comparten la misma tensión, las cargas se suman y C_eq = C₁ + C₂.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t3-04",
+      "tema": "Tema 3: Condensadores, capacidad y energía electrostática",
+      "question": "La energía almacenada en un condensador cargado es:",
+      "options": [
+        "$U = \\tfrac12 C V^2$",
+        "$U = C V$",
+        "$U = \\tfrac12 C^2 V$",
+        "$U = Q V^2$"
+      ],
+      "correctIndex": 0,
+      "explanation": "U = ½CV² = Q²/(2C) = ½QV. La energía queda almacenada en el campo eléctrico entre las placas.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t3-05",
+      "tema": "Tema 3: Condensadores, capacidad y energía electrostática",
+      "question": "Al introducir un dieléctrico de constante relativa $\\varepsilon_r$ entre las placas de un condensador, su capacidad:",
+      "options": [
+        "Disminuye en un factor $\\varepsilon_r$",
+        "Se multiplica por $\\varepsilon_r$",
+        "No cambia",
+        "Se hace cero"
+      ],
+      "correctIndex": 1,
+      "explanation": "La capacidad pasa de C a C' = ε_r·C. El dieléctrico reduce el campo entre placas para la misma carga, aumentando la capacidad.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t3-06",
+      "tema": "Tema 3: Condensadores, capacidad y energía electrostática",
+      "question": "La capacidad de un condensador plano de superficie A y separación d es:",
+      "options": [
+        "$C = \\varepsilon_0 A / d$",
+        "$C = \\varepsilon_0 d / A$",
+        "$C = \\varepsilon_0 A d$",
+        "$C = A/(\\varepsilon_0 d)$"
+      ],
+      "correctIndex": 0,
+      "explanation": "C = ε₀A/d en el vacío; con dieléctrico C = ε₀ε_rA/d. Aumenta con la superficie y disminuye al separar las placas.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t3-07",
+      "tema": "Tema 3: Condensadores, capacidad y energía electrostática",
+      "question": "Dos condensadores en serie se cargan con la misma:",
+      "options": [
+        "Tensión",
+        "Carga",
+        "Energía",
+        "Potencia"
+      ],
+      "correctIndex": 1,
+      "explanation": "En serie circula la misma carga Q por ambos; la tensión total se reparte en proporción inversa a las capacidades.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t3-08",
+      "tema": "Tema 3: Condensadores, capacidad y energía electrostática",
+      "question": "Dos condensadores en paralelo comparten la misma:",
+      "options": [
+        "Carga",
+        "Tensión",
+        "Resistencia",
+        "Inductancia"
+      ],
+      "correctIndex": 1,
+      "explanation": "En paralelo ambos bornes están unidos, por lo que tienen la misma diferencia de potencial; las cargas se suman.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t3-09",
+      "tema": "Tema 3: Condensadores, capacidad y energía electrostática",
+      "question": "En el examen: un condensador de 40 μF en paralelo con una rama formada por tres condensadores de 30 μF en serie. La capacidad equivalente es:",
+      "options": [
+        "$10\\ \\mu\\text{F}$",
+        "$40\\ \\mu\\text{F}$",
+        "$50\\ \\mu\\text{F}$",
+        "$70\\ \\mu\\text{F}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tres de 30 μF en serie dan 30/3 = 10 μF. En paralelo con 40 μF: C_eq = 40 + 10 = 50 μF.",
+      "difficulty": "dificil",
+      "source": "examen",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t3-10",
+      "tema": "Tema 3: Condensadores, capacidad y energía electrostática",
+      "question": "Dos condensadores de 15 μF en paralelo equivalen a:",
+      "options": [
+        "$7{,}5\\ \\mu\\text{F}$",
+        "$30\\ \\mu\\text{F}$",
+        "$15\\ \\mu\\text{F}$",
+        "$225\\ \\mu\\text{F}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "En paralelo se suman: 15 + 15 = 30 μF.",
+      "difficulty": "facil",
+      "source": "examen",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t3-11",
+      "tema": "Tema 3: Condensadores, capacidad y energía electrostática",
+      "question": "La unidad de capacidad en el SI es:",
+      "options": [
+        "El ohmio (Ω)",
+        "El faradio (F)",
+        "El henrio (H)",
+        "El tesla (T)"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 F = 1 C/V. Los submúltiplos habituales son μF (10⁻⁶ F) y nF (10⁻⁹ F).",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t3-12",
+      "tema": "Tema 3: Condensadores, capacidad y energía electrostática",
+      "question": "Si se duplica la separación entre las placas de un condensador plano (sin cambiar nada más), su capacidad:",
+      "options": [
+        "Se duplica",
+        "Se reduce a la mitad",
+        "No cambia",
+        "Se multiplica por cuatro"
+      ],
+      "correctIndex": 1,
+      "explanation": "C = ε₀A/d: al duplicar d, la capacidad se reduce a la mitad.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+
+    {
+      "id": "fis-t4-01",
+      "tema": "Tema 4: Corriente continua, mallas, Thévenin/Norton y circuitos RC",
+      "question": "La Ley de Ohm relaciona tensión, intensidad y resistencia como:",
+      "options": [
+        "$V = I/R$",
+        "$V = I\\cdot R$",
+        "$I = V\\cdot R$",
+        "$R = V\\cdot I$"
+      ],
+      "correctIndex": 1,
+      "explanation": "V = IR. La resistencia se mide en ohmios (Ω). Es válida para resistencias óhmicas a temperatura constante.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t4-02",
+      "tema": "Tema 4: Corriente continua, mallas, Thévenin/Norton y circuitos RC",
+      "question": "La primera Ley de Kirchhoff (nudos) establece que:",
+      "options": [
+        "La suma de tensiones en una malla es cero",
+        "La suma de intensidades que entran en un nudo es igual a la que sale",
+        "La potencia es constante",
+        "La resistencia total es nula"
+      ],
+      "correctIndex": 1,
+      "explanation": "Conservación de la carga: ΣI_entran = ΣI_salen en un nudo. La segunda ley (mallas) dice que ΣV = 0 en un lazo cerrado.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t4-03",
+      "tema": "Tema 4: Corriente continua, mallas, Thévenin/Norton y circuitos RC",
+      "question": "La segunda Ley de Kirchhoff (mallas) establece que:",
+      "options": [
+        "La suma de fuerzas electromotrices y caídas de tensión en una malla cerrada es cero",
+        "La corriente se divide por igual",
+        "La tensión es siempre positiva",
+        "La resistencia es inversamente proporcional a la tensión"
+      ],
+      "correctIndex": 0,
+      "explanation": "Σε − ΣIR = 0 a lo largo de una malla: la energía por unidad de carga que aportan las fuentes se consume en las resistencias.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t4-04",
+      "tema": "Tema 4: Corriente continua, mallas, Thévenin/Norton y circuitos RC",
+      "question": "Dos resistencias en serie, la resistencia equivalente es:",
+      "options": [
+        "$R_1 R_2/(R_1+R_2)$",
+        "$R_1 + R_2$",
+        "$1/(R_1+R_2)$",
+        "$R_1 - R_2$"
+      ],
+      "correctIndex": 1,
+      "explanation": "En serie R_eq = R₁ + R₂. En paralelo R_eq = R₁R₂/(R₁+R₂).",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t4-05",
+      "tema": "Tema 4: Corriente continua, mallas, Thévenin/Norton y circuitos RC",
+      "question": "El teorema de Thévenin permite sustituir un circuito entre dos terminales por:",
+      "options": [
+        "Una fuente de tensión equivalente en serie con una resistencia equivalente",
+        "Una fuente de corriente en paralelo con una resistencia",
+        "Solo una resistencia",
+        "Un condensador equivalente"
+      ],
+      "correctIndex": 0,
+      "explanation": "El equivalente Thévenin es V_th (tensión en circuito abierto) en serie con R_th (resistencia vista desactivando fuentes).",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t4-06",
+      "tema": "Tema 4: Corriente continua, mallas, Thévenin/Norton y circuitos RC",
+      "question": "El equivalente Norton de un circuito es:",
+      "options": [
+        "Una fuente de corriente en paralelo con una resistencia",
+        "Una fuente de tensión en serie con una resistencia",
+        "Dos resistencias en serie",
+        "Un diodo y una resistencia"
+      ],
+      "correctIndex": 0,
+      "explanation": "Norton: fuente de corriente I_N (corriente de cortocircuito) en paralelo con R_N. Se relaciona con Thévenin: I_N = V_th/R_th y R_N = R_th.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t4-07",
+      "tema": "Tema 4: Corriente continua, mallas, Thévenin/Norton y circuitos RC",
+      "question": "La constante de tiempo de un circuito RC es:",
+      "options": [
+        "$\\tau = R/C$",
+        "$\\tau = R\\cdot C$",
+        "$\\tau = C/R$",
+        "$\\tau = 2RC$"
+      ],
+      "correctIndex": 1,
+      "explanation": "τ = RC (segundos). A t = τ el condensador ha alcanzado ~63 % de su carga máxima; a 5τ se considera cargado.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t4-08",
+      "tema": "Tema 4: Corriente continua, mallas, Thévenin/Norton y circuitos RC",
+      "question": "En la carga de un condensador por una batería, la carga evoluciona como:",
+      "options": [
+        "$Q(t) = Q_{max}(1 - e^{-t/\\tau})$",
+        "$Q(t) = Q_{max}\\,e^{-t/\\tau}$",
+        "$Q(t) = Q_{max}\\,t/\\tau$",
+        "$Q(t) = Q_{max}\\,\\ln(t)$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Q(t) = Q_max(1 − e^{−t/τ}) e I(t) = (V/R)e^{−t/τ}. En la descarga Q(t) = Q₀e^{−t/τ}.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t4-09",
+      "tema": "Tema 4: Corriente continua, mallas, Thévenin/Norton y circuitos RC",
+      "question": "El rendimiento de un generador real de f.e.m. ε y resistencia interna r, con intensidad I, es:",
+      "options": [
+        "$\\eta = \\varepsilon/V$",
+        "$\\eta = V/\\varepsilon = (\\varepsilon - Ir)/\\varepsilon$",
+        "$\\eta = I r/\\varepsilon$",
+        "$\\eta = \\varepsilon^2/(Ir)$"
+      ],
+      "correctIndex": 1,
+      "explanation": "El rendimiento es la tensión en bornes dividida entre la f.e.m.: η = V/ε = (ε − Ir)/ε. Parte de la energía se disipa en r.",
+      "difficulty": "dificil",
+      "source": "examen",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t4-10",
+      "tema": "Tema 4: Corriente continua, mallas, Thévenin/Norton y circuitos RC",
+      "question": "La potencia disipada en una resistencia por efecto Joule es:",
+      "options": [
+        "$P = I^2 R$",
+        "$P = I/R$",
+        "$P = R/I$",
+        "$P = V^2 R$"
+      ],
+      "correctIndex": 0,
+      "explanation": "P = I²R = V²/R = VI. Se disipa en forma de calor.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t4-11",
+      "tema": "Tema 4: Corriente continua, mallas, Thévenin/Norton y circuitos RC",
+      "question": "En un circuito de dos mallas con generadores de 12 V (R₁=2 Ω) y 6 V (R₂=3 Ω) que comparten R₃=4 Ω, ¿qué método es el más directo para hallar las corrientes de malla?",
+      "options": [
+        "Aplicar las leyes de Kirchhoff a cada malla y resolver el sistema",
+        "Usar solo la Ley de Ohm en R₃",
+        "Calcular la capacidad equivalente",
+        "Aplicar la Ley de Faraday"
+      ],
+      "correctIndex": 0,
+      "explanation": "Las corrientes de malla se obtienen planteando Σε − ΣIR = 0 en cada malla y resolviendo el sistema (en el examen: I₁ = 54/13 A e I₂ = 42/13 A).",
+      "difficulty": "media",
+      "source": "examen",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t4-12",
+      "tema": "Tema 4: Corriente continua, mallas, Thévenin/Norton y circuitos RC",
+      "question": "El sentido convencional de la corriente eléctrica va:",
+      "options": [
+        "Del polo negativo al positivo (igual que los electrones)",
+        "Del polo positivo al negativo (opuesto al movimiento de electrones)",
+        "Siempre en el sentido de las agujas del reloj",
+        "Depende del material"
+      ],
+      "correctIndex": 1,
+      "explanation": "Por convenio, la corriente va del + al −, aunque los electrones se mueven en sentido contrario.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t4-13",
+      "tema": "Tema 4: Corriente continua, mallas, Thévenin/Norton y circuitos RC",
+      "question": "Para medir la intensidad que pasa por una rama, el amperímetro se conecta:",
+      "options": [
+        "En paralelo con la rama",
+        "En serie con la rama",
+        "En paralelo con la fuente",
+        "No importa cómo"
+      ],
+      "correctIndex": 1,
+      "explanation": "El amperímetro va en serie y debe tener baja resistencia. El voltímetro va en paralelo y con alta resistencia.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t4-14",
+      "tema": "Tema 4: Corriente continua, mallas, Thévenin/Norton y circuitos RC",
+      "question": "Un cortocircuito ideal entre dos puntos equivale a una resistencia de:",
+      "options": [
+        "Resistencia infinita",
+        "Resistencia nula",
+        "Resistencia igual a la de la fuente",
+        "Capacidad nula"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un cortocircuito tiene R ≈ 0, por lo que toda la corriente circula por él y la tensión entre sus extremos es cero.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+
+    {
+      "id": "fis-t5-01",
+      "tema": "Tema 5: Magnetismo, inducción electromagnética y autoinducción",
+      "question": "La fuerza magnética sobre una carga q que se mueve con velocidad $\\vec{v}$ en un campo $\\vec{B}$ es:",
+      "options": [
+        "$\\vec{F} = q\\vec{v}\\cdot\\vec{B}$",
+        "$\\vec{F} = q\\,\\vec{v}\\times\\vec{B}$",
+        "$\\vec{F} = q\\vec{B}/\\vec{v}$",
+        "$\\vec{F} = q\\vec{v}/\\vec{B}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fuerza de Lorentz magnética: F = q v×B, perpendicular a v y a B. Su módulo es qvB·senθ y no realiza trabajo.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t5-02",
+      "tema": "Tema 5: Magnetismo, inducción electromagnética y autoinducción",
+      "question": "La unidad del campo magnético en el SI es:",
+      "options": [
+        "El tesla (T)",
+        "El weber (Wb)",
+        "El henrio (H)",
+        "El voltio (V)"
+      ],
+      "correctIndex": 0,
+      "explanation": "1 T = 1 Wb/m² = 1 N·s/(C·m). El weber es la unidad de flujo magnético y el henrio la de inductancia.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t5-03",
+      "tema": "Tema 5: Magnetismo, inducción electromagnética y autoinducción",
+      "question": "Una carga eléctrica en reposo dentro de un campo magnético:",
+      "options": [
+        "Sufre una fuerza máxima",
+        "No experimenta fuerza magnética",
+        "Se mueve en círculos",
+        "Se acelera en la dirección de B"
+      ],
+      "correctIndex": 1,
+      "explanation": "La fuerza magnética es proporcional a la velocidad (F = qvB·senθ). Si v = 0, no hay fuerza magnética.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t5-04",
+      "tema": "Tema 5: Magnetismo, inducción electromagnética y autoinducción",
+      "question": "La Ley de Faraday establece que la fuerza electromotriz inducida es:",
+      "options": [
+        "$\\varepsilon = -\\dfrac{d\\Phi}{dt}$",
+        "$\\varepsilon = \\Phi\\cdot t$",
+        "$\\varepsilon = -\\Phi^2$",
+        "$\\varepsilon = \\dfrac{d\\Phi}{dx}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "ε = −dΦ/dt. El signo lo da la Ley de Lenz: la fem inducida se opone a la variación de flujo.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t5-05",
+      "tema": "Tema 5: Magnetismo, inducción electromagnética y autoinducción",
+      "question": "La Ley de Lenz indica que la corriente inducida:",
+      "options": [
+        "Se opone a la variación de flujo que la produce",
+        "Refuerza siempre la variación de flujo",
+        "Es independiente del flujo",
+        "Solo aparece en circuitos abiertos"
+      ],
+      "correctIndex": 0,
+      "explanation": "La corriente inducida crea un campo que se opone a la variación del flujo magnético (consecuencia de la conservación de la energía).",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t5-06",
+      "tema": "Tema 5: Magnetismo, inducción electromagnética y autoinducción",
+      "question": "La fuerza electromotriz de autoinducción en una bobina es:",
+      "options": [
+        "$\\varepsilon = L\\dfrac{di}{dt}$",
+        "$\\varepsilon = -L\\dfrac{di}{dt}$",
+        "$\\varepsilon = -\\dfrac{L}{i}$",
+        "$\\varepsilon = L\\cdot i$"
+      ],
+      "correctIndex": 1,
+      "explanation": "ε = −L·di/dt. L es la autoinductancia, medida en henrios (H), y se opone a las variaciones de corriente.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t5-07",
+      "tema": "Tema 5: Magnetismo, inducción electromagnética y autoinducción",
+      "question": "La unidad de inductancia en el SI es:",
+      "options": [
+        "El tesla (T)",
+        "El henrio (H)",
+        "El faradio (F)",
+        "El weber (Wb)"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 H = 1 Wb/A = 1 V·s/A. El henrio mide la autoinductancia de una bobina.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t5-08",
+      "tema": "Tema 5: Magnetismo, inducción electromagnética y autoinducción",
+      "question": "El campo magnético creado por un hilo recto muy largo a distancia r es:",
+      "options": [
+        "$B = \\dfrac{\\mu_0 I}{2\\pi r}$",
+        "$B = \\dfrac{\\mu_0 I}{4\\pi r^2}$",
+        "$B = \\mu_0 I r$",
+        "$B = \\dfrac{I}{\\mu_0 r}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ley de Ampère: B = μ₀I/(2πr). Las líneas de campo son circunferencias concéntricas alrededor del hilo.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t5-09",
+      "tema": "Tema 5: Magnetismo, inducción electromagnética y autoinducción",
+      "question": "La fuerza sobre un conductor recto de longitud L por el que circula I en un campo B es máxima cuando el ángulo entre el conductor y B es:",
+      "options": [
+        "$0^\\circ$",
+        "$45^\\circ$",
+        "$90^\\circ$",
+        "$180^\\circ$"
+      ],
+      "correctIndex": 2,
+      "explanation": "F = BIL·senθ. Es máxima para θ = 90° (perpendiculares) y nula si son paralelos (θ = 0° o 180°).",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "fis-t5-10",
+      "tema": "Tema 5: Magnetismo, inducción electromagnética y autoinducción",
+      "question": "La energía almacenada en una bobina por la que circula una corriente I es:",
+      "options": [
+        "$U = \\tfrac12 L I^2$",
+        "$U = L I$",
+        "$U = \\tfrac12 C V^2$",
+        "$U = L^2 I$"
+      ],
+      "correctIndex": 0,
+      "explanation": "U = ½LI², análoga a ½CV² del condensador. Se almacena en el campo magnético de la bobina.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    }
+  ]
+}

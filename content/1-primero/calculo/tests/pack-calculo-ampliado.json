@@ -1,0 +1,181 @@
+{
+  "tema": "Cálculo · Repaso ampliado",
+  "type": "test",
+  "source": "teoria",
+  "questions": [
+    {
+      "id": "cal-t1-01",
+      "tema": "Tema 1: Números reales, sucesiones y series",
+      "question": "Una serie geométrica $\\sum_{n=0}^{\\infty} a r^n$ es convergente cuando:",
+      "options": ["$|r| < 1$", "$|r| > 1$", "$r = 1$", "Siempre converge"],
+      "correctIndex": 0,
+      "explanation": "Converge si |r| < 1 y su suma es a/(1−r). Si |r| ≥ 1, diverge.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t1-02",
+      "tema": "Tema 1: Números reales, sucesiones y series",
+      "question": "La suma de la serie geométrica $\\sum_{n=0}^{\\infty} a r^n$ para $|r|<1$ es:",
+      "options": ["$\\dfrac{a}{1-r}$", "$\\dfrac{a}{1+r}$", "$a\\,r$", "$\\dfrac{1-r}{a}$"],
+      "correctIndex": 0,
+      "explanation": "La suma de una serie geométrica convergente es a/(1−r).",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t2-03",
+      "tema": "Tema 2: Límites y continuidad de funciones",
+      "question": "El límite $\\lim_{x\\to 0}\\dfrac{\\sin x}{x}$ vale:",
+      "options": ["0", "1", "$\\infty$", "No existe"],
+      "correctIndex": 1,
+      "explanation": "Es un límite notable que vale 1. Se demuestra con Taylor (sin x ≈ x) o con L'Hôpital.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t2-04",
+      "tema": "Tema 2: Límites y continuidad de funciones",
+      "question": "La regla de L'Hôpital puede aplicarse directamente en indeterminaciones del tipo:",
+      "options": ["$0/0$ o $\\infty/\\infty$", "$0\\cdot\\infty$", "$\\infty-\\infty$", "$1^{\\infty}$"],
+      "correctIndex": 0,
+      "explanation": "L'Hôpital se aplica a 0/0 o ∞/∞ (derivando numerador y denominador). Otros tipos deben transformarse antes.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t2-05",
+      "tema": "Tema 2: Límites y continuidad de funciones",
+      "question": "Una función f es continua en x = a si:",
+      "options": ["$\\lim_{x\\to a} f(x) = f(a)$", "$f'(a) = 0$", "$f(a) = 0$", "$f$ es derivable en todo $\\mathbb{R}$"],
+      "correctIndex": 0,
+      "explanation": "Continuidad en a exige que el límite exista, que f(a) esté definida y que coincidan: lim f(x) = f(a).",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t3-06",
+      "tema": "Tema 3: Derivación, extremos y Taylor",
+      "question": "La derivada de $f(x) = \\ln x$ es:",
+      "options": ["$1/x$", "$\\ln x$", "$x\\ln x - x$", "$e^x$"],
+      "correctIndex": 0,
+      "explanation": "d(ln x)/dx = 1/x para x > 0.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t3-07",
+      "tema": "Tema 3: Derivación, extremos y Taylor",
+      "question": "La derivada de $\\sin x$ es:",
+      "options": ["$\\cos x$", "$-\\cos x$", "$-\\sin x$", "$\\tan x$"],
+      "correctIndex": 0,
+      "explanation": "d(sin x)/dx = cos x; d(cos x)/dx = −sin x.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t3-08",
+      "tema": "Tema 3: Derivación, extremos y Taylor",
+      "question": "El desarrollo de Taylor de $e^x$ en $x=0$ es:",
+      "options": [
+        "$1 + x + \\dfrac{x^2}{2!} + \\dfrac{x^3}{3!} + \\cdots$",
+        "$x - \\dfrac{x^3}{3!} + \\cdots$",
+        "$1 - x + \\dfrac{x^2}{2!} - \\cdots$",
+        "$x + x^2 + x^3 + \\cdots$"
+      ],
+      "correctIndex": 0,
+      "explanation": "e^x = Σ xⁿ/n! = 1 + x + x²/2! + x³/3! + … para todo x.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t3-09",
+      "tema": "Tema 3: Derivación, extremos y Taylor",
+      "question": "El desarrollo de Taylor de $\\sin x$ en $x=0$ comienza por:",
+      "options": [
+        "$x - \\dfrac{x^3}{3!} + \\dfrac{x^5}{5!} - \\cdots$",
+        "$1 - \\dfrac{x^2}{2!} + \\cdots$",
+        "$x + x^2 + x^3$",
+        "$1 + x + x^2$"
+      ],
+      "correctIndex": 0,
+      "explanation": "sin x = x − x³/3! + x⁵/5! − … Su primer término es x, por eso sin x ≈ x cerca de 0.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t3-10",
+      "tema": "Tema 3: Derivación, extremos y Taylor",
+      "question": "Para $f(x) = x^2 e^{-x}$, sus puntos críticos son:",
+      "options": ["$x=0$ y $x=2$", "$x=1$ y $x=-1$", "$x=0$ y $x=1$", "No tiene puntos críticos"],
+      "correctIndex": 0,
+      "explanation": "f'(x) = x(2−x)e^{−x}; se anula en x = 0 y x = 2. En x = 0 hay un mínimo y en x = 2 un máximo relativo.",
+      "difficulty": "dificil",
+      "source": "examen",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t3-11",
+      "tema": "Tema 3: Derivación, extremos y Taylor",
+      "question": "Si en un punto crítico $f'(a)=0$ y $f''(a) > 0$, entonces en $x=a$ hay:",
+      "options": ["Un mínimo relativo", "Un máximo relativo", "Un punto de inflexión", "Una asíntota"],
+      "correctIndex": 0,
+      "explanation": "El criterio de la segunda derivada: f''(a) > 0 indica concavidad hacia arriba, luego mínimo relativo.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t4-12",
+      "tema": "Tema 4: Cálculo integral y aplicaciones",
+      "question": "El valor de $\\int_0^1 x\\,dx$ es:",
+      "options": ["$\\tfrac12$", "$1$", "$0$", "$2$"],
+      "correctIndex": 0,
+      "explanation": "∫₀¹ x dx = [x²/2]₀¹ = 1/2.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t4-13",
+      "tema": "Tema 4: Cálculo integral y aplicaciones",
+      "question": "La fórmula de integración por partes es:",
+      "options": [
+        "$\\int u\\,dv = uv - \\int v\\,du$",
+        "$\\int u\\,dv = uv + \\int v\\,du$",
+        "$\\int u\\,dv = \\int u\\,du$",
+        "$\\int u\\,dv = u/v$"
+      ],
+      "correctIndex": 0,
+      "explanation": "∫u dv = uv − ∫v du. Se usa cuando el integrando es producto de funciones, como x·ln(x+1).",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t4-14",
+      "tema": "Tema 4: Cálculo integral y aplicaciones",
+      "question": "Al resolver $\\int_0^1 x\\ln(x+1)\\,dx$ por partes, una elección razonable es:",
+      "options": [
+        "$u = \\ln(x+1)$, $dv = x\\,dx$",
+        "$u = x$, $dv = \\ln(x+1)\\,dx$",
+        "$u = x\\ln(x+1)$, $dv = dx$",
+        "No se puede integrar por partes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tomar u = ln(x+1) (su derivada es racional) y dv = x dx simplifica la integral. El resultado final es 1/4.",
+      "difficulty": "dificil",
+      "source": "examen",
+      "year": "2025-2026"
+    }
+  ]
+}

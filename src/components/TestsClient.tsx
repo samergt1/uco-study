@@ -5,20 +5,29 @@ import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import {
   AlertCircle,
+  AlertTriangle,
   ArrowRight,
   BookOpen,
   CheckCircle2,
   Edit3,
   Flag,
+  Info,
   Play,
   RotateCcw,
+  ShieldCheck,
   Shuffle,
   SlidersHorizontal,
   Sparkles,
   Trophy,
   XCircle,
 } from 'lucide-react';
-import type { Difficulty, QuestionSource, StudyRepository, TestQuestion } from '@/types/study';
+import type {
+  Difficulty,
+  QuestionSource,
+  StudyRepository,
+  TestQuestion,
+  TestTrust,
+} from '@/types/study';
 import {
   mergeQuestionsWithCustom,
   recordQuestionResults,
@@ -31,6 +40,44 @@ type RepeatStrategy = 'smart' | 'unseen' | 'wrong' | 'all';
 type FeedbackMode = 'instant' | 'exam';
 type PenaltyMode = 0 | 0.25 | 0.33;
 type StudyMode = 'normal' | 'reinforce';
+
+/** Cómo se muestra cada nivel de fiabilidad del banco de test. */
+const TRUST_META: Record<
+  TestTrust,
+  {
+    label: string;
+    tag: string;
+    icon: typeof ShieldCheck;
+    badge: string;
+    banner: string;
+    iconColor: string;
+  }
+> = {
+  verified: {
+    label: 'Verificado por humano · preguntas de este año',
+    tag: '✅ verificado',
+    icon: ShieldCheck,
+    badge: 'bg-emerald-50 text-emerald-700 border-emerald-200',
+    banner: 'bg-emerald-50/80 border-emerald-200 text-emerald-900',
+    iconColor: 'text-emerald-600',
+  },
+  partial: {
+    label: 'Parcial · sin contrastar con examen oficial',
+    tag: '○ parcial',
+    icon: Info,
+    badge: 'bg-amber-50 text-amber-700 border-amber-200',
+    banner: 'bg-amber-50/80 border-amber-200 text-amber-900',
+    iconColor: 'text-amber-500',
+  },
+  sparse: {
+    label: 'Poca fiabilidad · no te fíes del todo',
+    tag: '⚠️ poca fiabilidad',
+    icon: AlertTriangle,
+    badge: 'bg-rose-50 text-rose-700 border-rose-200',
+    banner: 'bg-rose-50/80 border-rose-200 text-rose-900',
+    iconColor: 'text-rose-500',
+  },
+};
 
 interface ActiveQuestion extends TestQuestion {
   shuffledOptions: string[];
@@ -793,14 +840,54 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
                 onChange={(e) => setSubjectId(e.target.value)}
                 className="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-sm font-medium text-slate-800"
               >
-                {currentCourse.subjects.map((s) => (
-                  <option key={s.id} value={s.id}>
-                    {s.name}
-                  </option>
-                ))}
+                {(['1C', '2C', 'Anual', 'Optativa'] as const).map((semester) => {
+                  const subjects = currentCourse.subjects.filter(
+                    (s) => s.semester === semester
+                  );
+                  if (subjects.length === 0) return null;
+                  const groupLabel =
+                    semester === '1C'
+                      ? '1º Cuatrimestre'
+                      : semester === '2C'
+                        ? '2º Cuatrimestre'
+                        : semester === 'Anual'
+                          ? 'Anual'
+                          : 'Optativas';
+                  return (
+                    <optgroup key={semester} label={groupLabel}>
+                      {subjects.map((s) => (
+                        <option key={s.id} value={s.id}>
+                          {s.name}
+                          {s.testTrust ? ` · ${TRUST_META[s.testTrust].tag}` : ''}
+                        </option>
+                      ))}
+                    </optgroup>
+                  );
+                })}
               </select>
             </div>
           </div>
+
+          {/* Fiabilidad del banco de test de la asignatura */}
+          {currentSubject?.testTrust && (
+            <div
+              className={`flex items-start gap-3 rounded-xl border p-3.5 text-sm ${TRUST_META[currentSubject.testTrust].banner}`}
+            >
+              {(() => {
+                const meta = TRUST_META[currentSubject.testTrust];
+                const Icon = meta.icon;
+                return <Icon className={`w-5 h-5 shrink-0 mt-0.5 ${meta.iconColor}`} />;
+              })()}
+              <div className="space-y-0.5">
+                <p className="font-semibold leading-tight">
+                  {TRUST_META[currentSubject.testTrust].label}
+                </p>
+                {currentSubject.testNote && (
+                  <p className="text-xs leading-snug opacity-90">{currentSubject.testNote}</p>
+                )}
+              </div>
+            </div>
+          )}
 
           {/* Topic checkboxes */}
           <div className="space-y-2.5">

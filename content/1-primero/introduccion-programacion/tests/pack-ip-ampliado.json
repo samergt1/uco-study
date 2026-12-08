@@ -1,0 +1,227 @@
+{
+  "tema": "Introducción a la Programación · C/C++",
+  "type": "examen",
+  "source": "examen",
+  "questions": [
+    {
+      "id": "ip-t1-01",
+      "tema": "Tema 1: Variables, expresiones y estructuras de control",
+      "question": "¿Qué tipo de dato es el más adecuado para almacenar un número entero en C?",
+      "options": ["float", "int", "char", "string"],
+      "correctIndex": 1,
+      "explanation": "int almacena enteros. float es para reales, char para un carácter y string (en C++/std) para cadenas; en C se usan arrays de char.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "ip-t1-02",
+      "tema": "Tema 1: Variables, expresiones y estructuras de control",
+      "question": "¿Qué devuelve el operador módulo `%` en C?",
+      "options": ["El cociente de la división", "El resto de la división entera", "El producto", "El valor absoluto"],
+      "correctIndex": 1,
+      "explanation": "`a % b` devuelve el resto de dividir a entre b. Solo se aplica a enteros. Por ejemplo, 7 % 2 = 1.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "ip-t1-03",
+      "tema": "Tema 1: Variables, expresiones y estructuras de control",
+      "question": "¿Cuál es el resultado de la expresión `2 + 3 * 4` en C?",
+      "options": ["20", "14", "24", "9"],
+      "correctIndex": 1,
+      "explanation": "La multiplicación tiene mayor precedencia que la suma: 3*4 = 12 y 2+12 = 14.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "ip-t1-04",
+      "tema": "Tema 1: Variables, expresiones y estructuras de control",
+      "question": "En una estructura `switch`, ¿para qué sirve la instrucción `break`?",
+      "options": ["Para salir del programa", "Para evitar que se ejecuten los casos siguientes (caída)", "Para reiniciar el bucle", "Para declarar una variable"],
+      "correctIndex": 1,
+      "explanation": "Sin `break`, la ejecución continúa en los casos siguientes (fall-through). `break` termina el switch tras ejecutar el caso correspondiente.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "ip-t1-05",
+      "tema": "Tema 1: Variables, expresiones y estructuras de control",
+      "question": "¿Qué estructura de control repite un bloque mientras se cumpla una condición, comprobándola antes de cada iteración?",
+      "options": ["do-while", "while", "for", "switch"],
+      "correctIndex": 1,
+      "explanation": "`while` evalúa la condición antes de entrar; `do-while` la evalúa después (se ejecuta al menos una vez).",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "ip-t2-06",
+      "tema": "Tema 2: Funciones, paso por valor/referencia y recursividad",
+      "question": "En C, el paso de parámetros por defecto es:",
+      "options": ["Por referencia", "Por valor", "Por puntero siempre", "Por nombre"],
+      "correctIndex": 1,
+      "explanation": "En C los argumentos se pasan por valor (copia). Para modificar la variable original hay que pasar su dirección y usar un puntero.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "ip-t2-07",
+      "tema": "Tema 2: Funciones, paso por valor/referencia y recursividad",
+      "question": "¿Cómo se simula el paso por referencia en C?",
+      "options": ["Con el tipo `ref`", "Pasando la dirección con `&` y recibiendo un puntero `*`", "Con `string`", "No se puede simular"],
+      "correctIndex": 1,
+      "explanation": "Se pasa `&variable` y la función recibe `tipo *p`; dentro se accede con `*p`. Así los cambios afectan a la variable original.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "ip-t2-08",
+      "tema": "Tema 2: Funciones, paso por valor/referencia y recursividad",
+      "question": "Toda función recursiva debe tener obligatoriamente:",
+      "options": ["Un bucle `for`", "Un caso base que detenga la recursión", "Variables globales", "Un `return void`"],
+      "correctIndex": 1,
+      "explanation": "Sin caso base la recursión no termina y provoca desbordamiento de la pila (stack overflow).",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "ip-t2-09",
+      "tema": "Tema 2: Funciones, paso por valor/referencia y recursividad",
+      "question": "Si dentro de una función `void sumarUno(int v[], int n)` se hace `sizeof(v)`, ¿qué se obtiene?",
+      "options": ["El tamaño total del array en bytes", "El tamaño de un puntero, no del array", "El número de elementos del array", "Cero"],
+      "correctIndex": 1,
+      "explanation": "Un array decae a puntero al pasar a una función; `sizeof(v)` da el tamaño del puntero. Por eso se pasa `n` con el número de elementos.",
+      "difficulty": "dificil",
+      "source": "examen",
+      "year": "2025-2026"
+    },
+    {
+      "id": "ip-t2-10",
+      "tema": "Tema 2: Funciones, paso por valor/referencia y recursividad",
+      "question": "¿Qué devuelve una función declarada como `void`?",
+      "options": ["Un entero", "Nada (no devuelve valor)", "Un puntero", "Siempre 0"],
+      "correctIndex": 1,
+      "explanation": "`void` indica que la función no devuelve ningún valor; se usa por sus efectos (modificar parámetros, imprimir, etc.).",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "ip-t3-11",
+      "tema": "Tema 3: Vectores, matrices y cadenas de caracteres",
+      "question": "En C, el primer índice válido de un array es:",
+      "options": ["1", "0", "-1", "Depende del compilador"],
+      "correctIndex": 1,
+      "explanation": "Los arrays en C están indexados desde 0; un array de n elementos usa índices 0..n-1.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "ip-t3-12",
+      "tema": "Tema 3: Vectores, matrices y cadenas de caracteres",
+      "question": "Una cadena de caracteres en C termina con el carácter:",
+      "options": ["'\\n'", "'\\0'", "' '", "'.'"],
+      "correctIndex": 1,
+      "explanation": "El carácter nulo '\\0' marca el final de la cadena. Por eso se reserva un espacio extra al declarar char[].",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "ip-t3-13",
+      "tema": "Tema 3: Vectores, matrices y cadenas de caracteres",
+      "question": "La función `strlen(s)` de `<string.h>` devuelve:",
+      "options": ["El tamaño reservado del array", "El número de caracteres sin contar '\\0'", "El número de palabras", "La dirección de memoria"],
+      "correctIndex": 1,
+      "explanation": "`strlen` recorre hasta encontrar '\\0' y devuelve la longitud sin contar el terminador. `sizeof` daría el tamaño del array.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "ip-t3-14",
+      "tema": "Tema 3: Vectores, matrices y cadenas de caracteres",
+      "question": "Si se declara `int m[3][4];`, ¿cuántos elementos enteros contiene?",
+      "options": ["7", "12", "34", "43"],
+      "correctIndex": 1,
+      "explanation": "Una matriz de 3 filas por 4 columnas tiene 3·4 = 12 elementos.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "ip-t3-15",
+      "tema": "Tema 3: Vectores, matrices y cadenas de caracteres",
+      "question": "Para comprobar si una cadena es palíndromo, la estrategia habitual es:",
+      "options": ["Ordenar los caracteres", "Comparar el primero con el último, el segundo con el penúltimo, etc.", "Contar las vocales", "Convertirla a número"],
+      "correctIndex": 1,
+      "explanation": "Se usan dos índices (i desde el inicio, j desde el final) avanzando hasta cruzarse; si todos coinciden, es palíndromo.",
+      "difficulty": "media",
+      "source": "examen",
+      "year": "2025-2026"
+    },
+    {
+      "id": "ip-t4-16",
+      "tema": "Tema 4: Estructuras (struct) y ficheros de texto",
+      "question": "Una `struct` en C sirve para:",
+      "options": ["Repetir código", "Agrupar varios datos (posiblemente de distinto tipo) bajo un mismo nombre", "Reservar memoria dinámica", "Crear bucles"],
+      "correctIndex": 1,
+      "explanation": "Una struct es un tipo compuesto que agrupa campos relacionados, por ejemplo los datos de un Empleado.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "ip-t4-17",
+      "tema": "Tema 4: Estructuras (struct) y ficheros de texto",
+      "question": "Para acceder al campo `salario` de una variable `Empleado e`, se escribe:",
+      "options": ["e->salario", "e.salario", "e[salario]", "*e.salario"],
+      "correctIndex": 1,
+      "explanation": "Con una variable se usa el punto: `e.salario`. Con un puntero a struct se usa la flecha: `p->salario`.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "ip-t4-18",
+      "tema": "Tema 4: Estructuras (struct) y ficheros de texto",
+      "question": "¿Qué devuelve `fopen(\"datos.txt\", \"r\")` si el archivo no existe?",
+      "options": ["Un entero 0", "El puntero NULL", "Una cadena vacía", "Lanza una excepción"],
+      "correctIndex": 1,
+      "explanation": "`fopen` devuelve un `FILE*` o `NULL` si no puede abrir el archivo. Siempre hay que comprobar el resultado.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "ip-t4-19",
+      "tema": "Tema 4: Estructuras (struct) y ficheros de texto",
+      "question": "El modo `\"w\"` de `fopen` sirve para:",
+      "options": ["Leer un archivo existente", "Escribir, creando el archivo o vaciándolo si ya existe", "Añadir al final sin borrar", "Abrir en modo binario"],
+      "correctIndex": 1,
+      "explanation": "`\"w\"` abre para escritura: crea el archivo si no existe y borra su contenido si ya existía. Para añadir se usa `\"a\"`.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "ip-t4-20",
+      "tema": "Tema 4: Estructuras (struct) y ficheros de texto",
+      "question": "¿Para qué sirve `fclose(f)`?",
+      "options": ["Para leer un carácter", "Para cerrar el archivo y liberar recursos, volcando los datos pendientes", "Para borrar el archivo", "Para renombrar el archivo"],
+      "correctIndex": 1,
+      "explanation": "`fclose` cierra el flujo, vuelca los búferes pendientes y libera el recurso. Es buena práctica cerrar siempre los archivos.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    }
+  ]
+}

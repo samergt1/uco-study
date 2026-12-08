@@ -19,27 +19,13 @@
           "category": "FB",
           "description": "Funciones reales, sucesiones, límites, continuidad, derivación, polinomios de Taylor, integración y series.",
           "accentColor": "emerald",
+          "testTrust": "partial",
+          "testNote": "Banco ampliado de repaso del temario (límites, Taylor, derivadas e integrales). No está contrastado con un examen oficial de este año: úsalo como práctica, no como verdad absoluta.",
           "temas": [
             "Tema 1: Números reales, sucesiones y series",
             "Tema 2: Límites y continuidad de funciones",
             "Tema 3: Derivación, extremos y Taylor",
             "Tema 4: Cálculo integral y aplicaciones"
-          ]
-        },
-        {
-          "id": "algebra-lineal",
-          "name": "Álgebra Lineal",
-          "shortName": "Álgebra",
-          "credits": 6,
-          "semester": "1C",
-          "category": "FB",
-          "description": "Sistemas de ecuaciones lineales, matrices, determinantes, espacios vectoriales, aplicaciones lineales y diagonalización.",
-          "accentColor": "teal",
-          "temas": [
-            "Tema 1: Matrices, determinantes y sistemas lineales",
-            "Tema 2: Espacios vectoriales y subespacios",
-            "Tema 3: Aplicaciones lineales y núcleo/imagen",
-            "Tema 4: Autovalores, diagonalización y espacio euclideo"
           ]
         },
         {
@@ -51,6 +37,8 @@
           "category": "FB",
           "description": "Lógica proposicional y de predicados, inducción, conjuntos, relaciones, congruencias, combinatoria y grafos.",
           "accentColor": "cyan",
+          "testTrust": "partial",
+          "testNote": "Preguntas de repaso basadas en el temario. Sirven para practicar, pero no están contrastadas con un examen oficial de este año.",
           "temas": [
             "Tema 1: Lógica proposicional y de predicados",
             "Tema 2: Conjuntos, relaciones, funciones e inducción",
@@ -67,11 +55,31 @@
           "category": "FB",
           "description": "Fundamentos de algoritmia y programación estructurada en C/C++: tipos, control de flujo, funciones, vectores, matrices, cadenas, struct y ficheros.",
           "accentColor": "sky",
+          "testTrust": "partial",
+          "testNote": "Incluye variantes del examen de Febrero 2026 y ejercicios de boletín. Buena base, aunque no todo está verificado línea a línea.",
           "temas": [
             "Tema 1: Variables, expresiones y estructuras de control",
             "Tema 2: Funciones, paso por valor/referencia y recursividad",
             "Tema 3: Vectores, matrices y cadenas de caracteres",
             "Tema 4: Estructuras (struct) y ficheros de texto"
+          ]
+        },
+        {
+          "id": "fundamentos-estructura-computadores",
+          "name": "Fundamentos y Estructura de Computadores",
+          "shortName": "FEC",
+          "credits": 6,
+          "semester": "1C",
+          "category": "FB",
+          "description": "Sistemas de numeración, aritmética binaria, álgebra de Boole, circuitos combinacionales, secuenciales y arquitectura básica.",
+          "accentColor": "indigo",
+          "testTrust": "partial",
+          "testNote": "Preguntas de repaso de binario y Boole. Útiles para practicar, pero sin verificar contra un examen de este año.",
+          "temas": [
+            "Tema 1: Representación de datos y aritmética binaria",
+            "Tema 2: Álgebra de Boole, Karnaugh y puertas lógicas",
+            "Tema 3: Circuitos combinacionales y secuenciales",
+            "Tema 4: Estructura del computador y ciclo de instrucción"
           ]
         },
         {
@@ -83,6 +91,8 @@
           "category": "FB",
           "description": "Campos vectoriales, electrostática, Gauss, condensadores, circuitos DC (Kirchhoff, Thévenin, Norton, RC), magnetismo, inducción y oscilaciones/ondas.",
           "accentColor": "amber",
+          "testTrust": "verified",
+          "testNote": "Preguntas verificadas por humano e incluyen el examen real de Febrero 2026 y los datos que nos aportaste. Es de los tests más fiables.",
           "temas": [
             "Tema 1: Campos vectoriales, flujo, rotacional y divergencia",
             "Tema 2: Electrostática, Ley de Gauss, potencial y dipolos",
@@ -90,6 +100,78 @@
             "Tema 4: Corriente continua, mallas, Thévenin/Norton y circuitos RC",
             "Tema 5: Magnetismo, inducción electromagnética y autoinducción",
             "Tema 6: Oscilaciones y Ondas (m.a.s., amortiguamiento y ondas)"
+          ]
+        },
+        {
+          "id": "metodologia-programacion",
+          "name": "Metodología de la Programación",
+          "shortName": "MP",
+          "credits": 6,
+          "semester": "2C",
+          "category": "FB",
+          "description": "Punteros, gestión dinámica de memoria en C, TADs básicos, ficheros binarios, programación modular y depuración.",
+          "accentColor": "blue",
+          "testTrust": "partial",
+          "testNote": "Preguntas de repaso de punteros y memoria. Útiles, pero no contrastadas con un examen oficial de este año.",
+          "temas": [
+            "Tema 1: Punteros, aritmética de punteros y memoria dinámica",
+            "Tema 2: Programación modular, cabeceras y Makefiles",
+            "Tema 3: Ficheros binarios y ordenación/búsqueda",
+            "Tema 4: Listas enlazadas, pilas, colas y recursividad"
+          ]
+        },
+        {
+          "id": "estadistica",
+          "name": "Estadística",
+          "shortName": "Estadística",
+          "credits": 6,
+          "semester": "2C",
+          "category": "FB",
+          "description": "Estadística descriptiva, probabilidad, variables aleatorias, distribuciones notables e inferencia estadística.",
+          "accentColor": "violet",
+          "testTrust": "partial",
+          "testNote": "Preguntas de repaso de probabilidad y distribuciones. Sirven para practicar, pero no están verificadas contra un examen de este año.",
+          "temas": [
+            "Tema 1: Estadística descriptiva y regresión",
+            "Tema 2: Probabilidad y teorema de Bayes",
+            "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+            "Tema 4: Estimación, intervalos de confianza y contrastes"
+          ]
+        },
+        {
+          "id": "circuitos-sistemas-electronicos",
+          "name": "Circuitos y Sistemas Electrónicos",
+          "shortName": "Circuitos (CSE)",
+          "credits": 6,
+          "semester": "2C",
+          "category": "FB",
+          "description": "Análisis de circuitos en continua y alterna, Thevenin/Norton, diodos, transistores BJT/MOSFET y amplificadores.",
+          "accentColor": "orange",
+          "testTrust": "sparse",
+          "testNote": "Todavía no hay preguntas de test cargadas para esta asignatura. Usa los apuntes y ejercicios mientras tanto.",
+          "temas": [
+            "Tema 1: Leyes de Kirchhoff, mallas, nodos y Thevenin",
+            "Tema 2: Régimen transitorio y corriente alterna (fasores)",
+            "Tema 3: Diodos y amplificadores operacionales",
+            "Tema 4: Transistores y familias lógicas"
+          ]
+        },
+        {
+          "id": "economia-empresa",
+          "name": "Economía y Administración de Empresas",
+          "shortName": "Empresa",
+          "credits": 6,
+          "semester": "2C",
+          "category": "FB",
+          "description": "Conceptos económicos, estructura empresarial, contabilidad básica, análisis de inversiones (VAN/TIR) y gestión.",
+          "accentColor": "rose",
+          "testTrust": "verified",
+          "testNote": "42 preguntas verificadas por humano y específicas de este año (temario, VAN/TIR, contabilidad), a partir de los datos que nos aportaste. Test muy fiable.",
+          "temas": [
+            "Tema 1: La empresa, mercado y entorno económico",
+            "Tema 2: Balance, cuenta de resultados y ratios",
+            "Tema 3: Selección de inversiones: VAN, TIR y Payback",
+            "Tema 4: Dirección, producción y costes"
           ]
         }
       ]

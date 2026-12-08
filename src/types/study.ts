@@ -6,6 +6,9 @@ export type ExerciseType = 'examen' | 'boletin' | 'codigo' | 'desarrollo';
 
 export type Difficulty = 'facil' | 'media' | 'dificil';
 
+/** Fiabilidad de las preguntas de test de una asignatura. */
+export type TestTrust = 'verified' | 'partial' | 'sparse';
+
 export interface SubjectInfo {
   id: string;
   name: string;
@@ -16,6 +19,10 @@ export interface SubjectInfo {
   description: string;
   temas: string[];
   accentColor: string;
+  /** Nivel de fiabilidad del banco de preguntas tipo test. */
+  testTrust?: TestTrust;
+  /** Nota explicativa sobre las preguntas de test de esta asignatura. */
+  testNote?: string;
 }
 
 export interface CourseInfo {
