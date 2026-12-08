@@ -1,0 +1,439 @@
+{
+  "tema": "Cálculo · Tema 1: Derivación de una variable",
+  "type": "test",
+  "source": "teoria",
+  "questions": [
+    {
+      "id": "cal-t1-01",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "question": "La derivada de $f$ en $x_0$ se define como:",
+      "options": [
+        "$\\lim_{h\\to 0}\\dfrac{f(x_0+h)-f(x_0)}{h}$",
+        "$\\lim_{x\\to x_0} f(x)$",
+        "$\\dfrac{f(x_0+h)+f(x_0)}{h}$",
+        "$f(x_0+h)-f(x_0)$"
+      ],
+      "correctIndex": 0,
+      "explanation": "La derivada es el límite del cociente incremental cuando h tiende a 0.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t1-02",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "question": "Si $f$ es derivable en $x_0$, entonces necesariamente:",
+      "options": [
+        "$f'$ es continua en $x_0$",
+        "$f$ es continua en $x_0$",
+        "$f$ es integrable en todo $\\mathbb{R}$",
+        "$f$ tiene un extremo en $x_0$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Derivable implica continua. El recíproco no es cierto (por ejemplo, $|x|$ en 0).",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t1-03",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "question": "La derivada de $f(x)=x^5$ es:",
+      "options": [
+        "$x^4$",
+        "$5x^5$",
+        "$5x^4$",
+        "$4x^5$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Regla de la potencia: $(x^n)'=n x^{n-1}$, luego $(x^5)'=5x^4$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t1-04",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "question": "La derivada de $f(x)=x^3-3x$ es:",
+      "options": [
+        "$3x^2$",
+        "$x^2-3$",
+        "$3x-3$",
+        "$3x^2-3$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Se deriva término a término: $3x^2-3$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t1-05",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "question": "La derivada de $f(x)=(x^3-3x)(x+2)$ es:",
+      "options": [
+        "$4x^3+6x^2-6x-6$",
+        "$4x^3-6x$",
+        "$3x^2+2$",
+        "$4x^3+6x^2-6x$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Expandiendo: $f(x)=x^4+2x^3-3x^2-6x$, y derivando: $4x^3+6x^2-6x-6$.",
+      "difficulty": "media",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t1-06",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "question": "La derivada de $f(x)=\\dfrac{x^2}{x-1}$ es:",
+      "options": [
+        "$\\dfrac{2x}{(x-1)^2}$",
+        "$\\dfrac{x^2-2x}{(x-1)^2}$",
+        "$\\dfrac{x^2+2x}{(x-1)^2}$",
+        "$\\dfrac{2x}{x-1}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Regla del cociente: $\\frac{2x(x-1)-x^2}{(x-1)^2}=\\frac{x^2-2x}{(x-1)^2}$.",
+      "difficulty": "media",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t1-07",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "question": "La derivada de $f(x)=\\operatorname{sen}(x^2)$ es:",
+      "options": [
+        "$\\cos(x^2)$",
+        "$-2x\\cos(x^2)$",
+        "$2x\\cos(x^2)$",
+        "$2x\\operatorname{sen}(x^2)$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Regla de la cadena: $\\cos(x^2)\\cdot 2x$.",
+      "difficulty": "media",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t1-08",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "question": "La derivada de $f(x)=\\ln(x^2+1)$ es:",
+      "options": [
+        "$\\dfrac{1}{x^2+1}$",
+        "$2x\\ln(x^2+1)$",
+        "$\\dfrac{2x}{(x^2+1)^2}$",
+        "$\\dfrac{2x}{x^2+1}$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Regla de la cadena: $\\frac{1}{x^2+1}\\cdot 2x$.",
+      "difficulty": "media",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t1-09",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "question": "La derivada de $f(x)=e^{3x}$ es:",
+      "options": [
+        "$3e^{3x}$",
+        "$e^{3x}$",
+        "$3xe^{3x}$",
+        "$\\dfrac{e^{3x}}{3}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$(e^{3x})'=e^{3x}\\cdot 3$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t1-10",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "question": "La derivada de $f(x)=\\arctan x$ es:",
+      "options": [
+        "$-\\dfrac{1}{1+x^2}$",
+        "$\\dfrac{1}{1+x^2}$",
+        "$\\dfrac{1}{\\sqrt{1-x^2}}$",
+        "$-\\dfrac{1}{\\sqrt{1-x^2}}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "La derivada de la arcotangente es $\\frac{1}{1+x^2}$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t1-11",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "question": "La derivada de $f(x)=\\arccos x$ es:",
+      "options": [
+        "$\\dfrac{1}{\\sqrt{1-x^2}}$",
+        "$-\\dfrac{1}{1+x^2}$",
+        "$-\\dfrac{1}{\\sqrt{1-x^2}}$",
+        "$\\dfrac{1}{1+x^2}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "La derivada del arcocoseno es $-\\frac{1}{\\sqrt{1-x^2}}$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t1-12",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "question": "La derivada de $f(x)=\\tan x$ es:",
+      "options": [
+        "$-\\csc^2 x$",
+        "$\\cos^2 x$",
+        "$\\sec x\\tan x$",
+        "$\\sec^2 x$"
+      ],
+      "correctIndex": 3,
+      "explanation": "$(\\tan x)'=1+\\tan^2 x=\\sec^2 x$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t1-13",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "question": "La derivada de $f(x)=x^x$ para $x>0$ es:",
+      "options": [
+        "$x^x(\\ln x+1)$",
+        "$x^x$",
+        "$x\\,x^{x-1}$",
+        "$x^x\\ln x$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Escribiendo $x^x=e^{x\\ln x}$ y aplicando la cadena: $x^x(\\ln x+1)$.",
+      "difficulty": "dificil",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t1-14",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "question": "Si $x^2+y^2=25$, la derivada implícita $\\dfrac{dy}{dx}$ vale:",
+      "options": [
+        "$\\dfrac{x}{y}$",
+        "$-\\dfrac{x}{y}$",
+        "$-\\dfrac{y}{x}$",
+        "$2x+2y$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Derivando: $2x+2yy'=0\\Rightarrow y'=-x/y$.",
+      "difficulty": "media",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t1-15",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "question": "Si $f(2)=3$ y $f'(2)=4$, la derivada de la inversa en $y=3$ vale:",
+      "options": [
+        "$4$",
+        "$-4$",
+        "$\\dfrac{1}{4}$",
+        "$\\dfrac{1}{3}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Teorema de la función inversa: $(f^{-1})'(3)=\\frac{1}{f'(2)}=\\frac14$.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t1-16",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "question": "El límite $\\lim_{x\\to 0}\\dfrac{\\operatorname{sen} x}{x}$ vale:",
+      "options": [
+        "$0$",
+        "$\\infty$",
+        "No existe",
+        "$1$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Es un límite notable y vale 1.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t1-17",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "question": "El límite $\\lim_{x\\to 0}\\dfrac{1-\\cos x}{x^2}$ vale:",
+      "options": [
+        "$\\dfrac12$",
+        "$1$",
+        "$0$",
+        "$2$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Con $1-\\cos x\\sim \\frac{x^2}{2}$, el límite es $\\frac12$.",
+      "difficulty": "media",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t1-18",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "question": "La regla de L'Hôpital puede aplicarse directamente en indeterminaciones del tipo:",
+      "options": [
+        "$0\\cdot\\infty$",
+        "$\\dfrac00$ o $\\dfrac{\\infty}{\\infty}$",
+        "$\\infty-\\infty$",
+        "$1^{\\infty}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'Hôpital se aplica a $0/0$ o $\\infty/\\infty$; los demás tipos deben transformarse antes.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t1-19",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "question": "El teorema de Rolle garantiza que existe $c\\in(a,b)$ tal que:",
+      "options": [
+        "$f(c)=0$",
+        "$f'(c)=f(c)$",
+        "$f'(c)=0$",
+        "$f''(c)=0$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Con $f$ continua en $[a,b]$, derivable en $(a,b)$ y $f(a)=f(b)$, existe $c$ con $f'(c)=0$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t1-20",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "question": "El teorema del valor medio asegura que existe $c\\in(a,b)$ tal que:",
+      "options": [
+        "$f'(c)=\\dfrac{f(b)+f(a)}{2}$",
+        "$f'(c)=f(b)-f(a)$",
+        "$f'(c)=0$",
+        "$f'(c)=\\dfrac{f(b)-f(a)}{b-a}$"
+      ],
+      "correctIndex": 3,
+      "explanation": "La pendiente de la tangente en $c$ iguala la pendiente media de la secante.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t1-21",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "question": "Si $f'(x)>0$ en un intervalo, entonces $f$ es:",
+      "options": [
+        "Estrictamente creciente en ese intervalo",
+        "Estrictamente decreciente en ese intervalo",
+        "Constante en ese intervalo",
+        "Cóncava en ese intervalo"
+      ],
+      "correctIndex": 0,
+      "explanation": "El signo de la primera derivada determina la monotonía: positiva implica crecimiento.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t1-22",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "question": "Si $f'(a)=0$ y $f''(a)>0$, en $x=a$ hay:",
+      "options": [
+        "Un máximo relativo",
+        "Un mínimo relativo",
+        "Un punto de inflexión",
+        "Un punto de silla"
+      ],
+      "correctIndex": 1,
+      "explanation": "El criterio de la segunda derivada: concavidad hacia arriba en un punto crítico indica mínimo.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t1-23",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "question": "Si $f''(x)>0$ en un intervalo, la función es:",
+      "options": [
+        "Cóncava (cóncava hacia abajo)",
+        "Decreciente",
+        "Convexa (cóncava hacia arriba)",
+        "Lineal"
+      ],
+      "correctIndex": 2,
+      "explanation": "$f''>0$ indica convexidad; $f''<0$ indica concavidad.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t1-24",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "question": "Un punto de inflexión es un punto en el que:",
+      "options": [
+        "La derivada se anula",
+        "La función alcanza un máximo",
+        "La función no es continua",
+        "Cambia la concavidad de la función"
+      ],
+      "correctIndex": 3,
+      "explanation": "En un punto de inflexión cambia el signo de $f''$ (si existe), es decir, cambia la concavidad.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t1-25",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "question": "La gráfica de $f(x)=\\dfrac{x^2}{x-1}$ tiene tangente horizontal en:",
+      "options": [
+        "$x=0$ y $x=2$",
+        "$x=\\pm 1$",
+        "$x=1$",
+        "No tiene tangente horizontal"
+      ],
+      "correctIndex": 0,
+      "explanation": "$f'(x)=\\frac{x^2-2x}{(x-1)^2}=\\frac{x(x-2)}{(x-1)^2}$, que se anula en $x=0$ y $x=2$.",
+      "difficulty": "dificil",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t1-26",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "question": "Los puntos críticos de $f(x)=x^2e^{-x}$ son:",
+      "options": [
+        "$x=\\pm 2$",
+        "$x=0$ y $x=2$",
+        "$x=1$",
+        "No tiene puntos críticos"
+      ],
+      "correctIndex": 1,
+      "explanation": "$f'(x)=x(2-x)e^{-x}$, que se anula en $x=0$ y $x=2$.",
+      "difficulty": "dificil",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t1-27",
+      "tema": "Tema 1: Derivación de funciones de una variable",
+      "question": "Entre todos los rectángulos de perímetro fijo, el de área máxima es:",
+      "options": [
+        "Un rectángulo de proporción $2:1$",
+        "Un rectángulo áureo",
+        "Un cuadrado",
+        "Un círculo"
+      ],
+      "correctIndex": 2,
+      "explanation": "Con perímetro fijo $2(x+y)=P$, el área $xy$ se maximiza cuando $x=y$, es decir, un cuadrado.",
+      "difficulty": "media",
+      "source": "boletin",
+      "year": "2025-2026"
+    }
+  ]
+}

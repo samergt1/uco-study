@@ -1,0 +1,487 @@
+{
+  "tema": "Cálculo · Tema 6: Métodos numéricos y aproximación",
+  "type": "test",
+  "source": "teoria",
+  "questions": [
+    {
+      "id": "cal-t6-01",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "question": "El método de bisección para resolver $f(x)=0$:",
+      "options": [
+        "Siempre converge si $f$ es continua y cambia de signo en el intervalo",
+        "Puede no converger nunca",
+        "Tiene convergencia cuadrática",
+        "Requiere conocer $f'$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Con $f$ continua y $f(a)f(b)<0$, la bisección siempre converge, aunque lentamente (convergencia lineal).",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t6-02",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "question": "En cada iteración, el método de bisección reduce el intervalo:",
+      "options": [
+        "A la cuarta parte",
+        "A la mitad",
+        "Al doble",
+        "No lo modifica"
+      ],
+      "correctIndex": 1,
+      "explanation": "Se toma el punto medio y se conserva el subintervalo donde hay cambio de signo.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t6-03",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "question": "Si $f$ es continua en $[a,b]$ y $f(a)f(b)<0$, el teorema de Bolzano garantiza:",
+      "options": [
+        "Exactamente una raíz de $f$ en $(a,b)$",
+        "Que $f'(c)=0$ en algún punto",
+        "Al menos una raíz de $f$ en $(a,b)$",
+        "Que $f$ es monótona"
+      ],
+      "correctIndex": 2,
+      "explanation": "El cambio de signo asegura al menos una raíz; la unicidad requiere condiciones adicionales.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t6-04",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "question": "La iteración de Newton-Raphson es:",
+      "options": [
+        "$x_{n+1}=x_n+\\dfrac{f(x_n)}{f'(x_n)}$",
+        "$x_{n+1}=\\dfrac{x_n+f(x_n)}{2}$",
+        "$x_{n+1}=x_n-f'(x_n)$",
+        "$x_{n+1}=x_n-\\dfrac{f(x_n)}{f'(x_n)}$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Se sustituye la curva por su tangente y se toma su corte con el eje $X$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t6-05",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "question": "Cuando converge, el método de Newton-Raphson tiene convergencia:",
+      "options": [
+        "Cuadrática",
+        "Lineal",
+        "Logarítmica",
+        "Constante"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cada iteración duplica aproximadamente el número de cifras decimales exactas.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t6-06",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "question": "El método de Newton-Raphson puede fallar si:",
+      "options": [
+        "La función es continua",
+        "La derivada es muy pequeña o el punto inicial está mal elegido",
+        "El intervalo contiene una raíz",
+        "Se usa una calculadora"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cerca de extremos o puntos de inflexión la tangente puede alejarse de la raíz o anular el denominador.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t6-07",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "question": "La regla de Fourier para elegir el punto inicial de Newton indica tomar $x_0$ tal que:",
+      "options": [
+        "$f(x_0)f''(x_0)<0$",
+        "$f(x_0)=0$",
+        "$f(x_0)f''(x_0)>0$",
+        "$f'(x_0)=0$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Se elige el extremo del intervalo donde $f$ y $f''$ tienen el mismo signo.",
+      "difficulty": "dificil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t6-08",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "question": "Si $x_n$ aproxima a la raíz exacta $\\bar x$, el error absoluto es:",
+      "options": [
+        "$\\varepsilon_n=\\bar x+x_n$",
+        "$\\varepsilon_n=|x_n|$",
+        "$\\varepsilon_n=|f(x_n)|$",
+        "$\\varepsilon_n=|\\bar x-x_n|$"
+      ],
+      "correctIndex": 3,
+      "explanation": "El error absoluto es la distancia entre la raíz exacta y la aproximación.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t6-09",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "question": "Se dice que $x_n$ aproxima a $\\bar x$ con $p$ cifras decimales exactas si:",
+      "options": [
+        "$\\varepsilon_n\\le 10^{-p}$",
+        "$\\varepsilon_n\\le p$",
+        "$\\varepsilon_n\\ge 10^{-p}$",
+        "$\\varepsilon_n=10^{p}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "La condición estándar es que el error absoluto no supere $10^{-p}$.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t6-10",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "question": "La cota a posteriori del error viene dada por:",
+      "options": [
+        "$\\varepsilon_n\\le\\dfrac{|f'(x_n)|}{|f(x_n)|}$",
+        "$\\varepsilon_n\\le\\dfrac{|f(x_n)|}{\\min|f'(x)|}$",
+        "$\\varepsilon_n\\le|f(x_n)|$",
+        "$\\varepsilon_n\\le 2^{-n}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Se deduce del teorema del valor medio y es válida para cualquier método.",
+      "difficulty": "dificil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t6-11",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "question": "El polinomio de Taylor de orden $n$ de $f$ en $x_0$ es:",
+      "options": [
+        "$\\displaystyle\\sum_{k=0}^{n}\\dfrac{f^{(k)}(x_0)}{k}(x-x_0)^k$",
+        "$\\displaystyle\\sum_{k=0}^{n}f^{(k)}(x_0)(x-x_0)^k$",
+        "$\\displaystyle\\sum_{k=0}^{n}\\dfrac{f^{(k)}(x_0)}{k!}(x-x_0)^k$",
+        "$\\displaystyle\\sum_{k=0}^{n}\\dfrac{f(x_0)}{k!}(x-x_0)^k$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Los coeficientes son las derivadas sucesivas divididas por el factorial correspondiente.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t6-12",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "question": "El polinomio de Taylor centrado en $x_0=0$ se llama:",
+      "options": [
+        "Polinomio de Lagrange",
+        "Polinomio de Newton",
+        "Polinomio de Simpson",
+        "Polinomio de MacLaurin"
+      ],
+      "correctIndex": 3,
+      "explanation": "El caso particular $x_0=0$ recibe el nombre de desarrollo de MacLaurin.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t6-13",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "question": "El polinomio de Taylor de orden 1, $T_1$, geométricamente es:",
+      "options": [
+        "La recta tangente a la gráfica en $x_0$",
+        "La parábola osculadora",
+        "Una recta vertical",
+        "El eje $X$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$T_1(x)=f(x_0)+f'(x_0)(x-x_0)$ es la recta tangente en $x_0$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t6-14",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "question": "El resto de Lagrange de orden $n$ es:",
+      "options": [
+        "$R_n(x)=\\dfrac{f^{(n)}(c)}{n!}(x-x_0)^{n}$",
+        "$R_n(x)=\\dfrac{f^{(n+1)}(c)}{(n+1)!}(x-x_0)^{n+1}$",
+        "$R_n(x)=f(x)-f(x_0)$",
+        "$R_n(x)=f^{(n+1)}(x)(x-x_0)$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Con $c$ entre $x_0$ y $x$, el resto adopta esa forma lagrangiana.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t6-15",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "question": "Si $|f^{(n+1)}(t)|\\le M$ entre $x_0$ y $x$, entonces el error de Taylor se acota por:",
+      "options": [
+        "$\\dfrac{M}{n!}|x-x_0|^{n}$",
+        "$M|x-x_0|$",
+        "$\\dfrac{M}{(n+1)!}|x-x_0|^{n+1}$",
+        "$\\dfrac{M}{(n+1)}|x-x_0|$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Es la cota que se obtiene al mayorar el resto de Lagrange.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t6-16",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "question": "El desarrollo en serie de MacLaurin de $e^x$ es:",
+      "options": [
+        "$\\displaystyle\\sum_{n=0}^{\\infty}x^n$",
+        "$\\displaystyle\\sum_{n=0}^{\\infty}\\dfrac{x^n}{n}$",
+        "$\\displaystyle\\sum_{n=0}^{\\infty}(-1)^n\\dfrac{x^n}{n!}$",
+        "$\\displaystyle\\sum_{n=0}^{\\infty}\\dfrac{x^n}{n!}$"
+      ],
+      "correctIndex": 3,
+      "explanation": "$e^x=1+x+\\frac{x^2}{2!}+\\frac{x^3}{3!}+\\cdots$ para todo $x$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t6-17",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "question": "El desarrollo en serie de MacLaurin de $\\operatorname{sen} x$ es:",
+      "options": [
+        "$\\displaystyle\\sum_{n=0}^{\\infty}\\dfrac{(-1)^n}{(2n+1)!}x^{2n+1}$",
+        "$\\displaystyle\\sum_{n=0}^{\\infty}\\dfrac{(-1)^n}{(2n)!}x^{2n}$",
+        "$\\displaystyle\\sum_{n=0}^{\\infty}\\dfrac{x^{2n+1}}{(2n+1)!}$",
+        "$\\displaystyle\\sum_{n=0}^{\\infty}\\dfrac{(-1)^n}{n!}x^n$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\operatorname{sen}x=x-\\frac{x^3}{3!}+\\frac{x^5}{5!}-\\cdots$",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t6-18",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "question": "El desarrollo en serie de MacLaurin de $\\cos x$ es:",
+      "options": [
+        "$\\displaystyle\\sum_{n=0}^{\\infty}\\dfrac{(-1)^n}{(2n+1)!}x^{2n+1}$",
+        "$\\displaystyle\\sum_{n=0}^{\\infty}\\dfrac{(-1)^n}{(2n)!}x^{2n}$",
+        "$\\displaystyle\\sum_{n=0}^{\\infty}\\dfrac{x^{2n}}{(2n)!}$",
+        "$\\displaystyle\\sum_{n=0}^{\\infty}(-1)^nx^n$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\cos x=1-\\frac{x^2}{2!}+\\frac{x^4}{4!}-\\cdots$",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t6-19",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "question": "El desarrollo en serie de MacLaurin de $\\ln(1+x)$ es:",
+      "options": [
+        "$\\displaystyle\\sum_{n=1}^{\\infty}\\dfrac{x^n}{n}$, para todo $x$",
+        "$\\displaystyle\\sum_{n=0}^{\\infty}\\dfrac{(-1)^n}{(2n)!}x^{2n}$",
+        "$\\displaystyle\\sum_{n=1}^{\\infty}\\dfrac{(-1)^{n-1}}{n}x^n$, para $-1<x\\le 1$",
+        "$\\displaystyle\\sum_{n=1}^{\\infty}(-1)^{n-1}x^n$, para todo $x$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\ln(1+x)=x-\\frac{x^2}{2}+\\frac{x^3}{3}-\\cdots$, válido para $-1<x\\le1$.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t6-20",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "question": "El polinomio de Taylor de grado 2 de $f(x)=e^x$ en $x_0=0$ es:",
+      "options": [
+        "$1+x+x^2$",
+        "$1+x$",
+        "$x+\\dfrac{x^2}{2}$",
+        "$1+x+\\dfrac{x^2}{2}$"
+      ],
+      "correctIndex": 3,
+      "explanation": "$T_2(x)=1+x+\\frac{x^2}{2!}$.",
+      "difficulty": "facil",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t6-21",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "question": "El polinomio de Taylor de grado 2 de $\\ln(1+x)$ en $x_0=0$ es:",
+      "options": [
+        "$x-\\dfrac{x^2}{2}$",
+        "$x+\\dfrac{x^2}{2}$",
+        "$x-x^2$",
+        "$1+x-\\dfrac{x^2}{2}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$T_2(x)=x-\\frac{x^2}{2}$.",
+      "difficulty": "media",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t6-22",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "question": "Dados $n+1$ nodos distintos, el polinomio de interpolación:",
+      "options": [
+        "No es único",
+        "Es único y de grado a lo sumo $n$",
+        "Siempre es de grado exactamente $n$",
+        "Es único y de grado $n+1$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Existe un único polinomio de grado $\\le n$ que pasa por los $n+1$ puntos.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t6-23",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "question": "Los polinomios base de Lagrange $L_k$ cumplen:",
+      "options": [
+        "$L_k(x_j)=0$ para todo $j$",
+        "$L_k(x_j)=1$ para todo $j$",
+        "$L_k(x_j)=1$ si $j=k$ y $L_k(x_j)=0$ si $j\\neq k$",
+        "$L_k(x_j)=x_j$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Así el polinomio $\\sum y_kL_k$ toma el valor $y_j$ en cada nodo $x_j$.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t6-24",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "question": "El fenómeno de Runge muestra que, al interpolar con más nodos equiespaciados:",
+      "options": [
+        "El error siempre disminuye",
+        "El polinomio deja de ser único",
+        "La función deja de ser continua",
+        "Pueden aparecer oscilaciones y el error puede empeorar cerca de los extremos"
+      ],
+      "correctIndex": 3,
+      "explanation": "Más nodos no garantiza menos error; en los extremos pueden crecer las oscilaciones.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t6-25",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "question": "La regla del trapecio simple para $\\int_a^b f(x)\\,dx$ es:",
+      "options": [
+        "$\\dfrac{b-a}{2}\\bigl(f(a)+f(b)\\bigr)$",
+        "$(b-a)f\\left(\\dfrac{a+b}{2}\\right)$",
+        "$(b-a)f(a)$",
+        "$\\dfrac{b-a}{6}\\bigl(f(a)+4f(m)+f(b)\\bigr)$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aproxima el área por un trapecio de bases $f(a)$ y $f(b)$ y altura $b-a$.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t6-26",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "question": "La regla de Simpson compuesta requiere que el número de subintervalos $n$ sea:",
+      "options": [
+        "Impar",
+        "Par",
+        "Múltiplo de 3",
+        "Cualquiera"
+      ],
+      "correctIndex": 1,
+      "explanation": "Simpson agrupa los subintervalos de dos en dos, por lo que $n$ debe ser par.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t6-27",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "question": "Una serie de potencias centrada en $x_0$ con radio de convergencia $r$:",
+      "options": [
+        "Converge para todo $x$",
+        "Solo converge en $x=x_0$",
+        "Converge absolutamente si $|x-x_0|<r$",
+        "Diverge si $|x-x_0|<r$"
+      ],
+      "correctIndex": 2,
+      "explanation": "El intervalo de convergencia es $(x_0-r,x_0+r)$; en los extremos hay que estudiarlo aparte.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t6-28",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "question": "La serie geométrica $\\displaystyle\\sum_{n=0}^{\\infty}x^n$ suma $\\dfrac{1}{1-x}$ cuando:",
+      "options": [
+        "$|x|>1$",
+        "$x=1$",
+        "Para todo $x$",
+        "$|x|<1$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Su radio de convergencia es 1; fuera de $(-1,1)$ diverge.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t6-29",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "question": "Si $\\rho=\\lim\\left|\\dfrac{a_{n+1}}{a_n}\\right|$, el radio de convergencia de $\\sum a_n(x-x_0)^n$ es:",
+      "options": [
+        "$r=\\dfrac{1}{\\rho}$",
+        "$r=\\rho$",
+        "$r=\\rho^2$",
+        "$r=1-\\rho$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Por el criterio del cociente, la serie converge cuando $\\rho|x-x_0|<1$.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t6-30",
+      "tema": "Tema 6: Métodos numéricos y aproximación",
+      "question": "Una función infinitamente derivable coincide con su serie de Taylor en un intervalo si y solo si:",
+      "options": [
+        "La función es polinómica",
+        "El resto $R_n(x)\\to 0$ cuando $n\\to\\infty$",
+        "La serie converge en algún punto",
+        "$f(0)=0$"
+      ],
+      "correctIndex": 1,
+      "explanation": "La convergencia de la serie no basta: hace falta que el resto tienda a cero.",
+      "difficulty": "dificil",
+      "source": "teoria",
+      "year": "2025-2026"
+    }
+  ]
+}

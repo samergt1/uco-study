@@ -1,0 +1,263 @@
+{
+  "tema": "Cálculo · Tema 4: Integración de varias variables",
+  "type": "test",
+  "source": "teoria",
+  "questions": [
+    {
+      "id": "cal-t4-01",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "question": "Si $f(x,y)\\ge 0$ en $D$, la integral doble $\\displaystyle\\iint_D f(x,y)\\,dA$ representa:",
+      "options": [
+        "El volumen bajo la superficie $z=f(x,y)$ sobre $D$",
+        "El área de $D$",
+        "La longitud de la frontera de $D$",
+        "El valor medio de $f$ en $D$"
+      ],
+      "correctIndex": 0,
+      "explanation": "La integral doble de una función no negativa mide el volumen comprendido entre la superficie y el plano $XY$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t4-02",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "question": "$\\displaystyle\\iint_D 1\\,dA$ es igual a:",
+      "options": [
+        "El perímetro de $D$",
+        "El área de $D$",
+        "El volumen de $D$",
+        "$0$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Integrar la función constante 1 sobre una región plana da su área.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t4-03",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "question": "El teorema de Fubini permite:",
+      "options": [
+        "Sustituir cualquier integral por una serie",
+        "Derivar bajo el signo integral",
+        "Calcular una integral doble mediante integrales iteradas, eligiendo el orden",
+        "Cambiar una integral doble por una de línea"
+      ],
+      "correctIndex": 2,
+      "explanation": "Si $f$ es continua y las integrales iteradas son finitas, coinciden con la integral doble.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t4-04",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "question": "El valor de $\\displaystyle\\iint_{[0,1]\\times[0,1]} xy\\,dA$ es:",
+      "options": [
+        "$\\dfrac12$",
+        "$1$",
+        "$\\dfrac18$",
+        "$\\dfrac14$"
+      ],
+      "correctIndex": 3,
+      "explanation": "La integral se separa: $\\left(\\int_0^1x\\,dx\\right)\\left(\\int_0^1y\\,dy\\right)=\\frac12\\cdot\\frac12=\\frac14$.",
+      "difficulty": "facil",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t4-05",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "question": "El valor de $\\displaystyle\\iint_{[0,1]\\times[0,1]}(x+y)\\,dA$ es:",
+      "options": [
+        "$1$",
+        "$\\dfrac12$",
+        "$2$",
+        "$\\dfrac14$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\int_0^1\\int_0^1(x+y)\\,dy\\,dx=\\int_0^1\\left(x+\\frac12\\right)dx=\\frac12+\\frac12=1$.",
+      "difficulty": "media",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t4-06",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "question": "El valor de $\\displaystyle\\iint_{[0,2]\\times[0,1]} x^2y\\,dA$ es:",
+      "options": [
+        "$\\dfrac23$",
+        "$\\dfrac43$",
+        "$\\dfrac83$",
+        "$2$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\left(\\int_0^2x^2dx\\right)\\left(\\int_0^1y\\,dy\\right)=\\frac83\\cdot\\frac12=\\frac43$.",
+      "difficulty": "media",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t4-07",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "question": "En coordenadas polares, el elemento de área $dA$ es:",
+      "options": [
+        "$dr\\,d\\theta$",
+        "$r^2\\,dr\\,d\\theta$",
+        "$r\\,dr\\,d\\theta$",
+        "$\\dfrac{1}{r}\\,dr\\,d\\theta$"
+      ],
+      "correctIndex": 2,
+      "explanation": "El jacobiano del cambio a polares es $r$, por eso $dA=r\\,dr\\,d\\theta$.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t4-08",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "question": "El cambio a coordenadas polares es:",
+      "options": [
+        "$x=r\\operatorname{sen}\\theta$, $y=r\\cos\\theta$",
+        "$x=r^2\\cos\\theta$, $y=r^2\\operatorname{sen}\\theta$",
+        "$x=r\\theta$, $y=r+\\theta$",
+        "$x=r\\cos\\theta$, $y=r\\operatorname{sen}\\theta$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Las coordenadas polares estándar son $x=r\\cos\\theta$, $y=r\\operatorname{sen}\\theta$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t4-09",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "question": "El valor de $\\displaystyle\\iint_{x^2+y^2\\le 1} 1\\,dA$ es:",
+      "options": [
+        "$\\pi$",
+        "$2\\pi$",
+        "$\\dfrac{\\pi}{2}$",
+        "$1$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Es el área del círculo unidad: $\\pi R^2=\\pi$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t4-10",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "question": "El valor de $\\displaystyle\\iint_{x^2+y^2\\le 1}(x^2+y^2)\\,dA$ es:",
+      "options": [
+        "$\\pi$",
+        "$\\dfrac{\\pi}{2}$",
+        "$\\dfrac{\\pi}{4}$",
+        "$2\\pi$"
+      ],
+      "correctIndex": 1,
+      "explanation": "En polares: $\\int_0^{2\\pi}\\int_0^1 r^2\\cdot r\\,dr\\,d\\theta=2\\pi\\cdot\\frac14=\\frac{\\pi}{2}$.",
+      "difficulty": "media",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t4-11",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "question": "Para una región elíptica se usa $x=ar\\cos\\theta$, $y=br\\operatorname{sen}\\theta$. Su jacobiano es:",
+      "options": [
+        "$r$",
+        "$ab$",
+        "$abr$",
+        "$a^2b^2r$"
+      ],
+      "correctIndex": 2,
+      "explanation": "El determinante del cambio es $ab\\,r$.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t4-12",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "question": "El área de la elipse $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}\\le 1$ es:",
+      "options": [
+        "$2\\pi ab$",
+        "$\\pi(a+b)$",
+        "$\\pi a^2b^2$",
+        "$\\pi ab$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Con polares generalizadas: $\\int_0^{2\\pi}\\int_0^1 ab\\,r\\,dr\\,d\\theta=\\pi ab$.",
+      "difficulty": "media",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t4-13",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "question": "El valor medio de $f$ sobre una región $D$ es:",
+      "options": [
+        "$\\dfrac{1}{\\text{área}(D)}\\displaystyle\\iint_D f\\,dA$",
+        "$\\displaystyle\\iint_D f\\,dA$",
+        "$\\text{área}(D)\\displaystyle\\iint_D f\\,dA$",
+        "$\\dfrac{1}{2}\\displaystyle\\iint_D f\\,dA$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Se promedia la función repartiendo su integral entre el área de la región.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t4-14",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "question": "El volumen bajo $z=1-x^2-y^2$ sobre el disco unidad es:",
+      "options": [
+        "$\\pi$",
+        "$\\dfrac{\\pi}{2}$",
+        "$\\dfrac{\\pi}{4}$",
+        "$\\dfrac{2\\pi}{3}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\int_0^{2\\pi}\\int_0^1(1-r^2)r\\,dr\\,d\\theta=2\\pi\\left(\\frac12-\\frac14\\right)=\\frac{\\pi}{2}$.",
+      "difficulty": "dificil",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t4-15",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "question": "El valor de $\\displaystyle\\iint_D x\\,dA$ sobre el triángulo de vértices $(0,0)$, $(1,0)$ y $(0,1)$ es:",
+      "options": [
+        "$\\dfrac13$",
+        "$\\dfrac12$",
+        "$\\dfrac16$",
+        "$\\dfrac14$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\int_0^1\\int_0^{1-x}x\\,dy\\,dx=\\int_0^1x(1-x)dx=\\frac12-\\frac13=\\frac16$.",
+      "difficulty": "dificil",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t4-16",
+      "tema": "Tema 4: Integración de funciones de varias variables",
+      "question": "El elemento de área de una superficie $z=f(x,y)$ es:",
+      "options": [
+        "$\\sqrt{(f'_x)^2+(f'_y)^2}\\,dA$",
+        "$(1+f'_x+f'_y)\\,dA$",
+        "$|f'_x f'_y|\\,dA$",
+        "$\\sqrt{1+(f'_x)^2+(f'_y)^2}\\,dA$"
+      ],
+      "correctIndex": 3,
+      "explanation": "El área de una superficie se obtiene integrando $\\sqrt{1+f_x^2+f_y^2}$ sobre su proyección.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    }
+  ]
+}

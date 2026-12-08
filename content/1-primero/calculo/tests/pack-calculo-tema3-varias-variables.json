@@ -1,0 +1,423 @@
+{
+  "tema": "Cálculo · Tema 3: Derivación de varias variables",
+  "type": "test",
+  "source": "teoria",
+  "questions": [
+    {
+      "id": "cal-t3-01",
+      "tema": "Tema 3: Derivación de funciones de varias variables",
+      "question": "El dominio de $f(x,y)=\\ln(x+y-1)$ es:",
+      "options": [
+        "$\\{(x,y): x+y>1\\}$",
+        "$\\{(x,y): x+y\\ge 1\\}$",
+        "$\\{(x,y): x+y<1\\}$",
+        "$\\{(x,y): x+y\\neq 1\\}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "El argumento del logaritmo debe ser estrictamente positivo: $x+y-1>0$.",
+      "difficulty": "facil",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t3-02",
+      "tema": "Tema 3: Derivación de funciones de varias variables",
+      "question": "El dominio de $f(x,y,z)=\\sqrt{1-x^2-4y^2-36z^2}$ es:",
+      "options": [
+        "$x^2+4y^2+36z^2<1$",
+        "$x^2+4y^2+36z^2\\le 1$",
+        "$x^2+4y^2+36z^2\\ge 1$",
+        "$x^2+y^2+z^2\\le 1$"
+      ],
+      "correctIndex": 1,
+      "explanation": "El radicando debe ser no negativo: $1-x^2-4y^2-36z^2\\ge 0$.",
+      "difficulty": "media",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t3-03",
+      "tema": "Tema 3: Derivación de funciones de varias variables",
+      "question": "Para $f(x,y)=x^2y^3$, la derivada parcial $\\dfrac{\\partial f}{\\partial x}$ es:",
+      "options": [
+        "$3x^2y^2$",
+        "$2x\\cdot 3y^2$",
+        "$2xy^3$",
+        "$x^2y^2$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Se deriva respecto de $x$ tratando $y$ como constante: $2xy^3$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t3-04",
+      "tema": "Tema 3: Derivación de funciones de varias variables",
+      "question": "Para $f(x,y)=x^2y^3$, la derivada parcial $\\dfrac{\\partial f}{\\partial y}$ es:",
+      "options": [
+        "$2xy^3$",
+        "$2x\\cdot 3y^2$",
+        "$x^2y^2$",
+        "$3x^2y^2$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Se deriva respecto de $y$ tratando $x$ como constante: $3x^2y^2$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t3-05",
+      "tema": "Tema 3: Derivación de funciones de varias variables",
+      "question": "Para $f(x,y)=\\dfrac{x}{y}$, la derivada parcial $\\dfrac{\\partial f}{\\partial x}$ es:",
+      "options": [
+        "$\\dfrac{1}{y}$",
+        "$-\\dfrac{x}{y^2}$",
+        "$\\dfrac{x}{y^2}$",
+        "$-\\dfrac{1}{y}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tratando $y$ como constante, $\\frac{\\partial}{\\partial x}(x/y)=1/y$.",
+      "difficulty": "facil",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t3-06",
+      "tema": "Tema 3: Derivación de funciones de varias variables",
+      "question": "El gradiente de $f(x,y)=x^2+y^2$ en el punto $(1,2)$ es:",
+      "options": [
+        "$(1,2)$",
+        "$(2,4)$",
+        "$(2,2)$",
+        "$(4,2)$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\nabla f=(2x,2y)$, evaluado en $(1,2)$ da $(2,4)$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t3-07",
+      "tema": "Tema 3: Derivación de funciones de varias variables",
+      "question": "El gradiente de $f(x,y)=xy$ en el punto $(2,3)$ es:",
+      "options": [
+        "$(2,3)$",
+        "$(6,6)$",
+        "$(3,2)$",
+        "$(1,1)$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\nabla f=(y,x)$, evaluado en $(2,3)$ da $(3,2)$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t3-08",
+      "tema": "Tema 3: Derivación de funciones de varias variables",
+      "question": "La derivada direccional de $f$ en $P$ según un vector unitario $\\vec u$ es:",
+      "options": [
+        "$\\nabla f(P)\\times\\vec u$",
+        "$|\\nabla f(P)|$",
+        "$f(P+\\vec u)$",
+        "$\\nabla f(P)\\cdot\\vec u$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Si $f$ es diferenciable, $D_{\\vec u}f(P)=\\nabla f(P)\\cdot\\vec u$, con $\\vec u$ unitario.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t3-09",
+      "tema": "Tema 3: Derivación de funciones de varias variables",
+      "question": "El valor máximo de la derivada direccional de $f$ en un punto $P$ es:",
+      "options": [
+        "$|\\nabla f(P)|$",
+        "$\\nabla f(P)\\cdot(1,1)$",
+        "$f(P)$",
+        "$0$"
+      ],
+      "correctIndex": 0,
+      "explanation": "El máximo de $\\nabla f\\cdot\\vec u$ se alcanza cuando $\\vec u$ es paralelo al gradiente y vale $|\\nabla f|$.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t3-10",
+      "tema": "Tema 3: Derivación de funciones de varias variables",
+      "question": "La dirección de máximo crecimiento de $f$ en $P$ es:",
+      "options": [
+        "La perpendicular al gradiente",
+        "La del vector gradiente $\\nabla f(P)$",
+        "La del eje $X$",
+        "La opuesta al gradiente"
+      ],
+      "correctIndex": 1,
+      "explanation": "El gradiente apunta en la dirección de máximo crecimiento; su opuesto, de máximo decrecimiento.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t3-11",
+      "tema": "Tema 3: Derivación de funciones de varias variables",
+      "question": "La dirección en la que la derivada direccional de $f$ es nula es:",
+      "options": [
+        "Paralela al gradiente",
+        "La del eje $X$",
+        "Perpendicular al gradiente",
+        "No existe nunca"
+      ],
+      "correctIndex": 2,
+      "explanation": "Si $\\vec u\\perp\\nabla f$, entonces $D_{\\vec u}f=\\nabla f\\cdot\\vec u=0$.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t3-12",
+      "tema": "Tema 3: Derivación de funciones de varias variables",
+      "question": "En el origen, la función $f(x,y)=x^2+y^2$ tiene:",
+      "options": [
+        "Un máximo local",
+        "Un punto de silla",
+        "Un punto de inflexión",
+        "Un mínimo local"
+      ],
+      "correctIndex": 3,
+      "explanation": "Es un paraboloide abierto hacia arriba: el origen es el mínimo absoluto.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t3-13",
+      "tema": "Tema 3: Derivación de funciones de varias variables",
+      "question": "En el origen, la función $f(x,y)=x^2-y^2$ tiene:",
+      "options": [
+        "Un punto de silla",
+        "Un mínimo local",
+        "Un máximo local",
+        "Un mínimo absoluto"
+      ],
+      "correctIndex": 0,
+      "explanation": "Su Hessiano en el origen tiene determinante $-4<0$, luego es un punto de silla.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t3-14",
+      "tema": "Tema 3: Derivación de funciones de varias variables",
+      "question": "Si en un punto crítico $|H_f|>0$ y $f''_{xx}>0$, entonces hay:",
+      "options": [
+        "Un máximo local",
+        "Un mínimo local",
+        "Un punto de silla",
+        "El criterio no decide"
+      ],
+      "correctIndex": 1,
+      "explanation": "Criterio del Hessiano: determinante positivo y $f''_{xx}>0$ indican mínimo local.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t3-15",
+      "tema": "Tema 3: Derivación de funciones de varias variables",
+      "question": "Si en un punto crítico $|H_f|<0$, entonces hay:",
+      "options": [
+        "Un mínimo local",
+        "Un máximo local",
+        "Un punto de silla",
+        "El criterio no decide"
+      ],
+      "correctIndex": 2,
+      "explanation": "Determinante hessiano negativo implica punto de silla.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t3-16",
+      "tema": "Tema 3: Derivación de funciones de varias variables",
+      "question": "Si en un punto crítico $|H_f|=0$, el criterio del Hessiano:",
+      "options": [
+        "Garantiza un mínimo",
+        "Garantiza un máximo",
+        "Garantiza un punto de silla",
+        "No decide; hay que estudiar el signo de $f(x,y)-f(a,b)$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Con determinante nulo el criterio es inconcluyente y se estudia localmente el signo del incremento.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t3-17",
+      "tema": "Tema 3: Derivación de funciones de varias variables",
+      "question": "Un punto crítico de $f(x,y)$ es aquel en el que:",
+      "options": [
+        "$\\nabla f=\\vec 0$",
+        "$f=0$",
+        "$\\nabla f=(1,1)$",
+        "Existe $f$ pero no sus derivadas parciales"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un punto crítico o estacionario anula todas las derivadas parciales primeras.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t3-18",
+      "tema": "Tema 3: Derivación de funciones de varias variables",
+      "question": "El plano tangente a $z=f(x,y)$ en $(a,b,f(a,b))$ es:",
+      "options": [
+        "$z=f(a,b)+f'_x(a,b)x+f'_y(a,b)y$",
+        "$z-f(a,b)=f'_x(a,b)(x-a)+f'_y(a,b)(y-b)$",
+        "$z=f(a,b)$",
+        "$z=f'_x(a,b)(x-a)+f'_y(a,b)(y-b)$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Es la linealización de $f$ en el punto: $z=f(a,b)+f_x(a,b)(x-a)+f_y(a,b)(y-b)$.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t3-19",
+      "tema": "Tema 3: Derivación de funciones de varias variables",
+      "question": "Un vector normal a la superficie $z=f(x,y)$ en un punto es:",
+      "options": [
+        "$(f'_x,f'_y,1)$",
+        "$(1,1,1)$",
+        "$(f'_x,f'_y,-1)$",
+        "$(-f'_x,-f'_y,-1)$"
+      ],
+      "correctIndex": 2,
+      "explanation": "El vector normal al plano tangente es $(f_x,f_y,-1)$.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t3-20",
+      "tema": "Tema 3: Derivación de funciones de varias variables",
+      "question": "El plano tangente a $z=x^2+y^2$ en $(1,1,2)$ es:",
+      "options": [
+        "$z=2x+2y+2$",
+        "$z=x+y$",
+        "$z=2x+2y$",
+        "$z=2x+2y-2$"
+      ],
+      "correctIndex": 3,
+      "explanation": "$f_x=2x$, $f_y=2y$; en $(1,1)$ valen 2. Así $z-2=2(x-1)+2(y-1)$, es decir, $z=2x+2y-2$.",
+      "difficulty": "media",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t3-21",
+      "tema": "Tema 3: Derivación de funciones de varias variables",
+      "question": "El teorema de Schwarz asegura que:",
+      "options": [
+        "$f''_{xy}=f''_{yx}$ si las derivadas cruzadas son continuas",
+        "$f'_x=f'_y$ siempre",
+        "$f$ es continua si existen las parciales",
+        "El gradiente es constante"
+      ],
+      "correctIndex": 0,
+      "explanation": "Si las derivadas parciales segundas cruzadas son continuas, coinciden.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t3-22",
+      "tema": "Tema 3: Derivación de funciones de varias variables",
+      "question": "Si $F(x,y,z)=0$ define implícitamente $z=z(x,y)$, entonces $\\dfrac{\\partial z}{\\partial x}$ es:",
+      "options": [
+        "$-\\dfrac{F'_z}{F'_x}$",
+        "$-\\dfrac{F'_x}{F'_z}$",
+        "$\\dfrac{F'_x}{F'_z}$",
+        "$-\\dfrac{F'_y}{F'_z}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Derivando $F(x,y,z(x,y))=0$ respecto de $x$: $F_x+F_z z_x=0$, de donde $z_x=-F_x/F_z$.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t3-23",
+      "tema": "Tema 3: Derivación de funciones de varias variables",
+      "question": "En un extremo condicionado de $f$ sujeto a $g(x,y)=0$, el método de Lagrange impone:",
+      "options": [
+        "$\\nabla f=\\vec 0$",
+        "$g=\\lambda f$",
+        "$\\nabla f=\\lambda\\nabla g$",
+        "$\\nabla g=\\vec 0$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Los gradientes son paralelos: $\\nabla f=\\lambda\\nabla g$, junto con $g=0$.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t3-24",
+      "tema": "Tema 3: Derivación de funciones de varias variables",
+      "question": "El máximo de $f(x,y)=2x+y$ sujeto a $x^2+y^2=1$ es:",
+      "options": [
+        "$1$",
+        "$5$",
+        "$\\dfrac{\\sqrt5}{2}$",
+        "$\\sqrt5$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Por Cauchy-Schwarz, $2x+y\\le\\sqrt{2^2+1^2}\\sqrt{x^2+y^2}=\\sqrt5$.",
+      "difficulty": "dificil",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t3-25",
+      "tema": "Tema 3: Derivación de funciones de varias variables",
+      "question": "La existencia de derivadas parciales en un punto:",
+      "options": [
+        "No garantiza la continuidad de la función en ese punto",
+        "Garantiza la continuidad de la función",
+        "Garantiza la diferenciabilidad",
+        "Implica que el punto es crítico"
+      ],
+      "correctIndex": 0,
+      "explanation": "Existen funciones con parciales en un punto que no son continuas allí; la diferenciabilidad sí implica continuidad.",
+      "difficulty": "dificil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t3-26",
+      "tema": "Tema 3: Derivación de funciones de varias variables",
+      "question": "Los puntos críticos de $f(x,y)=x^2+y^2-2x$ son:",
+      "options": [
+        "$(0,0)$, que es un máximo",
+        "$(1,0)$, que es un mínimo",
+        "$(-1,0)$, que es un punto de silla",
+        "No tiene puntos críticos"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\nabla f=(2x-2,2y)=\\vec0$ da $(1,0)$; el Hessiano es definido positivo, luego mínimo.",
+      "difficulty": "media",
+      "source": "boletin",
+      "year": "2025-2026"
+    }
+  ]
+}

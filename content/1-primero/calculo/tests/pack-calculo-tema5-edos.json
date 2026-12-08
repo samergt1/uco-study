@@ -1,0 +1,327 @@
+{
+  "tema": "Cálculo · Tema 5: Ecuaciones diferenciales",
+  "type": "test",
+  "source": "teoria",
+  "questions": [
+    {
+      "id": "cal-t5-01",
+      "tema": "Tema 5: Ecuaciones diferenciales ordinarias",
+      "question": "El orden de la ecuación diferencial $y''+3y'=e^x$ es:",
+      "options": [
+        "$2$",
+        "$1$",
+        "$3$",
+        "$0$"
+      ],
+      "correctIndex": 0,
+      "explanation": "El orden es el de la derivada de mayor orden que aparece: $y''$, es decir, 2.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t5-02",
+      "tema": "Tema 5: Ecuaciones diferenciales ordinarias",
+      "question": "La solución general de una EDO de primer orden contiene:",
+      "options": [
+        "Dos constantes arbitrarias",
+        "Una constante arbitraria",
+        "Ninguna constante",
+        "Una función arbitraria"
+      ],
+      "correctIndex": 1,
+      "explanation": "Al integrar una vez aparece una constante de integración; una solución particular fija su valor.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t5-03",
+      "tema": "Tema 5: Ecuaciones diferenciales ordinarias",
+      "question": "Un problema de valor inicial (o de Cauchy) consiste en:",
+      "options": [
+        "Una EDO sin condiciones",
+        "Una integral definida",
+        "Una EDO junto con una condición inicial $y(x_0)=y_0$",
+        "Un sistema de ecuaciones lineales"
+      ],
+      "correctIndex": 2,
+      "explanation": "Se busca la solución particular que pasa por el punto $(x_0,y_0)$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t5-04",
+      "tema": "Tema 5: Ecuaciones diferenciales ordinarias",
+      "question": "Una EDO de primer orden es de variables separables si puede escribirse como:",
+      "options": [
+        "$y'=g(x)+h(y)$",
+        "$y'+p(x)y=q(x)$",
+        "$y''=g(x)$",
+        "$y'=g(x)h(y)$"
+      ],
+      "correctIndex": 3,
+      "explanation": "La forma separable permite separar $dy/h(y)=g(x)\\,dx$ e integrar cada lado.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t5-05",
+      "tema": "Tema 5: Ecuaciones diferenciales ordinarias",
+      "question": "La solución general de $y'=2x$ es:",
+      "options": [
+        "$y=x^2+C$",
+        "$y=2x+C$",
+        "$y=x^2$",
+        "$y=2+C$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Integrando: $y=\\int 2x\\,dx=x^2+C$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t5-06",
+      "tema": "Tema 5: Ecuaciones diferenciales ordinarias",
+      "question": "La solución general de $y'=3y$ es:",
+      "options": [
+        "$y=3Ce^x$",
+        "$y=Ce^{3x}$",
+        "$y=Ce^{-3x}$",
+        "$y=3x+C$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Es de variables separables: $\\frac{dy}{y}=3dx\\Rightarrow \\ln|y|=3x+C$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t5-07",
+      "tema": "Tema 5: Ecuaciones diferenciales ordinarias",
+      "question": "La ecuación $y'=-ky$ con $k>0$ modela:",
+      "options": [
+        "Un crecimiento exponencial",
+        "Un crecimiento lineal",
+        "Un decrecimiento exponencial",
+        "Una oscilación armónica"
+      ],
+      "correctIndex": 2,
+      "explanation": "Su solución es $y=Ce^{-kt}$, que decrece exponencialmente.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t5-08",
+      "tema": "Tema 5: Ecuaciones diferenciales ordinarias",
+      "question": "Una EDO lineal de primer orden tiene la forma:",
+      "options": [
+        "$y'=y^2$",
+        "$y'=g(x)h(y)$",
+        "$y''+y=0$",
+        "$y'+p(x)y=q(x)$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Es lineal en $y$ y $y'$, con coeficientes funciones de $x$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t5-09",
+      "tema": "Tema 5: Ecuaciones diferenciales ordinarias",
+      "question": "El factor integrante para $y'+p(x)y=q(x)$ es:",
+      "options": [
+        "$\\mu(x)=e^{\\int p(x)\\,dx}$",
+        "$\\mu(x)=\\int p(x)\\,dx$",
+        "$\\mu(x)=e^{\\int q(x)\\,dx}$",
+        "$\\mu(x)=p(x)q(x)$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Con ese factor, el primer miembro se convierte en $(\\mu y)'$.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t5-10",
+      "tema": "Tema 5: Ecuaciones diferenciales ordinarias",
+      "question": "La solución general de $y'+2y=0$ es:",
+      "options": [
+        "$y=Ce^{2x}$",
+        "$y=Ce^{-2x}$",
+        "$y=2x+C$",
+        "$y=C e^{-x}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Es homogénea y separable: $\\frac{dy}{y}=-2dx$, luego $y=Ce^{-2x}$.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t5-11",
+      "tema": "Tema 5: Ecuaciones diferenciales ordinarias",
+      "question": "La solución general de $y'+y=e^x$ es:",
+      "options": [
+        "$y=e^x+Ce^{-x}$",
+        "$y=\\dfrac{e^x}{2}+Ce^{x}$",
+        "$y=\\dfrac{e^x}{2}+Ce^{-x}$",
+        "$y=xe^x+C$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Factor integrante $e^x$: $(e^xy)'=e^{2x}$, luego $e^xy=\\frac{e^{2x}}{2}+C$ y $y=\\frac{e^x}{2}+Ce^{-x}$.",
+      "difficulty": "dificil",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t5-12",
+      "tema": "Tema 5: Ecuaciones diferenciales ordinarias",
+      "question": "La solución del problema $y'=3y$, $y(0)=2$ es:",
+      "options": [
+        "$y=3e^{2x}$",
+        "$y=2e^{-3x}$",
+        "$y=e^{3x}+2$",
+        "$y=2e^{3x}$"
+      ],
+      "correctIndex": 3,
+      "explanation": "La general es $y=Ce^{3x}$; con $y(0)=2$ resulta $C=2$.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t5-13",
+      "tema": "Tema 5: Ecuaciones diferenciales ordinarias",
+      "question": "La solución del problema $y'=2x$, $y(1)=3$ es:",
+      "options": [
+        "$y=x^2+2$",
+        "$y=x^2+3$",
+        "$y=2x+1$",
+        "$y=x^2-2$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$y=x^2+C$ y $y(1)=1+C=3$, de donde $C=2$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t5-14",
+      "tema": "Tema 5: Ecuaciones diferenciales ordinarias",
+      "question": "El teorema de existencia y unicidad para $y'=f(x,y)$ exige que:",
+      "options": [
+        "Solo $f$ sea continua",
+        "$f$ y $\\dfrac{\\partial f}{\\partial y}$ sean continuas en una región",
+        "$f$ sea lineal",
+        "$f$ sea constante"
+      ],
+      "correctIndex": 1,
+      "explanation": "Con $f$ y $f_y$ continuas, por cada punto interior pasa una única curva integral.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t5-15",
+      "tema": "Tema 5: Ecuaciones diferenciales ordinarias",
+      "question": "La ley de enfriamiento de Newton se escribe como:",
+      "options": [
+        "$T'=kT$",
+        "$T'=k(T+T_m)$",
+        "$T'=k(T-T_m)$",
+        "$T'=k\\,T^2$"
+      ],
+      "correctIndex": 2,
+      "explanation": "La velocidad de enfriamiento es proporcional a la diferencia con la temperatura ambiente $T_m$.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t5-16",
+      "tema": "Tema 5: Ecuaciones diferenciales ordinarias",
+      "question": "En la ecuación logística $N'=N(a-bN)$, la capacidad de carga es:",
+      "options": [
+        "$a b$",
+        "$a-b$",
+        "$b$",
+        "$\\dfrac{a}{b}$"
+      ],
+      "correctIndex": 3,
+      "explanation": "El crecimiento se anula cuando $N=a/b$, que es el valor límite de la población.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t5-17",
+      "tema": "Tema 5: Ecuaciones diferenciales ordinarias",
+      "question": "Si una magnitud crece a ritmo proporcional a su cantidad, su solución es:",
+      "options": [
+        "Exponencial, $y=Ce^{kt}$",
+        "Lineal, $y=kt+C$",
+        "Cuadrática, $y=kt^2+C$",
+        "Logarítmica, $y=k\\ln t+C$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$y'=ky$ tiene por solución $y=Ce^{kt}$ (crecimiento exponencial si $k>0$).",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t5-18",
+      "tema": "Tema 5: Ecuaciones diferenciales ordinarias",
+      "question": "Para un decaimiento $y'=-ky$, el tiempo de semivida (mitad de la cantidad inicial) es:",
+      "options": [
+        "$\\dfrac{k}{\\ln 2}$",
+        "$\\dfrac{\\ln 2}{k}$",
+        "$\\dfrac{1}{2k}$",
+        "$2k$"
+      ],
+      "correctIndex": 1,
+      "explanation": "De $e^{-kt}=1/2$ se obtiene $t=\\ln 2/k$.",
+      "difficulty": "media",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t5-19",
+      "tema": "Tema 5: Ecuaciones diferenciales ordinarias",
+      "question": "La carga $q(t)$ de un circuito RC en serie verifica:",
+      "options": [
+        "$Lq'+Rq=E(t)$",
+        "$Rq''+\\dfrac{q}{C}=E(t)$",
+        "$Rq'+\\dfrac{q}{C}=E(t)$",
+        "$Cq'+Rq=E(t)$"
+      ],
+      "correctIndex": 2,
+      "explanation": "La caída de tensión en la resistencia es $Rq'$ y en el condensador $q/C$.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t5-20",
+      "tema": "Tema 5: Ecuaciones diferenciales ordinarias",
+      "question": "La corriente $I(t)$ de un circuito LR en serie verifica:",
+      "options": [
+        "$RI'+LI=E(t)$",
+        "$LI''+RI=E(t)$",
+        "$L I'+\\dfrac{I}{R}=E(t)$",
+        "$LI'+RI=E(t)$"
+      ],
+      "correctIndex": 3,
+      "explanation": "La inductancia aporta $L\\,dI/dt$ y la resistencia $RI$.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    }
+  ]
+}

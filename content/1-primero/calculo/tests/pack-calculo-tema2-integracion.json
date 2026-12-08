@@ -1,0 +1,455 @@
+{
+  "tema": "Cálculo · Tema 2: Integración de una variable",
+  "type": "test",
+  "source": "teoria",
+  "questions": [
+    {
+      "id": "cal-t2-01",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "question": "Para $n\\neq -1$, la integral indefinida $\\displaystyle\\int x^n\\,dx$ vale:",
+      "options": [
+        "$\\dfrac{x^{n+1}}{n+1}+C$",
+        "$n x^{n-1}+C$",
+        "$\\dfrac{x^n}{n}+C$",
+        "$x^{n+1}+C$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Regla de la potencia para integrales: $\\int x^n dx=\\frac{x^{n+1}}{n+1}+C$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t2-02",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "question": "La integral indefinida $\\displaystyle\\int \\dfrac{1}{x}\\,dx$ vale:",
+      "options": [
+        "$\\dfrac{1}{x^2}+C$",
+        "$\\ln|x|+C$",
+        "$-\\ln|x|+C$",
+        "$x\\ln x-x+C$"
+      ],
+      "correctIndex": 1,
+      "explanation": "La primitiva de $1/x$ es $\\ln|x|$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t2-03",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "question": "La integral indefinida $\\displaystyle\\int e^{2x}\\,dx$ vale:",
+      "options": [
+        "$2e^{2x}+C$",
+        "$e^{2x}+C$",
+        "$\\dfrac12 e^{2x}+C$",
+        "$\\dfrac{1}{2x}e^{2x}+C$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Por sustitución $u=2x$: $\\frac12 e^{2x}+C$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t2-04",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "question": "La integral indefinida $\\displaystyle\\int \\cos x\\,dx$ vale:",
+      "options": [
+        "$-\\operatorname{sen} x+C$",
+        "$\\cos x+C$",
+        "$\\tan x+C$",
+        "$\\operatorname{sen} x+C$"
+      ],
+      "correctIndex": 3,
+      "explanation": "La derivada de $\\operatorname{sen} x$ es $\\cos x$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t2-05",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "question": "La integral indefinida $\\displaystyle\\int \\operatorname{sen} x\\,dx$ vale:",
+      "options": [
+        "$-\\cos x+C$",
+        "$\\cos x+C$",
+        "$\\operatorname{sen} x+C$",
+        "$-\\tan x+C$"
+      ],
+      "correctIndex": 0,
+      "explanation": "La derivada de $-\\cos x$ es $\\operatorname{sen} x$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t2-06",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "question": "La integral indefinida $\\displaystyle\\int \\sec^2 x\\,dx$ vale:",
+      "options": [
+        "$\\sec x+C$",
+        "$\\tan x+C$",
+        "$-\\tan x+C$",
+        "$\\ln|\\sec x|+C$"
+      ],
+      "correctIndex": 1,
+      "explanation": "La derivada de $\\tan x$ es $\\sec^2 x$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t2-07",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "question": "La integral indefinida $\\displaystyle\\int \\dfrac{dx}{1+x^2}$ vale:",
+      "options": [
+        "$\\ln(1+x^2)+C$",
+        "$\\arcsen x+C$",
+        "$\\arctan x+C$",
+        "$\\dfrac{1}{1+x^2}+C$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Es una integral inmediata: $\\arctan x+C$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t2-08",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "question": "La integral indefinida $\\displaystyle\\int x e^x\\,dx$ vale:",
+      "options": [
+        "$(x+1)e^x+C$",
+        "$x e^x+C$",
+        "$\\dfrac{x^2}{2}e^x+C$",
+        "$(x-1)e^x+C$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Integrando por partes con $u=x$, $dv=e^x dx$: $xe^x-\\int e^x dx=(x-1)e^x+C$.",
+      "difficulty": "media",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t2-09",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "question": "La integral indefinida $\\displaystyle\\int \\ln x\\,dx$ vale:",
+      "options": [
+        "$x\\ln x-x+C$",
+        "$\\dfrac{1}{x}+C$",
+        "$x\\ln x+x+C$",
+        "$\\dfrac{(\\ln x)^2}{2}+C$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Por partes con $u=\\ln x$, $dv=dx$: $x\\ln x-\\int x\\cdot\\frac1x dx=x\\ln x-x+C$.",
+      "difficulty": "media",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t2-10",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "question": "La integral indefinida $\\displaystyle\\int x\\cos x\\,dx$ vale:",
+      "options": [
+        "$x\\operatorname{sen} x-\\cos x+C$",
+        "$x\\operatorname{sen} x+\\cos x+C$",
+        "$-x\\cos x+\\operatorname{sen} x+C$",
+        "$\\dfrac{x^2}{2}\\operatorname{sen} x+C$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Por partes: $x\\operatorname{sen} x-\\int \\operatorname{sen}x\\,dx=x\\operatorname{sen}x+\\cos x+C$.",
+      "difficulty": "media",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t2-11",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "question": "La integral indefinida $\\displaystyle\\int 2x\\cos(x^2)\\,dx$ vale:",
+      "options": [
+        "$\\cos(x^2)+C$",
+        "$2\\operatorname{sen}(x^2)+C$",
+        "$\\operatorname{sen}(x^2)+C$",
+        "$-\\operatorname{sen}(x^2)+C$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Con $u=x^2$, $du=2x\\,dx$: $\\int\\cos u\\,du=\\operatorname{sen}(x^2)+C$.",
+      "difficulty": "media",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t2-12",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "question": "La integral indefinida $\\displaystyle\\int \\dfrac{x}{x^2+1}\\,dx$ vale:",
+      "options": [
+        "$\\ln(x^2+1)+C$",
+        "$2\\ln(x^2+1)+C$",
+        "$\\arctan x+C$",
+        "$\\dfrac12\\ln(x^2+1)+C$"
+      ],
+      "correctIndex": 3,
+      "explanation": "El numerador es la mitad de la derivada del denominador, de ahí el factor $1/2$.",
+      "difficulty": "media",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t2-13",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "question": "El valor de $\\displaystyle\\int_0^1 x^2\\,dx$ es:",
+      "options": [
+        "$\\dfrac13$",
+        "$\\dfrac12$",
+        "$1$",
+        "$\\dfrac14$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\left[\\frac{x^3}{3}\\right]_0^1=\\frac13$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t2-14",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "question": "El valor de $\\displaystyle\\int_0^{\\pi}\\operatorname{sen} x\\,dx$ es:",
+      "options": [
+        "$0$",
+        "$2$",
+        "$1$",
+        "$\\pi$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$[-\\cos x]_0^{\\pi}=-(-1)-(-1)=2$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t2-15",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "question": "El valor de $\\displaystyle\\int_0^1 e^x\\,dx$ es:",
+      "options": [
+        "$e$",
+        "$1$",
+        "$e-1$",
+        "$e+1$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$[e^x]_0^1=e^1-e^0=e-1$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t2-16",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "question": "El valor de $\\displaystyle\\int_1^e \\dfrac{1}{x}\\,dx$ es:",
+      "options": [
+        "$e$",
+        "$e-1$",
+        "$\\ln e-1$",
+        "$1$"
+      ],
+      "correctIndex": 3,
+      "explanation": "$[\\ln x]_1^e=\\ln e-\\ln 1=1$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t2-17",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "question": "La fórmula de integración por partes es:",
+      "options": [
+        "$\\displaystyle\\int u\\,dv=uv-\\int v\\,du$",
+        "$\\displaystyle\\int u\\,dv=uv+\\int v\\,du$",
+        "$\\displaystyle\\int u\\,dv=\\int u\\,du$",
+        "$\\displaystyle\\int u\\,dv=\\dfrac{u}{v}+C$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Se deduce de la regla del producto: $\\int u\\,dv=uv-\\int v\\,du$.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t2-18",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "question": "Si $F(x)=\\displaystyle\\int_a^x f(t)\\,dt$ con $f$ continua, entonces $F'(x)$ es:",
+      "options": [
+        "$f'(x)$",
+        "$f(x)$",
+        "$F(x)$",
+        "$0$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Teorema fundamental del cálculo: la derivada de la integral acumulada es el integrando.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t2-19",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "question": "Si $F(x)=\\displaystyle\\int_1^{x^2}\\cos t\\,dt$, entonces $F'(x)$ vale:",
+      "options": [
+        "$\\cos(x^2)$",
+        "$2x\\operatorname{sen}(x^2)$",
+        "$2x\\cos(x^2)$",
+        "$\\cos(x^2)-\\cos 1$"
+      ],
+      "correctIndex": 2,
+      "explanation": "TFC más regla de la cadena: $\\cos(x^2)\\cdot 2x$.",
+      "difficulty": "media",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t2-20",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "question": "Si $f(x)\\ge g(x)$ en $[a,b]$, el área encerrada entre ambas gráficas es:",
+      "options": [
+        "$\\displaystyle\\int_a^b \\bigl(g(x)-f(x)\\bigr)\\,dx$",
+        "$\\displaystyle\\int_a^b f(x)g(x)\\,dx$",
+        "$\\displaystyle\\int_a^b \\bigl(f(x)+g(x)\\bigr)\\,dx$",
+        "$\\displaystyle\\int_a^b \\bigl(f(x)-g(x)\\bigr)\\,dx$"
+      ],
+      "correctIndex": 3,
+      "explanation": "El área se obtiene integrando la diferencia de la función superior menos la inferior.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t2-21",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "question": "El área encerrada entre $y=x$ y $y=x^2$ en $[0,1]$ es:",
+      "options": [
+        "$\\dfrac16$",
+        "$\\dfrac12$",
+        "$\\dfrac13$",
+        "$1$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\int_0^1(x-x^2)dx=\\frac12-\\frac13=\\frac16$.",
+      "difficulty": "media",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t2-22",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "question": "El área encerrada entre $y=4$ y $y=x^2$ en $[-2,2]$ es:",
+      "options": [
+        "$\\dfrac{16}{3}$",
+        "$\\dfrac{32}{3}$",
+        "$8$",
+        "$16$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\int_{-2}^{2}(4-x^2)dx=\\left[4x-\\frac{x^3}{3}\\right]_{-2}^{2}=\\frac{32}{3}$.",
+      "difficulty": "dificil",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t2-23",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "question": "El volumen del sólido generado al girar $y=f(x)$ alrededor del eje $X$ en $[a,b]$ es:",
+      "options": [
+        "$2\\pi\\displaystyle\\int_a^b f(x)\\,dx$",
+        "$\\displaystyle\\int_a^b \\bigl(f(x)\\bigr)^2\\,dx$",
+        "$\\pi\\displaystyle\\int_a^b \\bigl(f(x)\\bigr)^2\\,dx$",
+        "$\\pi\\displaystyle\\int_a^b f(x)\\,dx$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Método de los discos: $V=\\pi\\int_a^b f(x)^2 dx$.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t2-24",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "question": "El volumen generado al girar $y=x^2$ alrededor del eje $X$ en $[0,1]$ es:",
+      "options": [
+        "$\\dfrac{\\pi}{3}$",
+        "$\\dfrac{\\pi}{2}$",
+        "$\\pi$",
+        "$\\dfrac{\\pi}{5}$"
+      ],
+      "correctIndex": 3,
+      "explanation": "$V=\\pi\\int_0^1 x^4 dx=\\frac{\\pi}{5}$.",
+      "difficulty": "media",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t2-25",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "question": "El valor medio de $f$ en $[a,b]$ es:",
+      "options": [
+        "$\\dfrac{1}{b-a}\\displaystyle\\int_a^b f(x)\\,dx$",
+        "$\\displaystyle\\int_a^b f(x)\\,dx$",
+        "$\\dfrac{1}{2}\\displaystyle\\int_a^b f(x)\\,dx$",
+        "$f\\left(\\dfrac{a+b}{2}\\right)$"
+      ],
+      "correctIndex": 0,
+      "explanation": "El valor medio es la integral dividida entre la longitud del intervalo.",
+      "difficulty": "facil",
+      "source": "teoria",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t2-26",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "question": "El valor medio de $f(x)=x$ en $[0,2]$ es:",
+      "options": [
+        "$2$",
+        "$1$",
+        "$\\dfrac12$",
+        "$\\dfrac32$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\frac{1}{2}\\int_0^2 x\\,dx=\\frac{1}{2}\\cdot 2=1$.",
+      "difficulty": "facil",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t2-27",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "question": "La integral indefinida $\\displaystyle\\int \\tan x\\,dx$ vale:",
+      "options": [
+        "$\\ln|\\cos x|+C$",
+        "$\\ln|\\operatorname{sen} x|+C$",
+        "$-\\ln|\\cos x|+C$",
+        "$\\sec^2 x+C$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\int\\frac{\\operatorname{sen}x}{\\cos x}dx=-\\ln|\\cos x|+C$.",
+      "difficulty": "media",
+      "source": "boletin",
+      "year": "2025-2026"
+    },
+    {
+      "id": "cal-t2-28",
+      "tema": "Tema 2: Integración de funciones de una variable",
+      "question": "Para resolver una integral con $\\sqrt{a^2-x^2}$ suele usarse el cambio:",
+      "options": [
+        "$x=a\\tan t$",
+        "$x=a\\sec t$",
+        "$x=a\\cosh t$",
+        "$x=a\\operatorname{sen} t$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Con $x=a\\operatorname{sen}t$ se usa $1-\\operatorname{sen}^2t=\\cos^2t$ y desaparece la raíz.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2025-2026"
+    }
+  ]
+}
