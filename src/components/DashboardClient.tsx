@@ -11,7 +11,6 @@ import {
   MapPin,
   PenTool,
   PlusCircle,
-  Sparkles,
   Target,
 } from 'lucide-react';
 import type { StudyRepository } from '@/types/study';
@@ -45,7 +44,6 @@ export function DashboardClient({ repository }: DashboardClientProps) {
 
   const totalNotesAndFiles = repository.notes.length + repository.attachments.length;
   const masteredCount = userState?.masteredQuestionIds.length ?? 0;
-  const wrongCount = userState?.wrongQuestionIds.length ?? 0;
   const solvedExercisesCount = userState
     ? Object.values(userState.exerciseStatus).filter((s) => s === 'resuelto').length
     : 0;
@@ -117,13 +115,6 @@ export function DashboardClient({ repository }: DashboardClientProps) {
               </div>
               <div className="text-2xl font-bold mt-1">{allExercises.length}</div>
               <div className="text-[11px] text-slate-300">{solvedExercisesCount} resueltos</div>
-            </div>
-            <div className="rounded-xl bg-white/10 backdrop-blur border border-white/15 p-3.5">
-              <div className="text-xs text-amber-200 flex items-center gap-1.5">
-                <Sparkles className="w-3.5 h-3.5" /> Para repasar
-              </div>
-              <div className="text-2xl font-bold mt-1">{wrongCount}</div>
-              <div className="text-[11px] text-slate-300">preguntas falladas</div>
             </div>
           </div>
         </div>

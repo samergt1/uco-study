@@ -8,12 +8,12 @@
       "tema": "Tema 1: Estadística descriptiva y regresión",
       "question": "La media aritmética de un conjunto de datos es:",
       "options": [
-        "El valor que más se repite",
         "La suma de los datos dividida entre el número de datos",
+        "El valor que más se repite",
         "El valor central al ordenar los datos",
         "La diferencia entre el mayor y el menor"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Media = (Σxᵢ)/n. La moda es el valor más frecuente, la mediana el central y el rango la diferencia max−min.",
       "difficulty": "facil",
       "source": "teoria",
@@ -24,12 +24,12 @@
       "tema": "Tema 1: Estadística descriptiva y regresión",
       "question": "La mediana de un conjunto de datos es:",
       "options": [
-        "El valor central cuando los datos están ordenados",
         "La suma de los datos entre n",
+        "El valor central cuando los datos están ordenados",
         "El dato más frecuente",
         "La raíz de la varianza"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "La mediana divide los datos ordenados en dos mitades iguales (50 % por debajo y 50 % por encima).",
       "difficulty": "facil",
       "source": "teoria",
@@ -40,12 +40,12 @@
       "tema": "Tema 1: Estadística descriptiva y regresión",
       "question": "La desviación típica es:",
       "options": [
-        "La raíz cuadrada de la varianza",
         "El cuadrado de la media",
         "La diferencia entre cuartiles",
+        "La raíz cuadrada de la varianza",
         "La suma de las desviaciones"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "σ = √σ². Mide la dispersión en las mismas unidades que los datos.",
       "difficulty": "media",
       "source": "teoria",
@@ -55,8 +55,13 @@
       "id": "est-t2-04",
       "tema": "Tema 2: Probabilidad y teorema de Bayes",
       "question": "La probabilidad del suceso complementario de A, $P(A^c)$, es:",
-      "options": ["$1 - P(A)$", "$P(A)$", "$P(A)/2$", "$1/P(A)$"],
-      "correctIndex": 0,
+      "options": [
+        "$P(A)$",
+        "$P(A)/2$",
+        "$1/P(A)$",
+        "$1 - P(A)$"
+      ],
+      "correctIndex": 3,
       "explanation": "P(A^c) = 1 − P(A). La probabilidad total del espacio muestral es 1.",
       "difficulty": "facil",
       "source": "teoria",
@@ -83,12 +88,12 @@
       "tema": "Tema 2: Probabilidad y teorema de Bayes",
       "question": "El teorema de Bayes permite calcular:",
       "options": [
-        "$P(A|B)$ a partir de $P(B|A)$ y las probabilidades previas",
         "La media de una variable",
+        "$P(A|B)$ a partir de $P(B|A)$ y las probabilidades previas",
         "La varianza de una muestra",
         "El tamaño de la población"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Bayes: P(A|B) = P(B|A)P(A)/P(B). Actualiza la probabilidad de una hipótesis con nueva evidencia.",
       "difficulty": "media",
       "source": "teoria",
@@ -99,12 +104,12 @@
       "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
       "question": "La distribución Binomial modela:",
       "options": [
-        "El número de éxitos en n ensayos independientes con dos resultados posibles",
         "El tiempo entre dos sucesos",
         "Una variable continua simétrica",
+        "El número de éxitos en n ensayos independientes con dos resultados posibles",
         "La suma de variables uniformes"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Binomial(n, p) cuenta éxitos en n ensayos de Bernoulli independientes con probabilidad de éxito p.",
       "difficulty": "media",
       "source": "teoria",
@@ -115,12 +120,12 @@
       "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
       "question": "La distribución de Poisson se usa habitualmente para modelar:",
       "options": [
-        "El número de ocurrencias de un suceso en un intervalo de tiempo o espacio",
         "La altura de personas",
         "Una variable binaria",
-        "Una media muestral"
+        "Una media muestral",
+        "El número de ocurrencias de un suceso en un intervalo de tiempo o espacio"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Poisson(λ) modela conteos de sucesos raros e independientes en un intervalo, con media λ.",
       "difficulty": "media",
       "source": "teoria",
@@ -147,12 +152,12 @@
       "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
       "question": "Un intervalo de confianza del 95 % para la media indica:",
       "options": [
-        "Que en el 95 % de las muestras el intervalo contendría el verdadero parámetro",
         "Que el 95 % de los datos están dentro del intervalo",
+        "Que en el 95 % de las muestras el intervalo contendría el verdadero parámetro",
         "Que la media es exactamente el centro con probabilidad 1",
         "Que el error es siempre cero"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "El nivel de confianza se refiere al método: si repitiéramos el muestreo, ~95 % de los intervalos contendrían el parámetro poblacional.",
       "difficulty": "media",
       "source": "teoria",
@@ -163,12 +168,12 @@
       "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
       "question": "En un contraste de hipótesis, el nivel de significación $\\alpha$ representa:",
       "options": [
-        "La probabilidad de rechazar la hipótesis nula cuando es verdadera (error tipo I)",
         "La probabilidad de aceptar la nula siendo falsa",
         "La media de la muestra",
+        "La probabilidad de rechazar la hipótesis nula cuando es verdadera (error tipo I)",
         "El tamaño de la población"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "α es la probabilidad de cometer error tipo I (rechazar H₀ siendo cierta). β es la de error tipo II.",
       "difficulty": "media",
       "source": "teoria",
@@ -179,12 +184,12 @@
       "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
       "question": "Al aumentar el tamaño de la muestra, el error estándar de la media:",
       "options": [
-        "Disminuye",
         "Aumenta",
         "No cambia",
-        "Se vuelve infinito"
+        "Se vuelve infinito",
+        "Disminuye"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "El error estándar es σ/√n: crece con σ y disminuye al aumentar n. Por eso muestras mayores dan estimaciones más precisas.",
       "difficulty": "media",
       "source": "teoria",

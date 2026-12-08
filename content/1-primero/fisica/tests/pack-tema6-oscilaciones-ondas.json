@@ -21,12 +21,12 @@
       "tema": "Tema 6: Oscilaciones y Ondas (m.a.s., amortiguamiento y ondas)",
       "question": "En un m.a.s., ¿en qué posición alcanza la energía cinética su valor máximo?",
       "options": [
-        "En la posición de equilibrio ($x = 0$)",
         "En la elongación máxima $+A$",
+        "En la posición de equilibrio ($x = 0$)",
         "En la elongación máxima $-A$",
         "En el punto donde la energía potencial es máxima"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "En los extremos ($x = \\pm A$) la velocidad es cero y toda la energía es potencial. Al pasar por $x = 0$, la energía potencial es nula y toda se convierte en cinética.",
       "difficulty": "facil",
       "source": "examen",
@@ -37,12 +37,12 @@
       "tema": "Tema 6: Oscilaciones y Ondas (m.a.s., amortiguamiento y ondas)",
       "question": "¿Cuál es la expresión de la frecuencia angular $\\omega$ para un sistema masa-muelle?",
       "options": [
-        "$\\omega = \\sqrt{k/m}$",
         "$\\omega = k/m$",
         "$\\omega = 2\\pi/f$",
+        "$\\omega = \\sqrt{k/m}$",
         "$\\omega = \\sqrt{m/k}$"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Surge al resolver la ecuación diferencial del m.a.s.: $\\frac{d^2x}{dt^2} = -(k/m)x$, donde se define $\\omega^2 = k/m$.",
       "difficulty": "facil",
       "source": "examen",
@@ -53,12 +53,12 @@
       "tema": "Tema 6: Oscilaciones y Ondas (m.a.s., amortiguamiento y ondas)",
       "question": "¿Qué relación define a un sistema oscilatorio subamortiguado?",
       "options": [
-        "$\\gamma < \\omega_0$",
         "$\\gamma = \\omega_0$",
         "$\\gamma > \\omega_0$",
-        "$\\gamma = 0$"
+        "$\\gamma = 0$",
+        "$\\gamma < \\omega_0$"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Cuando el coeficiente de amortiguación $\\gamma$ es menor que la frecuencia natural $\\omega_0$, el sistema oscila con una amplitud que decrece exponencialmente.",
       "difficulty": "facil",
       "source": "examen",
@@ -85,12 +85,12 @@
       "tema": "Tema 6: Oscilaciones y Ondas (m.a.s., amortiguamiento y ondas)",
       "question": "¿Qué tipo de onda no requiere de un medio material para su propagación?",
       "options": [
-        "Onda electromagnética",
         "Onda mecánica",
+        "Onda electromagnética",
         "Onda transversal mecánica",
         "Onda longitudinal"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "A diferencia de las ondas mecánicas (sonido, muelles) que requieren medio elástico, las electromagnéticas pueden propagarse en el vacío.",
       "difficulty": "facil",
       "source": "examen",
@@ -101,12 +101,12 @@
       "tema": "Tema 6: Oscilaciones y Ondas (m.a.s., amortiguamiento y ondas)",
       "question": "¿Cuál es la fórmula del coeficiente de amortiguación $\\gamma$ en función del parámetro de rozamiento $b$ y la masa $m$?",
       "options": [
-        "$\\gamma = \\frac{b}{2m}$",
         "$\\gamma = \\frac{2b}{m}$",
         "$\\gamma = b \\cdot m$",
+        "$\\gamma = \\frac{b}{2m}$",
         "$\\gamma = \\sqrt{\\frac{b}{m}}$"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "En la ecuación del oscilador amortiguado $\\ddot{x} + 2\\gamma\\dot{x} + \\omega_0^2 x = 0$ con $F_{\\text{roz}} = -b\\dot{x}$, se cumple $2\\gamma = b/m \\implies \\gamma = b/(2m)$.",
       "difficulty": "media",
       "source": "teoria"
@@ -116,12 +116,12 @@
       "tema": "Tema 6: Oscilaciones y Ondas (m.a.s., amortiguamiento y ondas)",
       "question": "¿Cuál es la relación correcta entre velocidad de propagación $v_{\\text{prop}}$, longitud de onda $\\lambda$ y periodo $T$?",
       "options": [
-        "$v_{\\text{prop}} = \\frac{\\lambda}{T}$",
         "$v_{\\text{prop}} = \\lambda \\cdot T$",
         "$v_{\\text{prop}} = \\frac{T}{\\lambda}$",
-        "$v_{\\text{prop}} = \\frac{2\\pi\\lambda}{T}$"
+        "$v_{\\text{prop}} = \\frac{2\\pi\\lambda}{T}$",
+        "$v_{\\text{prop}} = \\frac{\\lambda}{T}$"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "La onda recorre una distancia $\\lambda$ en un periodo $T$, luego $v_{\\text{prop}} = \\lambda/T = \\lambda \\cdot f$.",
       "difficulty": "facil",
       "source": "teoria"
@@ -146,8 +146,13 @@
       "id": "fis-t1-02",
       "tema": "Tema 1: Campos vectoriales, flujo, rotacional y divergencia",
       "question": "Para $\\vec{F} = x^2\\vec{i} + y^2\\vec{j} + z\\vec{k}$, el flujo a través del rectángulo paralelo al plano $XY$ en $z = 2$, con $x \\in [0, 2]$ e $y \\in [1, 4]$, vale:",
-      "options": ["$12$", "$10$", "$6$", "$6000$"],
-      "correctIndex": 0,
+      "options": [
+        "$10$",
+        "$12$",
+        "$6$",
+        "$6000$"
+      ],
+      "correctIndex": 1,
       "explanation": "Con $d\\vec{S} = dx\\,dy\\,\\vec{k}$, tenemos $\\vec{F}\\cdot d\\vec{S} = z\\,dx\\,dy = 2\\,dx\\,dy$. El área es $(2-0)(4-1) = 6$, luego $\\Phi = 2 \\cdot 6 = 12$.",
       "difficulty": "media",
       "source": "examen",
@@ -158,12 +163,12 @@
       "tema": "Tema 1: Campos vectoriales, flujo, rotacional y divergencia",
       "question": "¿Qué condición matemática define a un campo vectorial $\\vec{A}$ como solenoidal?",
       "options": [
-        "$\\nabla \\cdot \\vec{A} = 0$",
         "$\\nabla \\times \\vec{A} = \\vec{0}$",
         "$\\vec{A} = -\\nabla V$",
+        "$\\nabla \\cdot \\vec{A} = 0$",
         "$\\oint \\vec{A}\\cdot d\\vec{r} = 0$"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Un campo es solenoidal cuando su divergencia es nula en todo punto ($\\nabla \\cdot \\vec{A} = 0$). Si su rotacional es nulo, es irrotacional/conservativo.",
       "difficulty": "facil",
       "source": "teoria"
@@ -172,8 +177,13 @@
       "id": "fis-t3-01",
       "tema": "Tema 3: Condensadores, capacidad y energía electrostática",
       "question": "Si conectamos un condensador de $3\\,\\mu\\text{F}$ en serie con uno de $6\\,\\mu\\text{F}$, y esa rama en paralelo con otro de $2\\,\\mu\\text{F}$, la capacidad equivalente total es:",
-      "options": ["$4\\,\\mu\\text{F}$", "$2\\,\\mu\\text{F}$", "$11\\,\\mu\\text{F}$", "$4.5\\,\\mu\\text{F}$"],
-      "correctIndex": 0,
+      "options": [
+        "$2\\,\\mu\\text{F}$",
+        "$11\\,\\mu\\text{F}$",
+        "$4.5\\,\\mu\\text{F}$",
+        "$4\\,\\mu\\text{F}$"
+      ],
+      "correctIndex": 3,
       "explanation": "En serie: $C_s = \\frac{3 \\cdot 6}{3 + 6} = 2\\,\\mu\\text{F}$. En paralelo con el de $2\\,\\mu\\text{F}$: $C_{\\text{eq}} = 2 + 2 = 4\\,\\mu\\text{F}$.",
       "difficulty": "facil",
       "source": "examen",

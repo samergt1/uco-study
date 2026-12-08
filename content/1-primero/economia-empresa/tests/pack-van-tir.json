@@ -21,12 +21,12 @@
       "tema": "Tema 2: Balance, cuenta de resultados y ratios",
       "question": "¿Cuál es la ecuación fundamental del patrimonio en contabilidad?",
       "options": [
-        "$\\text{Activo} = \\text{Patrimonio Neto} + \\text{Pasivo}$",
         "$\\text{Activo} = \\text{Pasivo} - \\text{Patrimonio Neto}$",
+        "$\\text{Activo} = \\text{Patrimonio Neto} + \\text{Pasivo}$",
         "$\\text{Beneficio} = \\text{Activo} - \\text{Pasivo}$",
         "$\\text{Patrimonio Neto} = \\text{Activo} + \\text{Pasivo}$"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Todo lo que la empresa posee (Activo) se financia con recursos propios (Patrimonio Neto) o ajenos (Pasivo).",
       "difficulty": "facil",
       "source": "teoria"

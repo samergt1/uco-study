@@ -4,7 +4,12 @@
       "id": "est-t2-01",
       "tema": "Tema 2: Probabilidad y teorema de Bayes",
       "question": "Si $A$ y $B$ son sucesos independientes con $P(A) = 0.4$ y $P(B) = 0.5$, ¿cuánto vale $P(A \\cup B)$?",
-      "options": ["$0.7$", "$0.9$", "$0.2$", "$0.5$"],
+      "options": [
+        "$0.7$",
+        "$0.9$",
+        "$0.2$",
+        "$0.5$"
+      ],
       "correctIndex": 0,
       "explanation": "Al ser independientes, $P(A \\cap B) = P(A)P(B) = 0.2$. Luego $P(A \\cup B) = P(A) + P(B) - P(A \\cap B) = 0.4 + 0.5 - 0.2 = 0.7$.",
       "difficulty": "facil",
@@ -16,12 +21,12 @@
       "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
       "question": "En una distribución Binomial $X \\sim B(n = 20, p = 0.25)$, ¿cuál es su esperanza $E[X]$ y su varianza $\\text{Var}(X)$?",
       "options": [
-        "$E[X] = 5$, $\\text{Var}(X) = 3.75$",
         "$E[X] = 5$, $\\text{Var}(X) = 5$",
+        "$E[X] = 5$, $\\text{Var}(X) = 3.75$",
         "$E[X] = 4$, $\\text{Var}(X) = 3$",
         "$E[X] = 15$, $\\text{Var}(X) = 3.75$"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Para una Binomial $B(n,p)$: $E[X] = np = 20 \\cdot 0.25 = 5$ y $\\text{Var}(X) = np(1-p) = 5 \\cdot 0.75 = 3.75$.",
       "difficulty": "facil",
       "source": "boletin"
@@ -31,12 +36,12 @@
       "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
       "question": "En un contraste de hipótesis con nivel de significación $\\alpha = 0.05$, ¿cuándo se rechaza la hipótesis nula $H_0$?",
       "options": [
-        "Cuando el $p$-valor $< 0.05$",
         "Cuando el $p$-valor $> 0.05$",
         "Cuando la media muestral es cero",
+        "Cuando el $p$-valor $< 0.05$",
         "Siempre que el tamaño muestral $n > 30$"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Si $p\\text{-valor} \\le \\alpha$, la evidencia muestral hace improbable que $H_0$ sea cierta y se rechaza $H_0$.",
       "difficulty": "facil",
       "source": "teoria"

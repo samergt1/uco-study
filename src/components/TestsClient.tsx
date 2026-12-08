@@ -36,7 +36,7 @@ import {
 } from '@/lib/study-storage';
 import { RichText } from '@/components/RichText';
 
-type RepeatStrategy = 'smart' | 'unseen' | 'wrong' | 'all';
+type RepeatStrategy = 'smart' | 'unseen' | 'all';
 type FeedbackMode = 'instant' | 'exam';
 type PenaltyMode = 0 | 0.25 | 0.33;
 type StudyMode = 'normal' | 'reinforce';
@@ -130,7 +130,7 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
   const [sourceFilter, setSourceFilter] = useState<'all' | QuestionSource>('all');
   const [difficultyFilter, setDifficultyFilter] = useState<'all' | Difficulty>('all');
   const [repeatStrategy, setRepeatStrategy] = useState<RepeatStrategy>('smart');
-  const [questionCount, setQuestionCount] = useState<number>(10);
+  const [questionCount, setQuestionCount] = useState<number>(0);
   const [shuffleOptions, setShuffleOptions] = useState<boolean>(true);
   const [feedbackMode, setFeedbackMode] = useState<FeedbackMode>('instant');
   const [penalty, setPenalty] = useState<PenaltyMode>(0.25);
@@ -205,10 +205,6 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
     () => matchingPool.filter((q) => !seenSet.has(q.id)),
     [matchingPool, seenSet]
   );
-  const wrongInPool = useMemo(
-    () => matchingPool.filter((q) => wrongSet.has(q.id)),
-    [matchingPool, wrongSet]
-  );
 
   const handleToggleTema = (tema: string) => {
     setSelectedTemas((prev) =>
@@ -220,8 +216,6 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
     let selected: TestQuestion[] = [];
     if (repeatStrategy === 'unseen') {
       selected = shuffleArray(unseenInPool);
-    } else if (repeatStrategy === 'wrong') {
-      selected = shuffleArray(wrongInPool);
     } else if (repeatStrategy === 'smart') {
       // Unseen first, then failed, then previously seen
       const unseen = shuffleArray(matchingPool.filter((q) => !seenSet.has(q.id)));
@@ -316,23 +310,6 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
 
   const handleResetPoolHistory = () => {
     resetSeenForIds(matchingPool.map((q) => q.id));
-  };
-
-  const handleRepeatWrong = () => {
-    if (!activeQuiz) return;
-    const failed = activeQuiz.filter((q) => {
-      const chosen = answers[q.id];
-      return chosen !== undefined && chosen !== null && chosen !== q.shuffledCorrectIndex;
-    });
-    if (!failed.length) return;
-    setActiveQuiz(failed);
-    setCurrentIndex(0);
-    setAnswers({});
-    setFlagged({});
-    setReinforced({});
-    setQuizFinished(false);
-    setQuizStartedAt(Date.now());
-    setElapsedSec(0);
   };
 
   // Cronómetro del test en curso
@@ -446,15 +423,6 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
                 </p>
               </div>
               <div className="flex flex-wrap gap-2 sm:flex-col sm:items-stretch">
-                {wrong > 0 && (
-                  <button
-                    onClick={handleRepeatWrong}
-                    className="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-white text-sm font-semibold cursor-pointer transition-colors"
-                  >
-                    <RotateCcw className="w-4 h-4" />
-                    Repetir falladas ({wrong})
-                  </button>
-                )}
                 <button
                   onClick={handleStartQuiz}
                   className="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white text-sm font-semibold cursor-pointer transition-colors shadow-sm"
@@ -1012,10 +980,6 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
                 <span className="text-slate-600">Aún sin ver (nuevas):</span>
                 <strong className="text-emerald-700">{unseenInPool.length}</strong>
               </div>
-              <div className="flex justify-between">
-                <span className="text-slate-600">Falladas para repasar:</span>
-                <strong className="text-rose-700">{wrongInPool.length}</strong>
-              </div>
               {matchingPool.length > 0 && unseenInPool.length === 0 && (
                 <button
                   onClick={handleResetPoolHistory}
@@ -1037,7 +1001,6 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
               >
                 <option value="smart">Inteligente (no vistas primero)</option>
                 <option value="unseen">Solo preguntas nuevas sin ver</option>
-                <option value="wrong">Solo preguntas falladas</option>
                 <option value="all">Todas mezcladas al azar</option>
               </select>
             </div>
@@ -1131,10 +1094,7 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
             ) : (
               <button
                 onClick={handleStartQuiz}
-                disabled={
-                  (repeatStrategy === 'unseen' && unseenInPool.length === 0) ||
-                  (repeatStrategy === 'wrong' && wrongInPool.length === 0)
-                }
+                disabled={repeatStrategy === 'unseen' && unseenInPool.length === 0}
                 className="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 disabled:opacity-50 disabled:cursor-not-allowed text-white font-bold text-sm shadow-lg shadow-emerald-600/25 cursor-pointer transition-all hover:-translate-y-0.5 active:translate-y-0"
               >
                 <Play className="w-4 h-4 fill-white" />

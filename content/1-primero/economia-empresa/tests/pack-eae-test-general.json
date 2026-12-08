@@ -6,8 +6,13 @@
       "id": "eae-01",
       "tema": "Tema 1: La ciencia económica de la empresa",
       "question": "El objeto formal de una ciencia se refiere a:",
-      "options": ["Los hechos que estudia", "La perspectiva desde la que estudia esos hechos", "Los instrumentos que utiliza", "Sus resultados económicos"],
-      "correctIndex": 1,
+      "options": [
+        "La perspectiva desde la que estudia esos hechos",
+        "Los hechos que estudia",
+        "Los instrumentos que utiliza",
+        "Sus resultados económicos"
+      ],
+      "correctIndex": 0,
       "explanation": "El objeto material son los hechos o fenómenos estudiados; el formal es la perspectiva desde la que se estudian.",
       "difficulty": "facil",
       "source": "teoria"
@@ -16,8 +21,13 @@
       "id": "eae-02",
       "tema": "Tema 1: La ciencia económica de la empresa",
       "question": "La eficiencia técnica relaciona principalmente:",
-      "options": ["Valor de outputs y valor de inputs", "Resultado y capital", "Outputs e inputs", "Beneficio e inversión"],
-      "correctIndex": 2,
+      "options": [
+        "Valor de outputs y valor de inputs",
+        "Outputs e inputs",
+        "Resultado y capital",
+        "Beneficio e inversión"
+      ],
+      "correctIndex": 1,
       "explanation": "La eficiencia técnica compara cantidades físicas de salidas y entradas; la económica compara sus valores monetarios.",
       "difficulty": "facil",
       "source": "teoria"
@@ -26,8 +36,13 @@
       "id": "eae-03",
       "tema": "Tema 1: La ciencia económica de la empresa",
       "question": "La función de la empresa que consiste en pagar a los factores antes de vender el producto es la función de:",
-      "options": ["Dirección", "Descuento o anticipo", "Innovación", "Control"],
-      "correctIndex": 1,
+      "options": [
+        "Dirección",
+        "Innovación",
+        "Descuento o anticipo",
+        "Control"
+      ],
+      "correctIndex": 2,
       "explanation": "La empresa retribuye a los factores de producción antes de recuperar el capital mediante la venta: es la función de descuento o anticipo.",
       "difficulty": "media",
       "source": "teoria"
@@ -36,8 +51,13 @@
       "id": "eae-04",
       "tema": "Tema 1: La ciencia económica de la empresa",
       "question": "Los factores activos de la empresa están representados por:",
-      "options": ["Los bienes materiales", "Los recursos financieros", "Las personas", "Las existencias"],
-      "correctIndex": 2,
+      "options": [
+        "Los bienes materiales",
+        "Los recursos financieros",
+        "Las existencias",
+        "Las personas"
+      ],
+      "correctIndex": 3,
       "explanation": "Los factores pasivos son los bienes y recursos materiales/financieros; los activos son las personas (propietarios, directivos y trabajadores).",
       "difficulty": "facil",
       "source": "teoria"
@@ -46,7 +66,12 @@
       "id": "eae-05",
       "tema": "Tema 1: La ciencia económica de la empresa",
       "question": "Según Schumpeter, el empresario destaca por su papel:",
-      "options": ["Innovador", "Exclusivamente financiero", "De trabajador manual", "De auditor"],
+      "options": [
+        "Innovador",
+        "Exclusivamente financiero",
+        "De trabajador manual",
+        "De auditor"
+      ],
       "correctIndex": 0,
       "explanation": "Schumpeter considera al empresario innovador como motor del desarrollo económico capitalista.",
       "difficulty": "facil",
@@ -56,7 +81,12 @@
       "id": "eae-06",
       "tema": "Tema 1: La ciencia económica de la empresa",
       "question": "En una sociedad anónima, el capital se divide en:",
-      "options": ["Participaciones no negociables", "Acciones", "Aportaciones laborales únicamente", "Bonos de consumo"],
+      "options": [
+        "Participaciones no negociables",
+        "Acciones",
+        "Aportaciones laborales únicamente",
+        "Bonos de consumo"
+      ],
       "correctIndex": 1,
       "explanation": "En la S.A. el capital se divide en acciones, títulos negociables; en la S.L. se divide en participaciones no negociables.",
       "difficulty": "facil",
@@ -66,8 +96,13 @@
       "id": "eae-07",
       "tema": "Tema 2: Principales teorías de la administración",
       "question": "La escuela clásica concede especial importancia a:",
-      "options": ["La estructura, la división del trabajo y la eficiencia", "Las emociones exclusivamente", "La improvisación", "La ausencia de jerarquía"],
-      "correctIndex": 0,
+      "options": [
+        "Las emociones exclusivamente",
+        "La improvisación",
+        "La estructura, la división del trabajo y la eficiencia",
+        "La ausencia de jerarquía"
+      ],
+      "correctIndex": 2,
       "explanation": "Taylor y Fayol buscan la eficiencia mediante la racionalización del trabajo y el diseño formal de la estructura.",
       "difficulty": "facil",
       "source": "teoria"
@@ -76,8 +111,13 @@
       "id": "eae-08",
       "tema": "Tema 2: Principales teorías de la administración",
       "question": "La escuela de relaciones humanas subraya:",
-      "options": ["Solo los incentivos monetarios", "La influencia de los grupos y las relaciones sociales", "La automatización completa", "La inexistencia de liderazgo"],
-      "correctIndex": 1,
+      "options": [
+        "Solo los incentivos monetarios",
+        "La automatización completa",
+        "La inexistencia de liderazgo",
+        "La influencia de los grupos y las relaciones sociales"
+      ],
+      "correctIndex": 3,
       "explanation": "Mayo y sus colaboradores mostraron que las normas sociales del grupo y las relaciones humanas influyen en el rendimiento.",
       "difficulty": "facil",
       "source": "teoria"
@@ -86,7 +126,12 @@
       "id": "eae-09",
       "tema": "Tema 2: Principales teorías de la administración",
       "question": "El modelo burocrático de Weber se caracteriza por:",
-      "options": ["Normas formales y jerarquía", "Ausencia de procedimientos", "Autoridad basada solo en carisma", "Eliminación de la especialización"],
+      "options": [
+        "Normas formales y jerarquía",
+        "Ausencia de procedimientos",
+        "Autoridad basada solo en carisma",
+        "Eliminación de la especialización"
+      ],
       "correctIndex": 0,
       "explanation": "Weber describe la burocracia como una organización legal-racional: normas escritas, jerarquía, división del trabajo, procedimientos y selección por mérito.",
       "difficulty": "facil",
@@ -96,7 +141,12 @@
       "id": "eae-10",
       "tema": "Tema 2: Principales teorías de la administración",
       "question": "El enfoque de sistemas entiende la empresa como:",
-      "options": ["Un elemento aislado", "Un conjunto de elementos interrelacionados", "Una suma de máquinas sin relaciones", "Un mercado financiero"],
+      "options": [
+        "Un elemento aislado",
+        "Un conjunto de elementos interrelacionados",
+        "Una suma de máquinas sin relaciones",
+        "Un mercado financiero"
+      ],
       "correctIndex": 1,
       "explanation": "La empresa es un sistema abierto formado por subsistemas interrelacionados que interactúan con el entorno.",
       "difficulty": "facil",
@@ -106,8 +156,13 @@
       "id": "eae-11",
       "tema": "Tema 2: Principales teorías de la administración",
       "question": "El enfoque contingente sostiene que:",
-      "options": ["Existe una única forma óptima de administrar", "La administración depende de las circunstancias", "La estructura nunca debe cambiar", "El entorno carece de importancia"],
-      "correctIndex": 1,
+      "options": [
+        "Existe una única forma óptima de administrar",
+        "La estructura nunca debe cambiar",
+        "La administración depende de las circunstancias",
+        "El entorno carece de importancia"
+      ],
+      "correctIndex": 2,
       "explanation": "No hay una única forma óptima de organizarse: la solución adecuada depende del entorno, la tecnología y la situación.",
       "difficulty": "facil",
       "source": "teoria"
@@ -116,8 +171,13 @@
       "id": "eae-12",
       "tema": "Tema 3: El sistema de producción",
       "question": "Los inputs de un sistema productivo son:",
-      "options": ["Los productos terminados", "Los factores que entran en el proceso", "Los beneficios", "Los clientes"],
-      "correctIndex": 1,
+      "options": [
+        "Los productos terminados",
+        "Los beneficios",
+        "Los clientes",
+        "Los factores que entran en el proceso"
+      ],
+      "correctIndex": 3,
       "explanation": "Los inputs son los factores (materiales, energía, mano de obra...) que entran en el proceso de transformación para dar lugar a los outputs.",
       "difficulty": "facil",
       "source": "teoria"
@@ -126,7 +186,12 @@
       "id": "eae-13",
       "tema": "Tema 3: El sistema de producción",
       "question": "La productividad relaciona:",
-      "options": ["Producción obtenida y factores utilizados", "Beneficio y capital social", "Ventas y publicidad", "Costes fijos y deuda"],
+      "options": [
+        "Producción obtenida y factores utilizados",
+        "Beneficio y capital social",
+        "Ventas y publicidad",
+        "Costes fijos y deuda"
+      ],
       "correctIndex": 0,
       "explanation": "La productividad mide la producción obtenida por unidad de factor empleado; es la expresión de la eficiencia técnica.",
       "difficulty": "facil",
@@ -136,7 +201,12 @@
       "id": "eae-14",
       "tema": "Tema 3: El sistema de producción",
       "question": "La eficiencia económica tiene en cuenta:",
-      "options": ["Solo unidades físicas", "El valor de las salidas y el de las entradas", "Solo el tiempo de trabajo", "Únicamente la calidad"],
+      "options": [
+        "Solo unidades físicas",
+        "El valor de las salidas y el de las entradas",
+        "Solo el tiempo de trabajo",
+        "Únicamente la calidad"
+      ],
       "correctIndex": 1,
       "explanation": "La eficiencia económica relaciona el valor monetario de la producción con el coste de los factores empleados.",
       "difficulty": "facil",
@@ -146,8 +216,13 @@
       "id": "eae-15",
       "tema": "Tema 3: El sistema de producción",
       "question": "La producción continua se caracteriza por:",
-      "options": ["Interrupciones frecuentes por pedido", "Flujo de producción mantenido", "Fabricación individual artesanal siempre", "No utilizar maquinaria"],
-      "correctIndex": 1,
+      "options": [
+        "Interrupciones frecuentes por pedido",
+        "Fabricación individual artesanal siempre",
+        "Flujo de producción mantenido",
+        "No utilizar maquinaria"
+      ],
+      "correctIndex": 2,
       "explanation": "En la producción continua el flujo de conversión de factores en productos se mantiene ininterrumpidamente en el tiempo.",
       "difficulty": "facil",
       "source": "teoria"
@@ -156,8 +231,13 @@
       "id": "eae-16",
       "tema": "Tema 3: El sistema de producción",
       "question": "En la producción en posición fija:",
-      "options": ["El producto se desplaza por una cadena", "Los trabajadores y equipos se desplazan hasta el producto", "Se produce siempre en talleres", "No existe planificación"],
-      "correctIndex": 1,
+      "options": [
+        "El producto se desplaza por una cadena",
+        "Se produce siempre en talleres",
+        "No existe planificación",
+        "Los trabajadores y equipos se desplazan hasta el producto"
+      ],
+      "correctIndex": 3,
       "explanation": "El bien no se mueve: son las máquinas y operarios quienes van hasta él (construcción de barcos, edificios...).",
       "difficulty": "facil",
       "source": "teoria"
@@ -166,8 +246,13 @@
       "id": "eae-17",
       "tema": "Tema 4: El coste y la dimensión empresarial",
       "question": "Un coste fijo es aquel que, dentro de cierto intervalo y periodo:",
-      "options": ["Varía proporcionalmente con la producción", "No depende del volumen producido", "Es siempre indirecto", "No se contabiliza"],
-      "correctIndex": 1,
+      "options": [
+        "No depende del volumen producido",
+        "Varía proporcionalmente con la producción",
+        "Es siempre indirecto",
+        "No se contabiliza"
+      ],
+      "correctIndex": 0,
       "explanation": "Los costes fijos se mantienen constantes dentro de un intervalo relevante de producción y de un periodo de tiempo.",
       "difficulty": "facil",
       "source": "teoria"
@@ -176,8 +261,13 @@
       "id": "eae-18",
       "tema": "Tema 4: El coste y la dimensión empresarial",
       "question": "Un coste directo es aquel que:",
-      "options": ["Puede asignarse directamente a un producto o servicio", "Nunca cambia", "Es siempre financiero", "No forma parte del coste"],
-      "correctIndex": 0,
+      "options": [
+        "Nunca cambia",
+        "Puede asignarse directamente a un producto o servicio",
+        "Es siempre financiero",
+        "No forma parte del coste"
+      ],
+      "correctIndex": 1,
       "explanation": "Los costes directos se imputan de forma inequívoca a un producto, servicio o sección; los indirectos requieren criterios de reparto.",
       "difficulty": "facil",
       "source": "teoria"
@@ -186,8 +276,13 @@
       "id": "eae-19",
       "tema": "Tema 4: El coste y la dimensión empresarial",
       "question": "El umbral de rentabilidad es el nivel de actividad en el que:",
-      "options": ["El beneficio es máximo", "Los ingresos igualan a los costes totales", "Los costes variables son cero", "La empresa deja de producir"],
-      "correctIndex": 1,
+      "options": [
+        "El beneficio es máximo",
+        "Los costes variables son cero",
+        "Los ingresos igualan a los costes totales",
+        "La empresa deja de producir"
+      ],
+      "correctIndex": 2,
       "explanation": "En el punto muerto (umbral de rentabilidad) ingresos = costes totales y el beneficio es cero.",
       "difficulty": "facil",
       "source": "teoria"
@@ -196,8 +291,13 @@
       "id": "eae-20",
       "tema": "Tema 4: El coste y la dimensión empresarial",
       "question": "Por debajo del punto muerto, normalmente la empresa obtiene:",
-      "options": ["Beneficios", "Pérdidas", "Beneficio extraordinario", "Ingresos nulos necesariamente"],
-      "correctIndex": 1,
+      "options": [
+        "Beneficios",
+        "Beneficio extraordinario",
+        "Ingresos nulos necesariamente",
+        "Pérdidas"
+      ],
+      "correctIndex": 3,
       "explanation": "Si los ingresos no cubren los costes totales, el resultado es negativo: hay pérdidas hasta alcanzar el punto muerto.",
       "difficulty": "facil",
       "source": "teoria"
@@ -206,7 +306,12 @@
       "id": "eae-21",
       "tema": "Tema 5: Otras variables del subsistema de producción",
       "question": "La gestión de stocks busca, entre otras cosas:",
-      "options": ["Mantener existencias adecuadas al menor coste posible", "Eliminar toda previsión", "Aumentar siempre el almacén", "Producir sin atender a la demanda"],
+      "options": [
+        "Mantener existencias adecuadas al menor coste posible",
+        "Eliminar toda previsión",
+        "Aumentar siempre el almacén",
+        "Producir sin atender a la demanda"
+      ],
       "correctIndex": 0,
       "explanation": "Se trata de equilibrar el coste de almacenamiento con el riesgo de rotura, garantizando disponibilidad.",
       "difficulty": "facil",
@@ -216,8 +321,13 @@
       "id": "eae-22",
       "tema": "Tema 5: Otras variables del subsistema de producción",
       "question": "La distribución en planta se ocupa de:",
-      "options": ["La ubicación física de recursos y puestos en el espacio productivo", "La elección de accionistas", "La política fiscal", "La publicidad"],
-      "correctIndex": 0,
+      "options": [
+        "La elección de accionistas",
+        "La ubicación física de recursos y puestos en el espacio productivo",
+        "La política fiscal",
+        "La publicidad"
+      ],
+      "correctIndex": 1,
       "explanation": "La D.P. ordena máquinas, puestos, departamentos y flujos para mejorar la eficiencia y seguridad del proceso.",
       "difficulty": "facil",
       "source": "teoria"
@@ -226,8 +336,13 @@
       "id": "eae-23",
       "tema": "Tema 5: Otras variables del subsistema de producción",
       "question": "El sistema Just in Time pretende:",
-      "options": ["Producir y suministrar cuando se necesita", "Acumular grandes inventarios", "Fabricar sin planificación", "Aumentar tiempos de espera"],
-      "correctIndex": 0,
+      "options": [
+        "Acumular grandes inventarios",
+        "Fabricar sin planificación",
+        "Producir y suministrar cuando se necesita",
+        "Aumentar tiempos de espera"
+      ],
+      "correctIndex": 2,
       "explanation": "JIT busca fabricar lo necesario, en la cantidad necesaria y en el momento necesario, eliminando desperdicios.",
       "difficulty": "facil",
       "source": "teoria"
@@ -236,8 +351,13 @@
       "id": "eae-24",
       "tema": "Tema 5: Otras variables del subsistema de producción",
       "question": "En un sistema pull, la producción se activa principalmente por:",
-      "options": ["La demanda o consumo aguas abajo", "Una previsión fija sin atender al consumo", "La capacidad máxima siempre", "La acumulación de stocks"],
-      "correctIndex": 0,
+      "options": [
+        "Una previsión fija sin atender al consumo",
+        "La capacidad máxima siempre",
+        "La acumulación de stocks",
+        "La demanda o consumo aguas abajo"
+      ],
+      "correctIndex": 3,
       "explanation": "En el sistema pull (Kanban) es el proceso siguiente quien «tira» de la producción retirando piezas al anterior.",
       "difficulty": "facil",
       "source": "teoria"
@@ -246,7 +366,12 @@
       "id": "eae-25",
       "tema": "Tema 6: Subsistema de financiación-inversión",
       "question": "La financiación propia procede, entre otras fuentes, de:",
-      "options": ["Aportaciones de propietarios y autofinanciación", "Préstamos bancarios exclusivamente", "Crédito de proveedores exclusivamente", "Arrendamientos"],
+      "options": [
+        "Aportaciones de propietarios y autofinanciación",
+        "Préstamos bancarios exclusivamente",
+        "Crédito de proveedores exclusivamente",
+        "Arrendamientos"
+      ],
       "correctIndex": 0,
       "explanation": "Los recursos propios incluyen capital social, reservas y beneficios retenidos (autofinanciación).",
       "difficulty": "facil",
@@ -256,8 +381,13 @@
       "id": "eae-26",
       "tema": "Tema 6: Subsistema de financiación-inversión",
       "question": "La financiación ajena implica:",
-      "options": ["Recursos aportados por terceros que generan obligaciones", "Aportaciones de los socios únicamente", "Beneficios retenidos", "Reservas voluntarias únicamente"],
-      "correctIndex": 0,
+      "options": [
+        "Aportaciones de los socios únicamente",
+        "Recursos aportados por terceros que generan obligaciones",
+        "Beneficios retenidos",
+        "Reservas voluntarias únicamente"
+      ],
+      "correctIndex": 1,
       "explanation": "Los recursos ajenos proceden de terceros y llevan asociada la obligación de devolución y/o pago de intereses.",
       "difficulty": "facil",
       "source": "teoria"
@@ -266,8 +396,13 @@
       "id": "eae-27",
       "tema": "Tema 6: Subsistema de financiación-inversión",
       "question": "La autofinanciación se genera mediante:",
-      "options": ["Recursos internos de la empresa", "Emisión de deuda pública estatal", "Préstamos de clientes siempre", "Venta de acciones nuevas"],
-      "correctIndex": 0,
+      "options": [
+        "Emisión de deuda pública estatal",
+        "Préstamos de clientes siempre",
+        "Recursos internos de la empresa",
+        "Venta de acciones nuevas"
+      ],
+      "correctIndex": 2,
       "explanation": "La autofinanciación son beneficios retenidos y otras partidas generadas internamente por la empresa.",
       "difficulty": "facil",
       "source": "teoria"
@@ -276,8 +411,13 @@
       "id": "eae-28",
       "tema": "Tema 6: Subsistema de financiación-inversión",
       "question": "El leasing es una modalidad relacionada con:",
-      "options": ["El arrendamiento de bienes con opción de compra en las condiciones pactadas", "La contratación de trabajadores", "La segmentación comercial", "La distribución en planta"],
-      "correctIndex": 0,
+      "options": [
+        "La contratación de trabajadores",
+        "La segmentación comercial",
+        "La distribución en planta",
+        "El arrendamiento de bienes con opción de compra en las condiciones pactadas"
+      ],
+      "correctIndex": 3,
       "explanation": "El leasing es un arrendamiento financiero (u operativo) con opción de compra al final del contrato.",
       "difficulty": "facil",
       "source": "teoria"
@@ -286,8 +426,13 @@
       "id": "eae-29",
       "tema": "Tema 7: La actividad comercial y el marketing",
       "question": "La segmentación geográfica divide el mercado según:",
-      "options": ["Edad y sexo", "Regiones o lugares", "Estilo de vida", "Frecuencia de compra exclusivamente"],
-      "correctIndex": 1,
+      "options": [
+        "Regiones o lugares",
+        "Edad y sexo",
+        "Estilo de vida",
+        "Frecuencia de compra exclusivamente"
+      ],
+      "correctIndex": 0,
       "explanation": "La segmentación geográfica agrupa consumidores por región, localidad, clima, carácter rural o urbano, etc.",
       "difficulty": "facil",
       "source": "teoria"
@@ -296,7 +441,12 @@
       "id": "eae-30",
       "tema": "Tema 7: La actividad comercial y el marketing",
       "question": "El ciclo de vida del producto incluye:",
-      "options": ["Diseño, compra y liquidación", "Introducción, crecimiento, madurez y declive", "Producción, financiación y auditoría", "Segmentación, costes y stocks"],
+      "options": [
+        "Diseño, compra y liquidación",
+        "Introducción, crecimiento, madurez y declive",
+        "Producción, financiación y auditoría",
+        "Segmentación, costes y stocks"
+      ],
       "correctIndex": 1,
       "explanation": "Las cuatro fases clásicas del ciclo de vida son introducción, crecimiento, madurez y declive.",
       "difficulty": "facil",
@@ -306,8 +456,13 @@
       "id": "eae-31",
       "tema": "Tema 7: La actividad comercial y el marketing",
       "question": "El posicionamiento se refiere a:",
-      "options": ["La percepción que ocupa el producto en la mente del consumidor", "El lugar físico de la fábrica", "El precio de las materias primas", "La estructura financiera"],
-      "correctIndex": 0,
+      "options": [
+        "El lugar físico de la fábrica",
+        "El precio de las materias primas",
+        "La percepción que ocupa el producto en la mente del consumidor",
+        "La estructura financiera"
+      ],
+      "correctIndex": 2,
       "explanation": "Posicionar es conseguir una determinada percepción del producto en la mente del consumidor; diferenciar es dotarlo de atributos distintivos.",
       "difficulty": "facil",
       "source": "teoria"
@@ -316,8 +471,13 @@
       "id": "eae-32",
       "tema": "Tema 7: La actividad comercial y el marketing",
       "question": "SEO hace referencia a:",
-      "options": ["Publicidad pagada en buscadores", "Optimización para mejorar la visibilidad orgánica en buscadores", "Correo directo", "Distribución comercial"],
-      "correctIndex": 1,
+      "options": [
+        "Publicidad pagada en buscadores",
+        "Correo directo",
+        "Distribución comercial",
+        "Optimización para mejorar la visibilidad orgánica en buscadores"
+      ],
+      "correctIndex": 3,
       "explanation": "SEO (Search Engine Optimization) es posicionamiento orgánico; SEA es publicidad pagada en buscadores.",
       "difficulty": "facil",
       "source": "teoria"
@@ -326,7 +486,12 @@
       "id": "eae-33",
       "tema": "Tema 7: La actividad comercial y el marketing",
       "question": "¿Cuál de las siguientes es una variable clásica del marketing mix?",
-      "options": ["Producto", "Jerarquía", "Autofinanciación", "Productividad laboral"],
+      "options": [
+        "Producto",
+        "Jerarquía",
+        "Autofinanciación",
+        "Productividad laboral"
+      ],
       "correctIndex": 0,
       "explanation": "El marketing mix clásico son las «4 P»: Producto, Precio, Promoción y Distribución (Place).",
       "difficulty": "facil",
@@ -336,8 +501,13 @@
       "id": "eae-34",
       "tema": "Tema 8: Estrategia y planificación estratégica",
       "question": "La planificación estratégica se orienta principalmente a:",
-      "options": ["Definir el rumbo y las actuaciones para alcanzar objetivos", "Resolver solo tareas rutinarias diarias", "Eliminar el análisis del entorno", "Fijar únicamente salarios"],
-      "correctIndex": 0,
+      "options": [
+        "Resolver solo tareas rutinarias diarias",
+        "Definir el rumbo y las actuaciones para alcanzar objetivos",
+        "Eliminar el análisis del entorno",
+        "Fijar únicamente salarios"
+      ],
+      "correctIndex": 1,
       "explanation": "La P.E. concreta en un plan la misión, objetivos y medios de la empresa a largo plazo.",
       "difficulty": "facil",
       "source": "teoria"
@@ -346,8 +516,13 @@
       "id": "eae-35",
       "tema": "Tema 8: Estrategia y planificación estratégica",
       "question": "El análisis interno estudia:",
-      "options": ["Recursos y capacidades de la empresa", "Solo a los competidores", "Exclusivamente la inflación", "Únicamente los clientes"],
-      "correctIndex": 0,
+      "options": [
+        "Solo a los competidores",
+        "Exclusivamente la inflación",
+        "Recursos y capacidades de la empresa",
+        "Únicamente los clientes"
+      ],
+      "correctIndex": 2,
       "explanation": "El análisis interno identifica recursos, capacidades, fortalezas y debilidades de la propia empresa.",
       "difficulty": "facil",
       "source": "teoria"
@@ -356,8 +531,13 @@
       "id": "eae-36",
       "tema": "Tema 8: Estrategia y planificación estratégica",
       "question": "La estrategia de liderazgo en costes busca:",
-      "options": ["Ofrecer un coste inferior al de los competidores", "Diferenciarse solo por diseño", "Abandonar el mercado", "Evitar mejoras de productividad"],
-      "correctIndex": 0,
+      "options": [
+        "Diferenciarse solo por diseño",
+        "Abandonar el mercado",
+        "Evitar mejoras de productividad",
+        "Ofrecer un coste inferior al de los competidores"
+      ],
+      "correctIndex": 3,
       "explanation": "El liderazgo en costes persigue una posición de costes bajos mediante economías de escala, experiencia y control de gastos.",
       "difficulty": "facil",
       "source": "teoria"
@@ -366,7 +546,12 @@
       "id": "eae-37",
       "tema": "Tema 8: Estrategia y planificación estratégica",
       "question": "La estrategia de diferenciación pretende:",
-      "options": ["Que la oferta sea percibida como singular o distinta", "Reducir siempre la calidad", "Vender únicamente a intermediarios", "Eliminar la marca"],
+      "options": [
+        "Que la oferta sea percibida como singular o distinta",
+        "Reducir siempre la calidad",
+        "Vender únicamente a intermediarios",
+        "Eliminar la marca"
+      ],
       "correctIndex": 0,
       "explanation": "La diferenciación busca que el consumidor perciba el producto o servicio como diferente, generando lealtad y menor sensibilidad al precio.",
       "difficulty": "facil",
@@ -376,8 +561,13 @@
       "id": "eae-38",
       "tema": "Tema 9: Las decisiones empresariales",
       "question": "Una decisión empresarial supone:",
-      "options": ["Elegir una alternativa entre varias posibles", "Aceptar siempre la primera opción", "Evitar establecer objetivos", "Delegar toda responsabilidad al mercado"],
-      "correctIndex": 0,
+      "options": [
+        "Aceptar siempre la primera opción",
+        "Elegir una alternativa entre varias posibles",
+        "Evitar establecer objetivos",
+        "Delegar toda responsabilidad al mercado"
+      ],
+      "correctIndex": 1,
       "explanation": "Decidir es seleccionar y ejecutar una acción entre alternativas para resolver un problema y alcanzar unos objetivos.",
       "difficulty": "facil",
       "source": "teoria"
@@ -386,8 +576,13 @@
       "id": "eae-39",
       "tema": "Tema 9: Las decisiones empresariales",
       "question": "La racionalidad limitada reconoce que:",
-      "options": ["Se dispone de información y capacidad ilimitadas", "Existen límites de información, tiempo y capacidad de análisis", "Todas las decisiones son perfectas", "No se pueden comparar alternativas"],
-      "correctIndex": 1,
+      "options": [
+        "Se dispone de información y capacidad ilimitadas",
+        "Todas las decisiones son perfectas",
+        "Existen límites de información, tiempo y capacidad de análisis",
+        "No se pueden comparar alternativas"
+      ],
+      "correctIndex": 2,
       "explanation": "Simon señala que el decisor tiene capacidad cognitiva, información y tiempo limitados, por lo que busca soluciones satisfactorias, no siempre óptimas.",
       "difficulty": "media",
       "source": "teoria"
@@ -396,8 +591,13 @@
       "id": "eae-40",
       "tema": "Tema 9: Las decisiones empresariales",
       "question": "En condiciones de certeza:",
-      "options": ["Se conocen los resultados de las alternativas", "No se conoce ninguna consecuencia", "Solo se conocen probabilidades", "No existen alternativas"],
-      "correctIndex": 0,
+      "options": [
+        "No se conoce ninguna consecuencia",
+        "Solo se conocen probabilidades",
+        "No existen alternativas",
+        "Se conocen los resultados de las alternativas"
+      ],
+      "correctIndex": 3,
       "explanation": "En certeza se conocen con seguridad los estados de la naturaleza y las consecuencias de cada alternativa; en riesgo se conocen probabilidades.",
       "difficulty": "facil",
       "source": "teoria"
@@ -406,7 +606,12 @@
       "id": "eae-41",
       "tema": "Tema 9: Las decisiones empresariales",
       "question": "La teoría de juegos analiza:",
-      "options": ["Decisiones estratégicas en situaciones de interdependencia", "Únicamente juegos de azar", "La gestión de inventarios", "La contabilidad de costes"],
+      "options": [
+        "Decisiones estratégicas en situaciones de interdependencia",
+        "Únicamente juegos de azar",
+        "La gestión de inventarios",
+        "La contabilidad de costes"
+      ],
       "correctIndex": 0,
       "explanation": "La teoría de juegos estudia situaciones en las que el resultado de cada decisor depende también de las decisiones de los demás.",
       "difficulty": "facil",
@@ -416,8 +621,13 @@
       "id": "eae-42",
       "tema": "Tema 9: Las decisiones empresariales",
       "question": "En el dilema del prisionero, las decisiones individuales pueden conducir a:",
-      "options": ["Un resultado conjunto peor que la cooperación mutua", "La cooperación garantizada", "La desaparición de incentivos", "Un resultado siempre óptimo para ambos"],
-      "correctIndex": 0,
+      "options": [
+        "La cooperación garantizada",
+        "Un resultado conjunto peor que la cooperación mutua",
+        "La desaparición de incentivos",
+        "Un resultado siempre óptimo para ambos"
+      ],
+      "correctIndex": 1,
       "explanation": "Cada jugador tiene incentivo a traicionar; si ambos lo hacen obtienen un resultado peor que si hubieran cooperado.",
       "difficulty": "media",
       "source": "teoria"
