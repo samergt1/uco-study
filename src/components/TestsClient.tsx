@@ -148,6 +148,7 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
   const [activeQuiz, setActiveQuiz] = useState<ActiveQuestion[] | null>(null);
   const [currentIndex, setCurrentIndex] = useState<number>(0);
   const [answers, setAnswers] = useState<Record<string, number | null>>({});
+  const [pendingAnswers, setPendingAnswers] = useState<Record<string, number | null>>({});
   const [quizFinished, setQuizFinished] = useState<boolean>(false);
   const [flagged, setFlagged] = useState<Record<string, boolean>>({});
   const [reinforced, setReinforced] = useState<Record<string, boolean>>({});
@@ -243,6 +244,7 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
     setActiveQuiz(prepared);
     setCurrentIndex(0);
     setAnswers({});
+    setPendingAnswers({});
     setQuizFinished(false);
     setFlagged({});
     setReinforced({});
@@ -254,15 +256,24 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
     if (quizFinished) return;
     if (feedbackMode === 'instant' && answers[questionId] !== undefined) return;
 
+    setPendingAnswers((prev) => ({
+      ...prev,
+      [questionId]: prev[questionId] === optionIdx ? null : optionIdx,
+    }));
+  };
+
+  const handleConfirmAnswer = (questionId: string, optionIdx: number) => {
+    if (quizFinished) return;
+    if (feedbackMode === 'instant' && answers[questionId] !== undefined) return;
+
     const question = activeQuiz?.find((q) => q.id === questionId);
-    const isWrong =
-      Boolean(question) &&
-      optionIdx !== question!.shuffledCorrectIndex &&
-      answers[questionId] !== optionIdx;
+    if (!question) return;
+
+    const isWrong = optionIdx !== question.shuffledCorrectIndex;
 
     setAnswers((prev) => ({
       ...prev,
-      [questionId]: prev[questionId] === optionIdx ? null : optionIdx,
+      [questionId]: optionIdx,
     }));
 
     // Modo refuerzo: cada fallo añade 2 preguntas nuevas al test en curso.
@@ -357,6 +368,12 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
         setCurrentIndex((i) => Math.max(0, i - 1));
       } else if (event.key === 'Enter') {
         event.preventDefault();
+        const pending = pendingAnswers[question.id];
+        const committed = answers[question.id];
+        if (pending !== undefined && pending !== null && pending !== committed) {
+          handleConfirmAnswer(question.id, pending);
+          return;
+        }
         if (currentIndex < activeQuiz.length - 1) setCurrentIndex((i) => i + 1);
         else handleFinishQuiz();
       }
@@ -364,13 +381,20 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [activeQuiz, quizFinished, currentIndex, answers, feedbackMode]);
+  }, [activeQuiz, quizFinished, currentIndex, answers, pendingAnswers, feedbackMode]);
 
   // Render Quiz Runner View
   if (activeQuiz) {
     const currentQ = activeQuiz[currentIndex];
     const chosenIdx = answers[currentQ.id];
+    const pendingIdx = pendingAnswers[currentQ.id];
     const hasAnsweredCurrent = chosenIdx !== undefined && chosenIdx !== null;
+    const hasPendingCurrent = pendingIdx !== undefined && pendingIdx !== null;
+    const canConfirmCurrent =
+      hasPendingCurrent &&
+      pendingIdx !== chosenIdx &&
+      !(feedbackMode === 'instant' && hasAnsweredCurrent);
+    const selectedIdx = hasPendingCurrent ? pendingIdx : chosenIdx;
     const elapsedMinutes = Math.floor(elapsedSec / 60);
     const elapsedSeconds = elapsedSec % 60;
     const isFlagged = Boolean(flagged[currentQ.id]);
@@ -493,7 +517,7 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
               return (
                 <div
                   key={q.id}
-                  className={`rounded-2xl border bg-white p-5 space-y-3 ${
+                  className={`rounded-2xl border bg-white p-4 sm:p-5 space-y-3 ${
                     isBlank
                       ? 'border-slate-200'
                       : isCorrect
@@ -517,7 +541,7 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
                       {isBlank ? 'En blanco' : isCorrect ? 'Correcta' : 'Incorrecta'}
                     </span>
                   </div>
-                  <RichText content={q.question} className="font-medium text-slate-900" />
+                  <RichText content={q.question} className="text-[16px] sm:text-[17px] font-medium text-slate-900" />
                   {q.code && (
                     <pre className="rounded-xl bg-slate-900 text-slate-100 p-3.5 text-xs overflow-x-auto">
                       <code>{q.code}</code>
@@ -530,7 +554,7 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
                       return (
                         <div
                           key={oIdx}
-                          className={`px-3.5 py-2.5 rounded-xl border text-sm flex items-center justify-between gap-2 ${
+                          className={`px-3.5 py-2.5 rounded-xl border text-[15px] sm:text-base flex items-center justify-between gap-2 ${
                             isRightOpt
                               ? 'bg-emerald-50 border-emerald-300 text-emerald-900 font-medium'
                               : isChosenOpt
@@ -549,7 +573,7 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
                   </div>
                   <div className="rounded-xl bg-slate-50 border border-slate-200 p-3.5 text-sm">
                     <p className="text-xs font-bold uppercase text-slate-500 mb-1">Explicación</p>
-                    <RichText content={q.explanation} className="text-sm [&>p]:mb-0" />
+                    <RichText content={q.explanation} className="text-[15px] [&>p]:mb-0" />
                   </div>
                 </div>
               );
@@ -560,18 +584,18 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
     }
 
     return (
-      <div className="max-w-3xl mx-auto space-y-5">
+      <div className="max-w-3xl mx-auto space-y-4 sm:space-y-5">
         {/* Progress Header */}
-        <div className="flex items-center justify-between gap-3">
-          <div>
-            <p className="text-xs font-semibold uppercase tracking-wider text-emerald-700">
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <div className="min-w-0">
+            <p className="text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-emerald-700 truncate">
               {currentSubject.name} · {currentQ.tema}
             </p>
-            <h1 className="text-lg font-bold text-slate-900">
+            <h1 className="text-lg sm:text-xl font-bold text-slate-900">
               Pregunta {currentIndex + 1} de {activeQuiz.length}
             </h1>
           </div>
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
             {studyMode === 'reinforce' && (
               <span className="px-2.5 py-1.5 rounded-lg bg-amber-100 border border-amber-200 text-amber-800 text-xs font-semibold">
                 Refuerzo +2
@@ -582,9 +606,10 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
             </span>
             <button
               onClick={() => setActiveQuiz(null)}
-              className="text-xs font-medium text-slate-500 hover:text-slate-900 px-3 py-1.5 rounded-lg border border-slate-200 bg-white cursor-pointer"
+              className="text-xs font-medium text-slate-500 hover:text-slate-900 px-3 py-2 rounded-lg border border-slate-200 bg-white cursor-pointer"
             >
-              Salir del test
+              <span className="sm:hidden">Salir</span>
+              <span className="hidden sm:inline">Salir del test</span>
             </button>
           </div>
         </div>
@@ -601,19 +626,23 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
         <div className="flex flex-wrap gap-1.5">
           {activeQuiz.map((q, i) => {
             const answered = answers[q.id] !== undefined && answers[q.id] !== null;
+            const pending =
+              pendingAnswers[q.id] !== undefined && pendingAnswers[q.id] !== null && !answered;
             return (
               <button
                 key={q.id}
                 onClick={() => setCurrentIndex(i)}
                 title={q.tema}
-                className={`w-8 h-8 rounded-lg text-xs font-bold border transition-colors cursor-pointer ${
+                className={`w-9 h-9 sm:w-8 sm:h-8 rounded-lg text-xs font-bold border transition-colors cursor-pointer ${
                   i === currentIndex
                     ? 'bg-emerald-600 border-emerald-600 text-white'
                     : flagged[q.id]
                       ? 'bg-amber-100 border-amber-300 text-amber-800'
                       : answered
                         ? 'bg-slate-900 border-slate-900 text-white'
-                        : 'bg-white border-slate-200 text-slate-500 hover:bg-slate-50'
+                        : pending
+                          ? 'bg-sky-50 border-sky-200 text-sky-700'
+                          : 'bg-white border-slate-200 text-slate-500 hover:bg-slate-50'
                 }`}
               >
                 {i + 1}
@@ -623,9 +652,9 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
         </div>
 
         {/* Question Card */}
-        <div className="rounded-2xl border border-slate-200 bg-white p-6 space-y-5 shadow-xs">
+        <div className="rounded-2xl border border-slate-200 bg-white p-4 sm:p-6 space-y-4 sm:space-y-5 shadow-xs">
           <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2">
               <span className="px-2 py-0.5 rounded-md bg-slate-100 text-slate-700 font-semibold uppercase">
                 {currentQ.source}
               </span>
@@ -636,7 +665,7 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
                 <span className="text-slate-500">{currentQ.year}</span>
               )}
             </div>
-            <div className="flex items-center gap-3">
+            <div className="flex flex-wrap items-center gap-3">
               <button
                 onClick={() =>
                   setFlagged((prev) => ({ ...prev, [currentQ.id]: !prev[currentQ.id] }))
@@ -657,7 +686,10 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
             </div>
           </div>
 
-          <RichText content={currentQ.question} className="text-base font-medium text-slate-900" />
+          <RichText
+            content={currentQ.question}
+            className="text-[17px] sm:text-lg leading-relaxed font-medium text-slate-900"
+          />
 
           {currentQ.code && (
             <pre className="rounded-xl bg-slate-900 text-slate-100 p-4 text-xs sm:text-sm overflow-x-auto">
@@ -667,7 +699,7 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
 
           <div className="space-y-2.5">
             {currentQ.shuffledOptions.map((opt, idx) => {
-              const isSelected = chosenIdx === idx;
+              const isSelected = selectedIdx === idx;
               const showInstant = feedbackMode === 'instant' && hasAnsweredCurrent;
               const isRight = idx === currentQ.shuffledCorrectIndex;
 
@@ -689,18 +721,39 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
                 <button
                   key={idx}
                   onClick={() => handleSelectOption(currentQ.id, idx)}
-                  className={`w-full text-left px-4 py-3 rounded-xl border transition-all flex items-center gap-3 cursor-pointer ${styleClass}`}
+                  aria-pressed={isSelected}
+                  className={`w-full text-left px-4 py-3.5 sm:py-4 rounded-xl border transition-all flex items-center gap-3 cursor-pointer ${styleClass}`}
                 >
-                  <span className="w-6 h-6 rounded-full border border-current/25 flex items-center justify-center text-xs font-bold shrink-0">
+                  <span className="w-7 h-7 rounded-full border border-current/25 flex items-center justify-center text-xs font-bold shrink-0">
                     {String.fromCharCode(65 + idx)}
                   </span>
-                  <div className="flex-1 text-sm">
+                  <div className="flex-1 text-[15px] sm:text-base">
                     <RichText content={opt} className="[&>p]:mb-0" />
                   </div>
                 </button>
               );
             })}
           </div>
+
+          {canConfirmCurrent && (
+            <div className="space-y-2">
+              <button
+                type="button"
+                onClick={() => {
+                  if (pendingIdx !== null && pendingIdx !== undefined) {
+                    handleConfirmAnswer(currentQ.id, pendingIdx);
+                  }
+                }}
+                className="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-emerald-600 px-4 py-3.5 text-[15px] font-bold text-white shadow-sm shadow-emerald-600/20 transition-colors hover:bg-emerald-700 cursor-pointer"
+              >
+                <CheckCircle2 className="w-4 h-4" />
+                {hasAnsweredCurrent ? 'Actualizar respuesta' : 'Confirmar respuesta'}
+              </button>
+              <p className="text-center text-[11px] text-slate-400">
+                Elige una opción y confirma para guardar tu respuesta.
+              </p>
+            </div>
+          )}
 
           {feedbackMode === 'instant' && hasAnsweredCurrent && (
             <div className="rounded-xl bg-emerald-50/70 border border-emerald-200 p-4 space-y-1">
@@ -709,16 +762,16 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
                   ? '¡Correcto!'
                   : 'Revisa este detalle:'}
               </p>
-              <RichText content={currentQ.explanation} className="text-sm [&>p]:mb-0" />
+              <RichText content={currentQ.explanation} className="text-sm sm:text-[15px] [&>p]:mb-0" />
             </div>
           )}
 
           {/* Footer Navigation */}
-          <div className="flex items-center justify-between pt-2 border-t border-slate-100">
+          <div className="flex items-center gap-2 pt-3 border-t border-slate-100">
             <button
               disabled={currentIndex === 0}
               onClick={() => setCurrentIndex((i) => Math.max(0, i - 1))}
-              className="px-3.5 py-2 rounded-xl border border-slate-200 text-sm font-medium text-slate-700 disabled:opacity-40 cursor-pointer"
+              className="flex-1 sm:flex-none inline-flex items-center justify-center px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm font-medium text-slate-700 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
             >
               Anterior
             </button>
@@ -726,7 +779,7 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
             {currentIndex < activeQuiz.length - 1 ? (
               <button
                 onClick={() => setCurrentIndex((i) => i + 1)}
-                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold cursor-pointer"
+                className="flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold cursor-pointer"
               >
                 Siguiente
                 <ArrowRight className="w-4 h-4" />
@@ -734,17 +787,17 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
             ) : (
               <button
                 onClick={handleFinishQuiz}
-                className="inline-flex items-center gap-1.5 px-5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold cursor-pointer"
+                className="flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold cursor-pointer"
               >
-                Finalizar y corregir
+                Finalizar<span className="hidden sm:inline"> y corregir</span>
               </button>
             )}
           </div>
 
           <p className="text-[11px] text-slate-400 text-center">
             Atajos: <kbd className="font-mono">1-4</kbd> o <kbd className="font-mono">A-D</kbd>{' '}
-            responder · <kbd className="font-mono">← →</kbd> navegar ·{' '}
-            <kbd className="font-mono">Enter</kbd> siguiente / finalizar
+            seleccionar · <kbd className="font-mono">Enter</kbd> confirmar / siguiente ·{' '}
+            <kbd className="font-mono">← →</kbd> navegar
           </p>
         </div>
       </div>

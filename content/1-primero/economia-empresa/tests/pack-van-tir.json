@@ -5,12 +5,12 @@
       "tema": "Tema 3: Selección de inversiones: VAN, TIR y Payback",
       "question": "Según el criterio del Valor Actual Neto (VAN), un proyecto de inversión es económicamente viable cuando:",
       "options": [
+        "El Payback supera la vida útil",
         "$\\text{VAN} > 0$",
-        "$\\text{VAN} < 0$",
         "$\\text{TIR} < k$ (coste de capital)",
-        "El Payback es infinito"
+        "$\\text{VAN} < 0$"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Si $\\text{VAN} > 0$, los flujos de caja actualizados superan el desembolso inicial, generando riqueza neta (equivale a $\\text{TIR} > k$).",
       "difficulty": "facil",
       "source": "examen",
@@ -21,12 +21,12 @@
       "tema": "Tema 2: Balance, cuenta de resultados y ratios",
       "question": "¿Cuál es la ecuación fundamental del patrimonio en contabilidad?",
       "options": [
-        "$\\text{Activo} = \\text{Pasivo} - \\text{Patrimonio Neto}$",
         "$\\text{Activo} = \\text{Patrimonio Neto} + \\text{Pasivo}$",
-        "$\\text{Beneficio} = \\text{Activo} - \\text{Pasivo}$",
-        "$\\text{Patrimonio Neto} = \\text{Activo} + \\text{Pasivo}$"
+        "$\\text{Activo} = \\text{Pasivo} - \\text{Patrimonio Neto}$",
+        "$\\text{Patrimonio Neto} = \\text{Activo} + \\text{Pasivo}$",
+        "$\\text{Beneficio} = \\text{Activo} - \\text{Pasivo}$"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Todo lo que la empresa posee (Activo) se financia con recursos propios (Patrimonio Neto) o ajenos (Pasivo).",
       "difficulty": "facil",
       "source": "teoria"
