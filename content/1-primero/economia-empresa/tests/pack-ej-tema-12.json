@@ -1,0 +1,47 @@
+{
+  "type": "test",
+  "questions": [
+    {
+      "q": "Forma jur?dica que limita responsabilidad a aportaciones + IRPF personas f?sicas ? SL?",
+      "ops": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "Plan empresa secci?n financiera incluye:",
+      "ops": [
+        "Inversi?n inicial, estado resultados, flujo caja",
+        "Solo beneficios",
+        "Solo costes",
+        "Inversi?n solo"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "Empresario individual: responsabilidad ilimitada con patrimonio personal ? ?Verdadero?",
+      "ops": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "SL ideal para pymes y emprendedores: ?Verdadero?",
+      "ops": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "Idea vs oportunidad: idea es concepto, oportunidad tiene mercado viable ? ?Verdadero?",
+      "ops": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "type": "test",
+  "questions": [
+    {
+      "q": "?Tipo de sistema: taller de carpinter?a a medida?",
+      "opts": [
+        "Job shop",
+        "Batch",
+        "Flow",
+        "Proyecto"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "?Capacidad efectiva de 500 u/d?a con 80% de eficiencia?",
+      "opts": [
+        "400",
+        "450",
+        "350",
+        "500"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "?Job shop: vol?menes bajos, alta variedad?",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "?Flow: vol?menes altos, m?nima variedad?",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "?ERROR: capacidad instalada siempre = efectiva?",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 1
+    }
+  ]
+}

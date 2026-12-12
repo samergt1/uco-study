@@ -1,0 +1,49 @@
+{
+  "type": "test",
+  "questions": [
+    {
+      "q": "Decidir entrar en nuevo negocio internacional ? nivel?",
+      "opts": [
+        "Corporativo",
+        "Business",
+        "Funcional",
+        "Operativo"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "FODA: listar vs analizar factores ? error?",
+      "opts": [
+        "Error",
+        "No error"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "Modelo situacional Hersey-Blanchard adapta estilo seg?n:",
+      "ops": [
+        "Madurez empleado + situaci?n",
+        "Antig?edad",
+        "Nivel educativo",
+        "Personalidad"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "Nivel corporativo: decisi?n sobre qu? negocios seguir?",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "FODA sirve para diagn?stico estrat?gico, no solo listado?",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    }
+  ]
+}

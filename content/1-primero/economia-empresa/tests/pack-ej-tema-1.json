@@ -1,0 +1,255 @@
+{
+  "type": "test",
+  "questions": [
+    {
+      "q": "¿Cuál es el objeto formal de la economía de la empresa?",
+      "opts": [
+        "Las leyes de equilibrio y comportamiento de la empresa en sentido microeconómico",
+        "La realidad físico-material de la empresa",
+        "Los fenómenos económicos macroeconómicos",
+        "El objeto material tangible"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "¿A qué se refiere el principio de economicidad?",
+      "opts": [
+        "Relación outputs/inputs",
+        "Relación resultado-capital",
+        "Relación valor outputs/valor inputs",
+        "Estructura organizativa"
+      ],
+      "ans": 2
+    },
+    {
+      "q": "¿Cuál es la definición correcta de innovación en el contexto empresarial?",
+      "opts": [
+        "Actividad empresarial",
+        "Eficiencia técnica",
+        "Relación resultado-capital",
+        "Unidad económica"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "¿Qué distingue el objeto material del objeto formal?",
+      "opts": [
+        "Hechos tangibles vs perspectiva analítica",
+        "Costo fijo vs costo variable",
+        "Producción vs servicios",
+        "Beneficios vs pérdidas"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "¿Cuál NO es un principio general del equilibrio económico?",
+      "opts": [
+        "Productividad",
+        "Economicidad",
+        "Rentabilidad",
+        "Oferta y demanda"
+      ],
+      "ans": 3
+    },
+    {
+      "q": "El microeconomismo se enfoca en:",
+      "opts": [
+        "La empresa individual",
+        "La economía nacional",
+        "La inflación",
+        "El desempleo"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "¿La economía de la empresa es una ciencia social?",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "¿Cuál es el objeto material de la empresa?",
+      "opts": [
+        "La realidad económico-social",
+        "Las leyes de equilibrio",
+        "Las perspectivas analíticas",
+        "Los modelos matemáticos"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "¿La productividad mide?",
+      "opts": [
+        "Eficiencia técnica: relación outputs/inputs",
+        "Eficiencia económica",
+        "El resultado final",
+        "La rentabilidad"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "¿En qué se fija el objeto formal?",
+      "opts": [
+        "Perspectiva desde la cual se estudia el objeto material",
+        "La historia de la empresa",
+        "El tamaño de la empresa",
+        "El sector económico"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "¿La definición de economía de la empresa incluye leyes de equilibrio?",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "¿Cuál es el enfoque de la economía de la empresa?",
+      "opts": [
+        "Microeconómicamente",
+        "Macroecónomico",
+        "Ambos",
+        "Ninguno"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "¿Los principios generales incluyen innovación?",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "¿El crecimiento es un principio general?",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "¿La economicidad mide?",
+      "opts": [
+        "Relación valor outputs/valor inputs",
+        "Relación outputs/inputs",
+        "Relación resultado-capital",
+        "Estructura organizativa"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "¿La rentabilidad mide?",
+      "opts": [
+        "Relación resultado-capital",
+        "Eficiencia técnica",
+        "Eficiencia económica",
+        "Estructura organizativa"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "¿El equilibrio interno se refiere a?",
+      "opts": [
+        "Estructura de la organización",
+        "Equilibrio de mercados",
+        "Balance fiscal",
+        "Equilibrio contable"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "¿La innovación es actividad empresarial?",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "¿El objeto formal es perspectiva?",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "¿El objeto material es hechos tangibles?",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "¿La economía de la empresa estudia microeconómicamente?",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "¿Los principios incluyen crecimiento?",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "¿La productividad es outputs/inputs?",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "¿La economía de la empresa estudia la realidad económico-social?",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "¿El objeto formal incluye leyes de equilibrio?",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "¿La productividad mide eficiencia técnica?",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "¿La economicidad mide eficiencia económica?",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "¿La rentabilidad mide relación resultado-capital?",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    }
+  ]
+}

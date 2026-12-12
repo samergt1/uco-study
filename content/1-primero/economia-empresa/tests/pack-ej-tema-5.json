@@ -1,0 +1,47 @@
+{
+  "type": "test",
+  "questions": [
+    {
+      "q": "?Kanban: triplicar tarjetas ? WIP se triplica?",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "?Kanban es sistema pull?",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "?Kanban es sistema push?",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 1
+    },
+    {
+      "q": "?OEE = disponibilidad ? rendimiento ? calidad?",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "OEE = 0.9 ? 0.85 ? 0.95 =?",
+      "opts": [
+        "0.72675 ? 73%",
+        "0.65",
+        "0.88",
+        "0.55"
+      ],
+      "ans": 0
+    }
+  ]
+}
