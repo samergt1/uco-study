@@ -3,7 +3,7 @@ title: "Tema 1: La ciencia económica de la empresa"
 type: "temario"
 tema: "Tema 1: La ciencia económica de la empresa"
 author: "Economía de la Empresa EPSC UCO"
-original: "/materiales/1-primero/economia-empresa/temario/T1_EAE_La_ciencia_Economica_de_la_Empresa.pdf"
+original: "/materiales/1-primero/economia-empresa/temario/tema-1/Tema 1 · La ciencia económica de la empresa.pdf"
 ---
 
 # Tema 1 · La ciencia económica de la empresa

@@ -67,6 +67,8 @@ export interface AttachmentFile {
   subjectId: string;
   title: string;
   type: MaterialType;
+  /** Tema al que pertenece el archivo, si está organizado en carpetas por tema. */
+  tema?: string;
   fileName: string;
   extension: string;
   publicUrl: string;

@@ -56,6 +56,14 @@ const TYPE_META: Record<
   },
 };
 
+const TYPE_ORDER: Record<MaterialType, number> = {
+  temario: 0,
+  examen: 1,
+  ejercicios: 2,
+  resumen: 3,
+  practica: 4,
+};
+
 function formatBytes(bytes: number): string {
   if (bytes < 1024) return `${bytes} B`;
   if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(1)} KB`;
@@ -116,17 +124,25 @@ export function ApuntesClient({ repository }: { repository: StudyRepository }) {
 
   const filteredAttachments = useMemo(() => {
     const q = search.trim().toLowerCase();
-    return repository.attachments.filter((a) => {
-      if (courseId !== 'all' && a.courseId !== courseId) return false;
-      if (subjectId !== 'all' && a.subjectId !== subjectId) return false;
-      if (typeFilter !== 'all' && a.type !== typeFilter) return false;
-      if (!q) return true;
-      return (
-        a.title.toLowerCase().includes(q) ||
-        a.fileName.toLowerCase().includes(q) ||
-        (subjectLookup.get(a.subjectId) ?? '').toLowerCase().includes(q)
+    return repository.attachments
+      .filter((a) => {
+        if (courseId !== 'all' && a.courseId !== courseId) return false;
+        if (subjectId !== 'all' && a.subjectId !== subjectId) return false;
+        if (typeFilter !== 'all' && a.type !== typeFilter) return false;
+        if (!q) return true;
+        return (
+          a.title.toLowerCase().includes(q) ||
+          a.fileName.toLowerCase().includes(q) ||
+          (a.tema ?? '').toLowerCase().includes(q) ||
+          (subjectLookup.get(a.subjectId) ?? '').toLowerCase().includes(q)
+        );
+      })
+      .sort(
+        (a, b) =>
+          TYPE_ORDER[a.type] - TYPE_ORDER[b.type] ||
+          (a.tema ?? '').localeCompare(b.tema ?? '', 'es', { numeric: true }) ||
+          a.title.localeCompare(b.title, 'es')
       );
-    });
   }, [repository.attachments, courseId, subjectId, typeFilter, search, subjectLookup]);
 
   // Group combined results by subject
@@ -416,6 +432,11 @@ export function ApuntesClient({ repository }: { repository: StudyRepository }) {
                             <Icon className="w-3 h-3" />
                             {meta.label}
                           </span>
+                          {file.tema && (
+                            <span className="px-2 py-0.5 rounded-md text-[11px] font-semibold border border-slate-200 bg-slate-100 text-slate-700">
+                              {file.tema}
+                            </span>
+                          )}
                           <span className="px-2 py-0.5 rounded-md text-[11px] font-bold bg-slate-900 text-white">
                             {file.extension}
                           </span>

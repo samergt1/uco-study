@@ -260,7 +260,10 @@ export function loadStudyRepository(): StudyRepository {
         const fileName = path.basename(filePath);
         if (fileName.startsWith('.') || fileName.toLowerCase() === 'readme.txt') continue;
         const rel = path.relative(publicSubjectDir, filePath).replace(/\\/g, '/');
-        const folderType = rel.includes('/') ? rel.split('/')[0] : 'temario';
+        const relParts = rel.split('/');
+        const folderType = relParts.length > 1 ? relParts[0] : 'temario';
+        const topicMatch = relParts.length > 2 ? relParts[1].match(/^tema[-_ ]?(\d+)$/i) : null;
+        const tema = topicMatch ? `Tema ${Number(topicMatch[1])}` : undefined;
         const ext = path.extname(fileName).replace(/^\./, '').toUpperCase() || 'ARCHIVO';
         const stats = fs.statSync(filePath);
 
@@ -270,6 +273,7 @@ export function loadStudyRepository(): StudyRepository {
           subjectId: subject.id,
           title: formatAttachmentTitle(fileName),
           type: normalizeMaterialType(folderType),
+          ...(tema ? { tema } : {}),
           fileName,
           extension: ext,
           publicUrl: `/materiales/${course.id}/${subject.id}/${rel}`,
