@@ -12,7 +12,6 @@ import {
   FileSpreadsheet,
   FileText,
   FolderOpen,
-  HelpCircle,
   Search,
   Sparkles,
   X,
@@ -24,6 +23,7 @@ import type {
   StudyRepository,
 } from '@/types/study';
 import { RichText } from '@/components/RichText';
+import { getTopicShortLabel } from '@/lib/topics';
 
 const TYPE_META: Record<
   MaterialType,
@@ -84,7 +84,6 @@ export function ApuntesClient({ repository }: { repository: StudyRepository }) {
   const [search, setSearch] = useState<string>('');
   const [activeNote, setActiveNote] = useState<NoteDocument | null>(null);
   const [activeAttachment, setActiveAttachment] = useState<AttachmentFile | null>(null);
-  const [showUploadHelp, setShowUploadHelp] = useState<boolean>(false);
 
   const availableSubjects = useMemo(() => {
     if (courseId === 'all') {
@@ -196,64 +195,7 @@ export function ApuntesClient({ repository }: { repository: StudyRepository }) {
             Organizado por asignatura y por tipo de documento (temario, exámenes de otros años, ejercicios, resúmenes y prácticas).
           </p>
         </div>
-        <div className="flex flex-wrap gap-2">
-          <button
-            onClick={() => setShowUploadHelp((v) => !v)}
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-slate-700 text-sm font-medium cursor-pointer"
-          >
-            <HelpCircle className="w-4 h-4 text-emerald-600" />
-            ¿Cómo subir un PDF o examen?
-          </button>
-          <Link
-            href="/editor?tab=apunte"
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-medium"
-          >
-            <FileText className="w-4 h-4" />
-            Crear apunte Markdown
-          </Link>
-        </div>
       </div>
-
-      {/* Upload guide */}
-      {showUploadHelp && (
-        <div className="rounded-2xl border border-emerald-200 bg-emerald-50/70 p-5 space-y-3 text-sm text-slate-800">
-          <div className="flex items-center justify-between">
-            <h2 className="font-bold text-emerald-900 flex items-center gap-2">
-              <FolderOpen className="w-4 h-4" />
-              Subir archivos (PDFs, exámenes, diapositivas) en 10 segundos
-            </h2>
-            <button
-              onClick={() => setShowUploadHelp(false)}
-              className="text-slate-500 hover:text-slate-800 cursor-pointer"
-            >
-              <X className="w-4 h-4" />
-            </button>
-          </div>
-          <p>
-            No hace falta base de datos ni tocar código. Solo suelta tus archivos en la carpeta correspondiente y haz push a GitHub para que Vercel los publique:
-          </p>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
-            <div className="rounded-xl bg-white border border-emerald-200 p-3 space-y-1">
-              <p className="font-semibold text-slate-900">Para PDFs, ZIPs o imágenes:</p>
-              <code className="block bg-slate-900 text-emerald-300 px-2.5 py-1.5 rounded-lg">
-                public/materiales/{courseId === 'all' ? '1-primero' : courseId}/{'<asignatura>'}/{'<tipo>'}/archivo.pdf
-              </code>
-              <p className="text-slate-500">
-                Tipos válidos: <code>temario</code>, <code>examenes</code>, <code>ejercicios</code>, <code>resumenes</code>, <code>practicas</code>.
-              </p>
-            </div>
-            <div className="rounded-xl bg-white border border-emerald-200 p-3 space-y-1">
-              <p className="font-semibold text-slate-900">Para apuntes Markdown con fórmulas LaTeX:</p>
-              <code className="block bg-slate-900 text-emerald-300 px-2.5 py-1.5 rounded-lg">
-                content/{courseId === 'all' ? '1-primero' : courseId}/{'<asignatura>'}/apuntes/nombre.md
-              </code>
-              <p className="text-slate-500">
-                También puedes redactarlos directamente en la pestaña <Link href="/editor?tab=apunte" className="underline text-emerald-700 font-medium">Editar / Subir</Link>.
-              </p>
-            </div>
-          </div>
-        </div>
-      )}
 
       {/* Filters Panel */}
       <div className="rounded-2xl border border-slate-200 bg-white p-4 sm:p-5 space-y-4 shadow-xs">
@@ -353,7 +295,7 @@ export function ApuntesClient({ repository }: { repository: StudyRepository }) {
             No hay apuntes o archivos con estos filtros todavía
           </p>
           <p className="text-sm text-slate-500 max-w-md mx-auto">
-            Puedes añadir PDFs en <code>public/materiales/...</code> o crear apuntes directamente desde el editor.
+            Prueba a cambiar los filtros de curso, asignatura o tipo de material.
           </p>
         </div>
       ) : (
@@ -434,7 +376,7 @@ export function ApuntesClient({ repository }: { repository: StudyRepository }) {
                           </span>
                           {file.tema && (
                             <span className="px-2 py-0.5 rounded-md text-[11px] font-semibold border border-slate-200 bg-slate-100 text-slate-700">
-                              {file.tema}
+                              {getTopicShortLabel(file.tema) ?? file.tema}
                             </span>
                           )}
                           <span className="px-2 py-0.5 rounded-md text-[11px] font-bold bg-slate-900 text-white">

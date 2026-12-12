@@ -1,0 +1,50 @@
+{
+  "tema": "Tema 4: El coste y la dimensi?n empresarial",
+  "type": "test",
+  "questions": [
+    {
+      "q": "?BEP = CF / (P - CVu)?, P=25, CVu=15, CF=5000 ? BEP?",
+      "opts": [
+        "500",
+        "50",
+        "200",
+        "1000"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "?Econom?as de escala: costes unitarios disminuyen al aumentar volumen?",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "?Margen de contribuci?n = P - CVu?",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "?BEP = 8000 / 15 =?",
+      "opts": [
+        "533,33",
+        "800",
+        "15",
+        "120"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "?Costes fijos se reparten m?s al aumentar volumen?",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    }
+  ]
+}

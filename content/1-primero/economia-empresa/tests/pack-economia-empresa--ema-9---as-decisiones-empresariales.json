@@ -1,0 +1,54 @@
+{
+  "tema": "Tema 9: Las decisiones empresariales",
+  "type": "test",
+  "questions": [
+    {
+      "q": "?rbol decisi?n: Yes?lanzar, No?no lanzar, ramas Agresivo/Moderado ? nodos finales?",
+      "opts": [
+        "4 nodos finales",
+        "2",
+        "3",
+        "8"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "Criterio Laplace con 3 estados payoffs {100,50,20} ? esperado?",
+      "opts": [
+        "56,67",
+        "30",
+        "50",
+        "170"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "Criterio maximax es optimista, maximin es pesimista?",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "Bajo incertidumbre, Laplace asigna prob. igual a:",
+      "ops": [
+        "Cada estado",
+        "Solo al mejor",
+        "Ninguno",
+        "Solo al peor"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "?rbol decisi?n: ayudar a elegir bajo:",
+      "ops": [
+        "Incertidumbre",
+        "Certeza",
+        "Riesgo nulo",
+        "Informaci?n completa"
+      ],
+      "ans": 0
+    }
+  ]
+}

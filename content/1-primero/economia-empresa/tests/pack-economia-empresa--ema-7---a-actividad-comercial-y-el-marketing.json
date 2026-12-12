@@ -1,0 +1,56 @@
+{
+  "tema": "Tema 7: La actividad comercial y el marketing",
+  "type": "test",
+  "questions": [
+    {
+      "q": "?Cu?l NO es una 4P? Personal, Producto, Precio, Plaza",
+      "opts": [
+        "Personal",
+        "Producto",
+        "Precio",
+        "Plaza"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "MC = P - CVu, P=40, CVu=25 ? MC=?",
+      "opts": [
+        "15?",
+        "65?",
+        "20?",
+        "1,6?"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "BEP = CF / MC, CF=8000, MC=15 ? BEP=?",
+      "opts": [
+        "533,33",
+        "815",
+        "15",
+        "120"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "Las 4P son Producto, Precio, Plaza, ___",
+      "opts": [
+        "Promoci?n",
+        "Personal",
+        "Producci?n",
+        "P?blico"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "Mix marketing = 4P, a?adir 3? P es?",
+      "opts": [
+        "People",
+        "Process",
+        "Physical evidence",
+        "Todos son v?lidos"
+      ],
+      "ans": 0
+    }
+  ]
+}

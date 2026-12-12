@@ -2,11 +2,12 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { BookOpen, CheckSquare, Cpu, PenTool } from 'lucide-react';
+import { BookOpen, CheckSquare, Cpu, FolderOpen, PenTool } from 'lucide-react';
 import { ThemeToggle } from '@/components/ThemeToggle';
 
 const NAV_ITEMS = [
   { href: '/tests', label: 'Tests', icon: CheckSquare, primary: true },
+  { href: '/temas', label: 'Temas', icon: FolderOpen },
   { href: '/apuntes', label: 'Apuntes', icon: BookOpen },
   { href: '/ejercicios', label: 'Ejercicios', icon: PenTool },
 ];

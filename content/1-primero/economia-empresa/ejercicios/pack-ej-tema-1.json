@@ -1,0 +1,26 @@
+{
+  "tema": "Tema 1: La ciencia económica de la empresa",
+  "type": "practica",
+  "exercises": [
+    {
+      "id": "eco-ej-t1-01",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "title": "Clasificar objeto material y formal",
+      "statement": "Clasifica como objeto material u objeto formal: \"El comportamiento de la empresa en sentido microeconómico, estudia las leyes de equilibrio\". Justifica tu respuesta.",
+      "type": "desarrollo",
+      "year": "Curso 2025-2026",
+      "hints": ["Recuerda la diferencia entre qué se estudia y desde qué perspectiva"], "quickAnswer": "objeto material|objeto formal",
+      "solution": "Paso 1: Identificar si el enunciado se refiere a la realidad tangible (objeto material) o a la perspectiva analítica (objeto formal).\\n\\nPaso 2: El texto menciona \"leyes de equilibrio y comportamiento de la empresa en sentido microeconómico\", que es un enfoque analítico y perspectivico.\\n\\n**Resultado:** Objeto formal."
+    },
+    {
+      "id": "eco-ej-t1-02",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "title": "Principios del equilibrio económico",
+      "statement": "Relaciona cada principio con su definición corta: Productividad, Economicidad, Rentabilidad, Equilibrio interno, Innovación, Crecimiento.",
+      "type": "boletin",
+      "year": "Curso 2025-2026",
+      "hints": ["Productividad = outputs/inputs", "Economicidad = valor outputs/valor inputs"], "quickAnswer": "1-Productividad|2-Economicidad|3-Rentabilidad|4-Equilibrio interno|5-Innovación|6-Crecimiento",
+      "solution": "Paso 1: Revisar la tabla de principios del enunciado (líneas 27-34 del tema 1).\\n\\nPaso 2: Asociar cada principio con su definición:\\n- Productividad: relación outputs/inputs\\n- Economicidad: valor outputs/valor inputs\\n- Rentabilidad: relación resultado-capital\\n- Equilibrio interno: estructura de la organización\\n- Innovación: actividad empresarial\\n- Crecimiento: unidad económica\\n\\n**Resultado:** Orden correcto: 1-Prod, 2-Econ, 3-Rent, 4-Equib, 5-Innov, 6-Crec."
+    }
+  ]
+}

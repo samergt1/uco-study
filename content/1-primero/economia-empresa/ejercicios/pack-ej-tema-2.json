@@ -1,0 +1,26 @@
+{
+  "tema": "Tema 2: Principales teorías de la administración",
+  "type": "practica",
+  "exercises": [
+    {
+      "id": "eco-ej-t2-01",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "title": "Clasificar teoría administrativa",
+      "statement": "Clasifica como clásica, neoclásica o moderna: \"Enfoque por sistemas, contingencia y calidad total\". Justifica.",
+      "type": "desarrollo",
+      "year": "Curso 2025-2026",
+      "hints": ["Neoclásica integra lo clásico con lo humano", "Moderna incluye enfoques por sistemas], "quickAnswer": "neoclásica|moderna|clásica",
+      "solution": "Paso 1: Identificar las características clave del enunciado: menciona \"sistemas\", \"contingencia\" y \"calidad total\".\\n\\nPaso 2: Clasificar:\\n- Clásica: Taylor, Fayol, división del trabajo, autoridad\\n- Neoclásica: integra clásicos + humanos/sociales\\n- Moderna: sistemas, contingencia, calidad total (ISO 9001)\\n\\n**Resultado:** Es neoclásica por la integración de enfoques, o moderna si se enfatiza el enfoque por sistemas. Para este tema, la respuesta esperada es neoclásica."
+    },
+    {
+      "id": "eco-ej-t2-02",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "title": "Identificar errores comunes",
+      "statement": "Se comete un error al clasificar una teoría basándose únicamente en su época histórica sin considerar sus aportes conceptuales. ¿Verdadero o falso?",
+      "type": "boletin",
+      "year": "Curso 2025-2026",
+      "hints": ["La época no lo es todo; los aportes conceptuales importan más"], "quickAnswer": "verdadero",
+      "solution": "Paso 1: Recordar que muchas teorías trascienden su época histórica.\\n\\nPaso 2: Ejemplo: los enfoques por sistemas y contingencia aparecen en la literatura moderna pero tienen raíces en la teoría clásica de la organización.\\n\\n**Resultado:** La afirmación es verdadera: clasificar solo por época es un error metodológico. Lo importante son los aportes conceptuales (planificación, estructura, motivación) que perduran más allá del período histórico."
+    }
+  ]
+}

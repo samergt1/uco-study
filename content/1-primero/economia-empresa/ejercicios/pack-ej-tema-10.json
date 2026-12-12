@@ -1,0 +1,26 @@
+{
+  "tema": "Tema 10: La función de recursos humanos",
+  "type": "practica",
+  "exercises": [
+    {
+      "id": "eco-ej-t10-01",
+      "tema": "Tema 10: La función de recursos humanos",
+      "title": "Selección vs contratación",
+      "statement": "Diferenciar selección de reclutamiento: el reclutamiento busca candidatos, la selección los elige. ¿Verdadero o falso?",
+      "type": "boletin",
+      "year": "Curso 2025-2026",
+      "hints": ["Reclutamiento = atraer", "Selección = elegir"], "quickAnswer": "verdadero",
+      "solution": "Paso 1: Recordar las definiciones: reclutamiento es el conjunto de actividades para atraer candidatos a la vacante. Selección es el proceso para elegir entre los candidatos atraídos.\\n\\nPaso 2: La afirmación es verdadera: el reclutamiento busca (atrae), la selección elige (filtra y decide)."
+    },
+    {
+      "id": "eco-ej-t10-02",
+      "tema": "Tema 10: La función de recursos humanos",
+      "title": "Calcular punto de equidad salarial",
+      "statement": "Un empleado tiene salario base 1.800€, plus seniority 200€ y plus rendimiento 300€. ¿Cuánto es el salario total bruto?",
+      "type": "desarrollo",
+      "year": "Curso 2025-2026",
+      "hints": ["Salario total = base + pluses"], "quickAnswer": "2.300",
+      "solution": "Paso 1: Sumar los conceptos salariales: salario base 1.800€ + plus seniority 200€ + plus rendimiento 300€\\n\\nPaso 2: Total = 1.800 + 200 + 300 = 2.300€\\n\\n**Resultado:** 2.300€ salario total bruto."
+    }
+  ]
+}

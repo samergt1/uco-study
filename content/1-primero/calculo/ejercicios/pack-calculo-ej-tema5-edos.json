@@ -13,7 +13,8 @@
         "Deriva $y$ con la regla del cociente.",
         "Después sustituye en $xy'+y$."
       ],
-      "solution": "Derivando:\n$$y'=\\frac{x\\cos x-\\operatorname{sen}x}{x^2}.$$\nEntonces:\n$$xy'+y=\\frac{x\\cos x-\\operatorname{sen}x}{x}+\\frac{\\operatorname{sen}x}{x}=\\cos x.$$\n\n**Resultado:** se cumple la ecuación."
+      "solution": "Derivando:\n$$y'=\\frac{x\\cos x-\\operatorname{sen}x}{x^2}.$$\nEntonces:\n$$xy'+y=\\frac{x\\cos x-\\operatorname{sen}x}{x}+\\frac{\\operatorname{sen}x}{x}=\\cos x.$$\n\n**Resultado:** se cumple la ecuación.",
+      "quickAnswer": "si|verdadero"
     },
     {
       "id": "cal-ej-t5-02",
@@ -27,7 +28,8 @@
         "Deriva $y$ término a término.",
         "Sustituye en $y'+2y$."
       ],
-      "solution": "Derivando:\n$$y'=-2Ce^{-2x}+\\frac13e^x.$$\nEntonces:\n$$y'+2y=(-2C+2C)e^{-2x}+\\left(\\frac13+\\frac23\\right)e^x=e^x.$$\n\n**Resultado:** se cumple la ecuación para cualquier $C$."
+      "solution": "Derivando:\n$$y'=-2Ce^{-2x}+\\frac13e^x.$$\nEntonces:\n$$y'+2y=(-2C+2C)e^{-2x}+\\left(\\frac13+\\frac23\\right)e^x=e^x.$$\n\n**Resultado:** se cumple la ecuación para cualquier $C$.",
+      "quickAnswer": "si|verdadero"
     },
     {
       "id": "cal-ej-t5-03",

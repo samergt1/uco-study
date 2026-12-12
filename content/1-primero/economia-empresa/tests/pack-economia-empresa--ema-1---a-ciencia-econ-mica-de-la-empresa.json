@@ -1,0 +1,56 @@
+{
+  "tema": "Tema 1: La ciencia econ?mica de la empresa",
+  "type": "test",
+  "questions": [
+    {
+      "q": "?Cu?l es el objeto formal de la econom?a de la empresa?",
+      "opts": [
+        "Las leyes de equilibrio y comportamiento de la empresa en sentido microecon?mico",
+        "La realidad f?sico-material de la empresa",
+        "Los fen?menos econ?micos macroecon?micos",
+        "El objeto material tangible"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "?A qu? se refiere el principio de economicidad?",
+      "opts": [
+        "Relaci?n outputs/inputs",
+        "Relaci?n resultado-capital",
+        "Relaci?n valor outputs/valor inputs",
+        "Estructura organizativa"
+      ],
+      "ans": 2
+    },
+    {
+      "q": "?Cu?l es la definici?n correcta de innovaci?n en el contexto empresarial?",
+      "opts": [
+        "Actividad empresarial",
+        "Eficiencia t?cnica",
+        "Relaci?n resultado-capital",
+        "Unidad econ?mica"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "?Qu? distingue el objeto material del objeto formal?",
+      "opts": [
+        "Hechos tangibles vs perspectiva anal?tica",
+        "Costo fijo vs costo variable",
+        "Producci?n vs servicios",
+        "Beneficios vs p?rdidas"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "?Cu?l NO es un principio general del equilibrio econ?mico?",
+      "opts": [
+        "Productividad",
+        "Economicidad",
+        "Rentabilidad",
+        "Oferta y demanda"
+      ],
+      "ans": 3
+    }
+  ]
+}

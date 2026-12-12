@@ -1,0 +1,51 @@
+{
+  "tema": "Tema 10: La funci?n de recursos humanos",
+  "type": "test",
+  "questions": [
+    {
+      "q": "Reclutamiento atrae, selecci?n elige ? ?Verdadero?",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "Salario base 1800 + plus seniority 200 + plus rendimiento 300 = total?",
+      "opts": [
+        "2300?",
+        "2100?",
+        "1900?",
+        "1800?"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "Factores motivadores Herzberg:",
+      "ops": [
+        "Logro, reconocimiento",
+        "Salario, condiciones",
+        "Pol?ticas, supervisi?n"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "Clima organizacional mide:",
+      "ops": [
+        "Satisfacci?n, compromiso",
+        "Beneficios",
+        "N?mina",
+        "Horarios"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "Liderazgo situacional adapta estilo seg?n madurez del empleado:",
+      "ops": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    }
+  ]
+}

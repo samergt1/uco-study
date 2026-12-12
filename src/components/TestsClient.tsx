@@ -33,6 +33,7 @@ import {
   resetSeenForIds,
   useStudyUserState,
 } from '@/lib/study-storage';
+import { findCanonicalTopic } from '@/lib/topics';
 import { RichText } from '@/components/RichText';
 
 type RepeatStrategy = 'smart' | 'unseen' | 'all';
@@ -133,7 +134,15 @@ export function TestsClient({ repository }: { repository: StudyRepository }) {
 
   const [courseId, setCourseId] = useState<string>(initialCourse);
   const [subjectId, setSubjectId] = useState<string>(initialSubject);
-  const [temasBySubject, setTemasBySubject] = useState<Record<string, string[]>>({});
+  const [temasBySubject, setTemasBySubject] = useState<Record<string, string[]>>(() => {
+    const requestedTema = searchParams.get('tema');
+    if (!requestedTema) return {};
+    const subject = repository.curriculum.courses
+      .flatMap((course) => course.subjects)
+      .find((item) => item.id === initialSubject);
+    const canonical = findCanonicalTopic(subject?.temas ?? [], requestedTema);
+    return canonical ? { [initialSubject]: [canonical] } : {};
+  });
   const [sourceFilter, setSourceFilter] = useState<'all' | QuestionSource>('all');
   const [repeatStrategy, setRepeatStrategy] = useState<RepeatStrategy>('smart');
   const [questionCount, setQuestionCount] = useState<number>(0);

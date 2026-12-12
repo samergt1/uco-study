@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import matter from 'gray-matter';
+import { findCanonicalTopic } from '@/lib/topics';
 import type {
   AttachmentFile,
   CurriculumData,
@@ -158,7 +159,11 @@ export function loadStudyRepository(): StudyRepository {
           subjectId: subject.id,
           title: data.title ?? formatAttachmentTitle(path.basename(filePath)),
           type: noteType,
-          tema: data.tema ?? subject.temas[0] ?? 'General',
+          tema:
+            findCanonicalTopic(subject.temas, data.tema) ??
+            data.tema ??
+            subject.temas[0] ??
+            'General',
           year: data.year,
           convocatoria: data.convocatoria,
           author: data.author,
@@ -197,7 +202,12 @@ export function loadStudyRepository(): StudyRepository {
               id: item.id ?? `${course.id}-${subject.id}-${packFile}-${idx}`,
               courseId: item.courseId ?? course.id,
               subjectId: item.subjectId ?? subject.id,
-              tema: item.tema ?? packTema ?? subject.temas[0] ?? 'General',
+              tema:
+                findCanonicalTopic(subject.temas, item.tema ?? packTema) ??
+                item.tema ??
+                packTema ??
+                subject.temas[0] ??
+                'General',
               question: item.question,
               code: item.code,
               options: item.options,
@@ -236,7 +246,12 @@ export function loadStudyRepository(): StudyRepository {
               id: item.id ?? `${course.id}-${subject.id}-ej-${packFile}-${idx}`,
               courseId: item.courseId ?? course.id,
               subjectId: item.subjectId ?? subject.id,
-              tema: item.tema ?? packTema ?? subject.temas[0] ?? 'General',
+              tema:
+                findCanonicalTopic(subject.temas, item.tema ?? packTema) ??
+                item.tema ??
+                packTema ??
+                subject.temas[0] ??
+                'General',
               title: item.title,
               statement: item.statement,
               code: item.code,
@@ -263,7 +278,8 @@ export function loadStudyRepository(): StudyRepository {
         const relParts = rel.split('/');
         const folderType = relParts.length > 1 ? relParts[0] : 'temario';
         const topicMatch = relParts.length > 2 ? relParts[1].match(/^tema[-_ ]?(\d+)$/i) : null;
-        const tema = topicMatch ? `Tema ${Number(topicMatch[1])}` : undefined;
+        const topicHint = topicMatch ? `Tema ${Number(topicMatch[1])}` : fileName;
+        const attachmentTopic = findCanonicalTopic(subject.temas, topicHint);
         const ext = path.extname(fileName).replace(/^\./, '').toUpperCase() || 'ARCHIVO';
         const stats = fs.statSync(filePath);
 
@@ -273,7 +289,7 @@ export function loadStudyRepository(): StudyRepository {
           subjectId: subject.id,
           title: formatAttachmentTitle(fileName),
           type: normalizeMaterialType(folderType),
-          ...(tema ? { tema } : {}),
+          ...(attachmentTopic ? { tema: attachmentTopic } : {}),
           fileName,
           extension: ext,
           publicUrl: `/materiales/${course.id}/${subject.id}/${rel}`,

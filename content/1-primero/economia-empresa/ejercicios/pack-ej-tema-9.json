@@ -1,0 +1,26 @@
+{
+  "tema": "Tema 9: Las decisiones empresariales",
+  "type": "practica",
+  "exercises": [
+    {
+      "id": "eco-ej-t9-01",
+      "tema": "Tema 9: Las decisiones empresariales",
+      "title": "Completar árbol de decisión",
+      "statement": "Una empresa debe decidir si lanzar un nuevo producto (rama Yes) o no (rama No). Si lanza, puede hacer marketing agresivo (rama Agresivo) o moderado (rama Moderado). Escribir las consecuencias esperadas para cada rama final.",
+      "type": "desarrollo",
+      "year": "Curso 2025-2026",
+      "hints": ["Sí = lanzar; No = no lanzar; Agresivo vs Moderado son estrategias de marketing"], "quickAnswer": "Any",
+      "solution": "Paso 1: Identificar las decisiones y consecuencias:\\n- Rama Yes (lanzar):\n  * Agresivo: alta penetración mercado, altos costes publicitarios, riesgo alto\\n  * Moderado: penetración moderada, costes controlados, riesgo medio\\n- Rama No (no lanzar): mantener estado actual, oportunidades perdidas, coste cero de lanzamiento\\n\\n**Resultado:** El árbol tiene 4 nodos finales: {Yes + Agresivo}, {Yes + Moderado}, {No}."
+    },
+    {
+      "id": "eco-ej-t9-02",
+      "tema": "Tema 9: Las decisiones empresariales",
+      "title": "Criterio de Laplace",
+      "statement": "Bajo incertidumbre con 3 estados de naturaleza igualmente probables y payoffs {100, 50, 20}, calcula el esperado por criterio de Laplace.",
+      "type": "desarrollo",
+      "year": "Curso 2025-2026",
+      "hints": ["Laplace = promedio de todos los payoffs"], "quickAnswer": "56.67",
+      "solution": "Paso 1: Recordar que el criterio de Laplace asigna probabilidad igual a cada estado de naturaleza. Con 3 estados, cada uno tiene probabilidad 1/3.\\n\\nPaso 2: Calcular esperado: (100 + 50 + 20) / 3 = 170 / 3 = 56,666...\\n\\n**Resultado:** 56,67 (aproximado)."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "tema": "Tema 6: Subsistema de financiación-inversión",
+  "type": "practica",
+  "exercises": [
+    {
+      "id": "eco-ej-t6-01",
+      "tema": "Tema 6: Subsistema de financiación-inversión",
+      "title": "Calcular WACC simple",
+      "statement": "Una empresa tiene capital propio con costo del 12% (peso 60%) y capital ajeno con costo del 8% (peso 40%). Calcula el WACC.",
+      "type": "desarrollo",
+      "year": "Curso 2025-2026",
+      "hints": ["WACC = Σ(peso × costo)"], "quickAnswer": "9.6|9,6",
+      "solution": "Paso 1: Identificar pesos y costos: capital propio: 60% al 12%, capital ajeno: 40% al 8%.\\n\\nPaso 2: Aplicar fórmula: WACC = (0.60 × 0.12) + (0.40 × 0.08)\\n\\nPaso 3: Calcular: 0.072 + 0.032 = 0.104\\n\\n**Resultado:** 10,4% (o 0,104 en formato decimal)."
+    },
+    {
+      "id": "eco-ej-t6-02",
+      "tema": "Tema 6: Subsistema de financiación-inversión",
+      "title": "Decidir por VAN",
+      "statement": "Un proyecto requiere una inversión de 10.000€ y genera flujos de 3.500€ al año durante 4 años. Si la tasa descartes es 10%, ¿el VAN es positivo? (VAN ≈ 1.099€).",
+      "type": "desarrollo",
+      "year": "Curso 2025-2026",
+      "hints": ["VAN = Σ(CF_t / (1+r)^t) - Inversión"], "quickAnswer": "sí|positivo",
+      "solution": "Paso 1: Aplicar fórmula de VAN descontando cada flujo:\\nAño 1: 3.500 / 1.10 = 3.182€\\nAño 2: 3.500 / 1.10² = 2.893€\\nAño 3: 3.500 / 1.10³ = 2.630€\\nAño 4: 3.500 / 1.10⁴ = 2.391€\\n\\nPaso 2: Sumar flujos descontados: 3.182 + 2.893 + 2.630 + 2.391 = 11.096€\\n\\nPaso 3: Restar inversión: 11.096 - 10.000 = 1.096€ ≈ 1.099€ (pequeñas diferencias de redondeo)\\n\\n**Resultado:** VAN ≈ +1.099€, el proyecto es aceptado (VAN > 0)."
+    }
+  ]
+}

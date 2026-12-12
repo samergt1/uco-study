@@ -24,6 +24,8 @@ import {
   type ExerciseProgressStatus,
 } from '@/lib/study-storage';
 import { RichText } from '@/components/RichText';
+import { findCanonicalTopic } from '@/lib/topics';
+import { isQuickAnswerCorrect } from '@/lib/answer-check';
 
 const TYPE_LABELS: Record<ExerciseType, string> = {
   examen: 'De Examen',
@@ -57,7 +59,17 @@ export function EjerciciosClient({ repository }: { repository: StudyRepository }
 
   const [courseId, setCourseId] = useState<string>(initialCourse);
   const [subjectId, setSubjectId] = useState<string>(initialSubject);
-  const [temaFilter, setTemaFilter] = useState<string>('all');
+  const [temaFilter, setTemaFilter] = useState<string>(() => {
+    const requested = searchParams.get('tema');
+    if (!requested) return 'all';
+    const temas =
+      initialSubject === 'all'
+        ? repository.curriculum.courses.flatMap((c) => c.subjects).flatMap((s) => s.temas)
+        : repository.curriculum.courses
+            .flatMap((c) => c.subjects)
+            .find((s) => s.id === initialSubject)?.temas ?? [];
+    return findCanonicalTopic(temas, requested) ?? 'all';
+  });
   const [typeFilter, setTypeFilter] = useState<'all' | ExerciseType>('all');
   const [difficultyFilter, setDifficultyFilter] = useState<'all' | Difficulty>('all');
   const [statusFilter, setStatusFilter] = useState<'all' | ExerciseProgressStatus>('all');
@@ -135,9 +147,7 @@ export function EjerciciosClient({ repository }: { repository: StudyRepository }
 
   const handleCheckQuickAnswer = (ex: ExerciseItem) => {
     if (!ex.quickAnswer) return;
-    const userVal = (quickInputs[ex.id] ?? '').trim().toLowerCase().replace(/\s+/g, '');
-    const expected = ex.quickAnswer.trim().toLowerCase().replace(/\s+/g, '');
-    const ok = userVal === expected;
+    const ok = isQuickAnswerCorrect(quickInputs[ex.id] ?? '', ex.quickAnswer);
     setQuickFeedback((prev) => ({ ...prev, [ex.id]: ok ? 'ok' : 'bad' }));
     if (ok) {
       handleStatusChange(ex.id, 'resuelto');
@@ -377,8 +387,13 @@ export function EjerciciosClient({ repository }: { repository: StudyRepository }
                     {ex.quickAnswer && (
                       <div className="rounded-xl border border-slate-200 bg-slate-50 p-4 space-y-2">
                         <label className="block text-xs font-semibold text-slate-600">
-                          Comprobar resultado rápido (opcional):
+                          Escribe tu resultado y compruébalo:
                         </label>
+                        <p className="text-[11px] text-slate-500">
+                          Acepta números y expresiones simples: <code>^</code>, <code>/</code>,{' '}
+                          <code>sqrt()</code>, <code>sen</code>, <code>cos</code>, <code>ln</code>.
+                          Para varias respuestas válidas, sepáralas con <code>|</code>.
+                        </p>
                         <div className="flex flex-wrap gap-2">
                           <input
                             type="text"

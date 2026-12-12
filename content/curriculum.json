@@ -93,10 +93,10 @@
           "credits": 6,
           "semester": "1C",
           "category": "FB",
-          "description": "La ciencia económica de la empresa, teorías de la administración, producción, costes, financiación-inversión, marketing, estrategia y toma de decisiones.",
+          "description": "La ciencia económica de la empresa, teorías de la administración, producción, costes, financiación-inversión, marketing, estrategia, decisiones y creación de empresas.",
           "accentColor": "rose",
           "testTrust": "verified",
-          "testNote": "106 preguntas basadas en tus apuntes y en el documento que nos pasaste (temas 1–9). Opciones revisadas para que todas sean plausibles y de longitud similar, sin pistas por descarte.",
+          "testNote": "166 preguntas basadas en tus apuntes y en el documento que nos pasaste (temas 1–12). Opciones revisadas para que todas sean plausibles y de longitud similar, sin pistas por descarte. Se han añadido nuevas preguntas por tema.",
           "temas": [
             "Tema 1: La ciencia económica de la empresa",
             "Tema 2: Principales teorías de la administración",
@@ -106,7 +106,10 @@
             "Tema 6: Subsistema de financiación-inversión",
             "Tema 7: La actividad comercial y el marketing",
             "Tema 8: Estrategia y planificación estratégica",
-            "Tema 9: Las decisiones empresariales"
+            "Tema 9: Las decisiones empresariales",
+            "Tema 10: La función de recursos humanos",
+            "Tema 11: Liderazgo, motivación y comunicación",
+            "Tema 12: Creación de empresas"
           ]
         }
       ]

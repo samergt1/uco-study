@@ -12,7 +12,8 @@
         "Calcula $\\nabla \\times \\vec{A}$ para comprobar si es irrotacional (conservativa) y $\\nabla \\cdot \\vec{A}$ para ver si es solenoidal.",
         "Para el flujo cerrado de un cubo, usa el Teorema de la Divergencia: $\\Phi = \\iiint_V (\\nabla \\cdot \\vec{A})\\,dV$."
       ],
-      "solution": "1. **Rotacional:**\n$$\\nabla \\times \\vec{A} = (0 - 0)\\vec{i} - (-z - 0)\\vec{j} + (0 - x)\\vec{k} = z\\vec{j} - x\\vec{k} \\neq \\vec{0}$$\nLuego **no es irrotacional** (no es conservativa).\n2. **Divergencia:**\n$$\\nabla \\cdot \\vec{A} = \\frac{\\partial(xy)}{\\partial x} + \\frac{\\partial(y^2)}{\\partial y} + \\frac{\\partial(-xz)}{\\partial z} = y + 2y - x = 3y - x \\neq 0$$\nLuego **no es solenoidal**.\n3. **Flujo (Teorema de Gauss):**\n$$\\Phi = \\int_0^L \\int_0^L \\int_0^L (3y - x)\\,dx\\,dy\\,dz = L^3 \\left(\\frac{3L}{2} - \\frac{L}{2}\\right) = L^4$$\nSi las coordenadas del cubo están en metros ($L=2\\text{ m}$): $\\Phi = 2^4 = 16$. Si el lado es $L = 0.02\\text{ m}$: $\\Phi = (0.02)^4 = 1.6 \\times 10^{-7}$."
+      "solution": "1. **Rotacional:**\n$$\\nabla \\times \\vec{A} = (0 - 0)\\vec{i} - (-z - 0)\\vec{j} + (0 - x)\\vec{k} = z\\vec{j} - x\\vec{k} \\neq \\vec{0}$$\nLuego **no es irrotacional** (no es conservativa).\n2. **Divergencia:**\n$$\\nabla \\cdot \\vec{A} = \\frac{\\partial(xy)}{\\partial x} + \\frac{\\partial(y^2)}{\\partial y} + \\frac{\\partial(-xz)}{\\partial z} = y + 2y - x = 3y - x \\neq 0$$\nLuego **no es solenoidal**.\n3. **Flujo (Teorema de Gauss):**\n$$\\Phi = \\int_0^L \\int_0^L \\int_0^L (3y - x)\\,dx\\,dy\\,dz = L^3 \\left(\\frac{3L}{2} - \\frac{L}{2}\\right) = L^4$$\nSi las coordenadas del cubo están en metros ($L=2\\text{ m}$): $\\Phi = 2^4 = 16$. Si el lado es $L = 0.02\\text{ m}$: $\\Phi = (0.02)^4 = 1.6 \\times 10^{-7}$.",
+      "quickAnswer": "1.6e-7|0.00000016|1.6*10^-7"
     },
     {
       "id": "fis-feb26-ej2",
@@ -26,7 +27,8 @@
         "Carga total: $Q = \\rho \\cdot \\frac{4}{3}\\pi R^3$ con $R = 0.07\\text{ m}$.",
         "Para $r = 10\\text{ cm} > R$, la esfera actúa como una carga puntual $Q$ en el centro. A $6\\text{ cm}$ de la superficie, la distancia al centro es $r = 7 + 6 = 13\\text{ cm}$."
       ],
-      "solution": "1. **Carga total:**\n$$Q = 0.018 \\cdot \\frac{4}{3}\\pi (0.07)^3 \\approx 2.586 \\times 10^{-5}\\text{ C}$$\n2. **A $r = 5\\text{ cm} = 0.05\\text{ m}$ (interior):**\n   - Con distribución volumétrica uniforme $\\rho$: $E = \\frac{\\rho r}{3\\varepsilon_0} = \\frac{0.018 \\cdot 0.05}{3 \\cdot 8.854\\times 10^{-12}} \\approx 3.39 \\times 10^7\\text{ N/C}$.\n   - *(Nota: si el enunciado asume conductor metálico en equilibrio, $E_{\\text{int}} = 0$).* \n3. **A $r = 10\\text{ cm} = 0.10\\text{ m}$ (exterior):**\n$$E = \\frac{kQ}{r^2} = \\frac{8.988\\times 10^9 \\cdot 2.586\\times 10^{-5}}{0.10^2} \\approx 2.32 \\times 10^7\\text{ N/C}$$\n4. **Potencial a $6\\text{ cm}$ de la superficie ($r = 0.13\\text{ m}$):**\n$$V = \\frac{kQ}{0.13} \\approx 1.79 \\times 10^6\\text{ V}$$"
+      "solution": "1. **Carga total:**\n$$Q = 0.018 \\cdot \\frac{4}{3}\\pi (0.07)^3 \\approx 2.586 \\times 10^{-5}\\text{ C}$$\n2. **A $r = 5\\text{ cm} = 0.05\\text{ m}$ (interior):**\n   - Con distribución volumétrica uniforme $\\rho$: $E = \\frac{\\rho r}{3\\varepsilon_0} = \\frac{0.018 \\cdot 0.05}{3 \\cdot 8.854\\times 10^{-12}} \\approx 3.39 \\times 10^7\\text{ N/C}$.\n   - *(Nota: si el enunciado asume conductor metálico en equilibrio, $E_{\\text{int}} = 0$).* \n3. **A $r = 10\\text{ cm} = 0.10\\text{ m}$ (exterior):**\n$$E = \\frac{kQ}{r^2} = \\frac{8.988\\times 10^9 \\cdot 2.586\\times 10^{-5}}{0.10^2} \\approx 2.32 \\times 10^7\\text{ N/C}$$\n4. **Potencial a $6\\text{ cm}$ de la superficie ($r = 0.13\\text{ m}$):**\n$$V = \\frac{kQ}{0.13} \\approx 1.79 \\times 10^6\\text{ V}$$",
+      "quickAnswer": "3.39e7|3.39*10^7"
     },
     {
       "id": "fis-feb26-ej3",
@@ -55,7 +57,8 @@
         "Cada plano infinito genera un campo uniforme de módulo $E_1 = \\frac{|\\sigma|}{2\\varepsilon_0}$ perpendicular al plano.",
         "En las zonas exteriores ($x < 3$ y $x > 7$) los campos de ambas láminas tienen sentidos opuestos."
       ],
-      "solution": "Cada lámina produce $E_i = \\frac{5 \\times 10^{-9}}{2 \\cdot 8.854 \\times 10^{-12}} \\approx 282.36\\text{ N/C}$.\n- **$x < 3\\text{ m}$:** $\\vec{E}_1$ apunta hacia $-\\vec{i}$ y $\\vec{E}_2$ hacia $+\\vec{i} \\implies \\vec{E} = \\vec{0}$, luego $V(x) = \\text{cte}$.\n- **$3 < x < 7\\text{ m}$:** ambos apuntan hacia $+\\vec{i} \\implies \\vec{E} = \\frac{\\sigma}{\\varepsilon_0}\\vec{i} \\approx 564.7\\,\\vec{i}\\text{ N/C}$.\n- **$x > 7\\text{ m}$:** se anulan $\\implies \\vec{E} = \\vec{0}$.\n- **Diferencia de potencial entre láminas:** $\\Delta V = E \\cdot d = 564.7 \\cdot (7 - 3) \\approx 2258.9\\text{ V}$."
+      "solution": "Cada lámina produce $E_i = \\frac{5 \\times 10^{-9}}{2 \\cdot 8.854 \\times 10^{-12}} \\approx 282.36\\text{ N/C}$.\n- **$x < 3\\text{ m}$:** $\\vec{E}_1$ apunta hacia $-\\vec{i}$ y $\\vec{E}_2$ hacia $+\\vec{i} \\implies \\vec{E} = \\vec{0}$, luego $V(x) = \\text{cte}$.\n- **$3 < x < 7\\text{ m}$:** ambos apuntan hacia $+\\vec{i} \\implies \\vec{E} = \\frac{\\sigma}{\\varepsilon_0}\\vec{i} \\approx 564.7\\,\\vec{i}\\text{ N/C}$.\n- **$x > 7\\text{ m}$:** se anulan $\\implies \\vec{E} = \\vec{0}$.\n- **Diferencia de potencial entre láminas:** $\\Delta V = E \\cdot d = 564.7 \\cdot (7 - 3) \\approx 2258.9\\text{ V}$.",
+      "quickAnswer": "2258.9|2259"
     },
     {
       "id": "fis-img1-ej3",
@@ -84,7 +87,8 @@
         "Usa $\\varepsilon(t) = -L\\frac{dI}{dt}$.",
         "Para el apartado b), resuelve $3t^2 + 4t - 3 = 0$."
       ],
-      "solution": "1. $\\frac{dI}{dt} = 4t - 3 + 3t^2$, luego $\\varepsilon(t) = -0.1(3t^2 + 4t - 3)$.\n2. **Apartado a):**\n   - En $t = 0\\text{ s}$: $\\varepsilon(0) = -0.1(-3) = +0.3\\text{ V}$.\n   - En $t = 4\\text{ s}$: $\\varepsilon(4) = -0.1(48 + 16 - 3) = -6.1\\text{ V}$.\n3. **Apartado b):** $\\varepsilon(t) = 0 \\implies 3t^2 + 4t - 3 = 0 \\implies t = \\frac{-4 + \\sqrt{16 + 36}}{6} \\approx 0.535\\text{ s}$."
+      "solution": "1. $\\frac{dI}{dt} = 4t - 3 + 3t^2$, luego $\\varepsilon(t) = -0.1(3t^2 + 4t - 3)$.\n2. **Apartado a):**\n   - En $t = 0\\text{ s}$: $\\varepsilon(0) = -0.1(-3) = +0.3\\text{ V}$.\n   - En $t = 4\\text{ s}$: $\\varepsilon(4) = -0.1(48 + 16 - 3) = -6.1\\text{ V}$.\n3. **Apartado b):** $\\varepsilon(t) = 0 \\implies 3t^2 + 4t - 3 = 0 \\implies t = \\frac{-4 + \\sqrt{16 + 36}}{6} \\approx 0.535\\text{ s}$.",
+      "quickAnswer": "0.3"
     },
     {
       "id": "fis-img3-ej4",
@@ -98,7 +102,8 @@
         "$S = \\pi r^2 = 0.01\\pi\\text{ m}^2$ y $\\omega = 2\\pi f = 40\\pi\\text{ rad/s}$.",
         "$\\Phi(t) = B S \\cos(\\omega t)$ y $\\varepsilon(t) = -\\frac{d\\Phi}{dt} = B S \\omega \\sin(\\omega t)$."
       ],
-      "solution": "1. **Flujo y f.e.m. máxima:**\n   - $\\Phi_{\\max} = B S = 0.4 \\cdot \\pi (0.1)^2 = 0.004\\pi \\approx 0.0126\\text{ Wb} \\implies \\Phi(t) = 0.004\\pi\\cos(40\\pi t)\\text{ Wb}$.\n   - $\\varepsilon_{\\max} = B S \\omega = 0.004\\pi \\cdot 40\\pi = 0.16\\pi^2 \\approx 1.58\\text{ V}$.\n2. **Cambios:**\n   - b1) Si se duplica $r$, $S$ se multiplica por $4$: tanto $\\Phi_{\\max}$ como $\\varepsilon_{\\max}$ se multiplican por **$4$**.\n   - b2) Si se duplica $f$, $\\Phi_{\\max}$ **no varía** y $\\varepsilon_{\\max}$ se multiplica por **$2$**.\n3. **Intensidad:** $I(t) = \\frac{\\varepsilon(t)}{10} \\approx 0.158\\sin(40\\pi t)\\text{ A}$ ($I_{\\max} \\approx 0.158\\text{ A}$)."
+      "solution": "1. **Flujo y f.e.m. máxima:**\n   - $\\Phi_{\\max} = B S = 0.4 \\cdot \\pi (0.1)^2 = 0.004\\pi \\approx 0.0126\\text{ Wb} \\implies \\Phi(t) = 0.004\\pi\\cos(40\\pi t)\\text{ Wb}$.\n   - $\\varepsilon_{\\max} = B S \\omega = 0.004\\pi \\cdot 40\\pi = 0.16\\pi^2 \\approx 1.58\\text{ V}$.\n2. **Cambios:**\n   - b1) Si se duplica $r$, $S$ se multiplica por $4$: tanto $\\Phi_{\\max}$ como $\\varepsilon_{\\max}$ se multiplican por **$4$**.\n   - b2) Si se duplica $f$, $\\Phi_{\\max}$ **no varía** y $\\varepsilon_{\\max}$ se multiplica por **$2$**.\n3. **Intensidad:** $I(t) = \\frac{\\varepsilon(t)}{10} \\approx 0.158\\sin(40\\pi t)\\text{ A}$ ($I_{\\max} \\approx 0.158\\text{ A}$).",
+      "quickAnswer": "1.58"
     },
     {
       "id": "fis-img3-ej5",

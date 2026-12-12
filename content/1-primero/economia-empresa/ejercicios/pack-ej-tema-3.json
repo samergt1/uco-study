@@ -1,0 +1,26 @@
+{
+  "tema": "Tema 3: El sistema de producción",
+  "type": "practica",
+  "exercises": [
+    {
+      "id": "eco-ej-t3-01",
+      "tema": "Tema 3: El sistema de producción",
+      "title": "Identificar tipo de sistema productivo",
+      "statement": "Un taller de carpintería que fabrica muebles a medida por encargo utiliza qué tipo de sistema productivo: job shop, batch, flow o proyecto?",
+      "type": "desarrollo",
+      "year": "Curso 2025-2026",
+      "hints": ["Job shop: producción poco variada, volúmenes bajos", "Flow: producción continua, volúmenes altos"], "quickAnswer": "job shop",
+      "solution": "Paso 1: Recordar las características de cada tipo de sistema:\\n- Job shop: producciones únicas o poco variadas, volúmenes bajos, alta variedad\\n- Batch: lotes medianos, cierta variedad, operaciones por lotes\\n- Flow: producción continua o repetitiva, volúmenes muy altos, mínima variedad\\n- Proyecto: único, temporal, con fecha de finalización definida\\n\\nPaso 2: Un taller de carpintería a medida tiene volúmenes bajos, alta variedad (cada mueble es diferente) y se adapta al cliente: corresponde a job shop.\\n\\n**Resultado:** Job shop."
+    },
+    {
+      "id": "eco-ej-t3-02",
+      "tema": "Tema 3: El sistema de producción",
+      "title": "Calcular capacidad efectiva",
+      "statement": "Una línea de ensamblaje tiene capacidad instalada de 500 unidades/día y un factor de eficiencia del 80%. Calcula la capacidad efectiva diaria.",
+      "type": "desarrollo",
+      "year": "Curso 2025-2026",
+      "hints": ["Capacidad efectiva = instalada × eficiencia"], "quickAnswer": "400",
+      "solution": "Paso 1: Aplicar la fórmula: capacidad efectiva = capacidad instalada × factor de eficiencia\\n\\nPaso 2: Sustituir valores: 500 × 0.80 = 400\\n\\n**Resultado:** 400 unidades/día."
+    }
+  ]
+}

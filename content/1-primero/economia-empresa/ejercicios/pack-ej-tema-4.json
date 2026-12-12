@@ -1,0 +1,26 @@
+{
+  "tema": "Tema 4: El coste y la dimensión empresarial",
+  "type": "practica",
+  "exercises": [
+    {
+      "id": "eco-ej-t4-01",
+      "tema": "Tema 4: El coste y la dimensión empresarial",
+      "title": "Calcular punto de equilibrio",
+      "statement": "Una empresa vende un producto a 25€/unidad, coste variable 15€/unidad y costes fijos totales de 5.000€/mes. Calcula el punto de equilibrio en unidades.",
+      "type": "desarrollo",
+      "year": "Curso 2025-2026",
+      "hints": ["BEP = CF / (P - CVu)"], "quickAnswer": "500",
+      "solution": "Paso 1: Identificar los valores: P = 25€ (precio venta), CVu = 15€ (coste variable unidad), CF = 5.000€ (costes fijos).\\n\\nPaso 2: Aplicar fórmula: BEP = CF / (P - CVu) = 5.000 / (25 - 15) = 5.000 / 10\\n\\n**Resultado:** 500 unidades al mes."
+    },
+    {
+      "id": "eco-ej-t4-02",
+      "tema": "Tema 4: El coste y la dimensión empresarial",
+      "title": "Determinar economías de escala",
+      "statement": "Si al duplicar el volumen de producción los costes unitarios disminuyen, la empresa experimenta economías de escala. ¿Verdadero o falso?",
+      "type": "boletin",
+      "year": "Curso 2025-2026",
+      "hints": ["Verdadero si costes fijos se reparten más", "Falso si costes variables aumentan"], "quickAnswer": "verdadero",
+      "solution": "Paso 1: Recordar la definición: economías de escala suceden cuando los costes unitarios disminuyen al aumentar el volumen.\\n\\nPaso 2: El efecto principal es que los costes fijos se distribuyen sobre más unidades, reduciendo el coste fijo por unidad. Si los costes variables crecen proporcionalmente menos que el volumen, también hay economías.\\n\\n**Resultado:** La afirmación es verdadera: en condiciones normales, duplicar el volumen tiende a reducir costes unitarios gracias a la fijación de costes."
+    }
+  ]
+}

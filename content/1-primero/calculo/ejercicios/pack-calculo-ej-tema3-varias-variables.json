@@ -13,7 +13,8 @@
         "El argumento del logaritmo debe ser estrictamente positivo.",
         "No hay ninguna otra restricción en $x$ e $y$."
       ],
-      "solution": "El logaritmo solo está definido cuando su argumento es positivo:\n$$x+y-1>0\\quad\\Longrightarrow\\quad x+y>1.$$\n\n**Resultado:** $D=\\{(x,y)\\in\\mathbb{R}^2: x+y>1\\}$."
+      "solution": "El logaritmo solo está definido cuando su argumento es positivo:\n$$x+y-1>0\\quad\\Longrightarrow\\quad x+y>1.$$\n\n**Resultado:** $D=\\{(x,y)\\in\\mathbb{R}^2: x+y>1\\}$.",
+      "quickAnswer": "x+y>1"
     },
     {
       "id": "cal-ej-t3-02",
@@ -27,7 +28,8 @@
         "Una raíz cuadrada exige que el radicando sea mayor o igual que cero.",
         "Reconoce la ecuación de un elipsoide."
       ],
-      "solution": "Debe cumplirse\n$$1-x^2-4y^2-36z^2\\ge 0\\quad\\Longleftrightarrow\\quad x^2+4y^2+36z^2\\le 1.$$\n\n**Resultado:** $D$ es el elipsoide sólido $x^2+4y^2+36z^2\\le 1$."
+      "solution": "Debe cumplirse\n$$1-x^2-4y^2-36z^2\\ge 0\\quad\\Longleftrightarrow\\quad x^2+4y^2+36z^2\\le 1.$$\n\n**Resultado:** $D$ es el elipsoide sólido $x^2+4y^2+36z^2\\le 1$.",
+      "quickAnswer": "x^2+4y^2+36z^2<=1"
     },
     {
       "id": "cal-ej-t3-03",
@@ -41,7 +43,8 @@
         "Al derivar respecto de $x$, trata $y$ como una constante.",
         "Al derivar respecto de $y$, trata $x$ como una constante."
       ],
-      "solution": "Derivando respecto de $x$:\n$$f_x(x,y)=3.$$\nDerivando respecto de $y$:\n$$f_y(x,y)=-8y^3.$$\n\n**Resultado:** $f_x=3$, $f_y=-8y^3$."
+      "solution": "Derivando respecto de $x$:\n$$f_x(x,y)=3.$$\nDerivando respecto de $y$:\n$$f_y(x,y)=-8y^3.$$\n\n**Resultado:** $f_x=3$, $f_y=-8y^3$.",
+      "quickAnswer": "fx=3;fy=-8y^3"
     },
     {
       "id": "cal-ej-t3-04",
@@ -55,7 +58,8 @@
         "Aplica la regla del cociente manteniendo constante la otra variable.",
         "En $f_x$, el numerador de la regla es $(1)(x+y)-(x-y)(1)$."
       ],
-      "solution": "Para $f_x$, con $y$ constante:\n$$f_x=\\frac{(1)(x+y)-(x-y)(1)}{(x+y)^2}=\\frac{2y}{(x+y)^2}.$$\nPara $f_y$, con $x$ constante:\n$$f_y=\\frac{(-1)(x+y)-(x-y)(1)}{(x+y)^2}=\\frac{-2x}{(x+y)^2}.$$\n\n**Resultado:** $f_x=\\dfrac{2y}{(x+y)^2}$, $f_y=\\dfrac{-2x}{(x+y)^2}$."
+      "solution": "Para $f_x$, con $y$ constante:\n$$f_x=\\frac{(1)(x+y)-(x-y)(1)}{(x+y)^2}=\\frac{2y}{(x+y)^2}.$$\nPara $f_y$, con $x$ constante:\n$$f_y=\\frac{(-1)(x+y)-(x-y)(1)}{(x+y)^2}=\\frac{-2x}{(x+y)^2}.$$\n\n**Resultado:** $f_x=\\dfrac{2y}{(x+y)^2}$, $f_y=\\dfrac{-2x}{(x+y)^2}$.",
+      "quickAnswer": "fx=2y/(x+y)^2;fy=-2x/(x+y)^2"
     },
     {
       "id": "cal-ej-t3-05",
@@ -84,7 +88,8 @@
         "Recuerda que $2\\operatorname{sen}y\\cos y=\\operatorname{sen}(2y)$.",
         "El teorema de Schwarz garantiza que $f_{xy}=f_{yx}$."
       ],
-      "solution": "Primeras derivadas:\n$$f_x=2x\\operatorname{sen}^2 y,\\qquad f_y=2x^2\\operatorname{sen}y\\cos y=x^2\\operatorname{sen}(2y).$$\nSegundas derivadas:\n$$f_{xx}=2\\operatorname{sen}^2 y,$$\n$$f_{yy}=2x^2\\cos(2y),$$\n$$f_{xy}=f_{yx}=4x\\operatorname{sen}y\\cos y=2x\\operatorname{sen}(2y).$$\n\n**Resultado:** $f_{xx}=2\\operatorname{sen}^2y$, $f_{yy}=2x^2\\cos(2y)$, $f_{xy}=2x\\operatorname{sen}(2y)$."
+      "solution": "Primeras derivadas:\n$$f_x=2x\\operatorname{sen}^2 y,\\qquad f_y=2x^2\\operatorname{sen}y\\cos y=x^2\\operatorname{sen}(2y).$$\nSegundas derivadas:\n$$f_{xx}=2\\operatorname{sen}^2 y,$$\n$$f_{yy}=2x^2\\cos(2y),$$\n$$f_{xy}=f_{yx}=4x\\operatorname{sen}y\\cos y=2x\\operatorname{sen}(2y).$$\n\n**Resultado:** $f_{xx}=2\\operatorname{sen}^2y$, $f_{yy}=2x^2\\cos(2y)$, $f_{xy}=2x\\operatorname{sen}(2y)$.",
+      "quickAnswer": "fxx=2sen(y)^2;fyy=2x^2cos(2y);fxy=2xsen(2y)"
     },
     {
       "id": "cal-ej-t3-07",
@@ -98,7 +103,8 @@
         "Define $F(x,y,z)=x^2+y^2+z^2-3xyz$.",
         "Usa $\\dfrac{\\partial z}{\\partial x}=-\\dfrac{F_x}{F_z}$ y análogamente para $y$."
       ],
-      "solution": "Sea $F(x,y,z)=x^2+y^2+z^2-3xyz$. Entonces\n$$F_x=2x-3yz,\\qquad F_y=2y-3xz,\\qquad F_z=2z-3xy.$$\nPor tanto:\n$$\\frac{\\partial z}{\\partial x}=-\\frac{F_x}{F_z}=\\frac{3yz-2x}{2z-3xy},$$\n$$\\frac{\\partial z}{\\partial y}=-\\frac{F_y}{F_z}=\\frac{3xz-2y}{2z-3xy}.$$\n\n**Resultado:** $z_x=\\dfrac{3yz-2x}{2z-3xy}$ y $z_y=\\dfrac{3xz-2y}{2z-3xy}$, siempre que $2z-3xy\\neq 0$."
+      "solution": "Sea $F(x,y,z)=x^2+y^2+z^2-3xyz$. Entonces\n$$F_x=2x-3yz,\\qquad F_y=2y-3xz,\\qquad F_z=2z-3xy.$$\nPor tanto:\n$$\\frac{\\partial z}{\\partial x}=-\\frac{F_x}{F_z}=\\frac{3yz-2x}{2z-3xy},$$\n$$\\frac{\\partial z}{\\partial y}=-\\frac{F_y}{F_z}=\\frac{3xz-2y}{2z-3xy}.$$\n\n**Resultado:** $z_x=\\dfrac{3yz-2x}{2z-3xy}$ y $z_y=\\dfrac{3xz-2y}{2z-3xy}$, siempre que $2z-3xy\\neq 0$.",
+      "quickAnswer": "zx=(3yz-2x)/(2z-3xy);zy=(3xz-2y)/(2z-3xy)"
     },
     {
       "id": "cal-ej-t3-08",
@@ -158,7 +164,8 @@
         "El vector $AB=(-2,2)$ tiene módulo $2\\sqrt2$.",
         "Recuerda que $\\ln(1)=0$."
       ],
-      "solution": "El vector dirección es $\\overrightarrow{AB}=(-2,2)$, unitario $u=(-1,1)/\\sqrt2$.\nLas derivadas parciales son\n$$g_x=\\ln(y)\\cos(x+y),\\qquad g_y=\\frac{\\operatorname{sen}(x+y)}{y}+\\ln(y)\\cos(x+y).$$\nEn $P(0,1)$:\n$$g_x(0,1)=0,\\qquad g_y(0,1)=\\operatorname{sen}(1).$$\n\n(a) $D_u g(P)=\\dfrac{\\operatorname{sen}(1)}{\\sqrt2}$.\n\n(b) La dirección de máxima pendiente es $\\nabla g(P)=(0,\\operatorname{sen}1)$, y su valor máximo es $\\operatorname{sen}1$.\n\n(c) Como $g(0,1)=\\ln(1)\\operatorname{sen}(1)=0$, el plano tangente es\n$$z=0(x-0)+\\operatorname{sen}(1)(y-1)=\\operatorname{sen}(1)\\,(y-1).$$\n\n**Resultado:** (a) $\\operatorname{sen}(1)/\\sqrt2$; (b) dirección $(0,1)$, pendiente $\\operatorname{sen}1$; (c) $z=\\operatorname{sen}(1)(y-1)$."
+      "solution": "El vector dirección es $\\overrightarrow{AB}=(-2,2)$, unitario $u=(-1,1)/\\sqrt2$.\nLas derivadas parciales son\n$$g_x=\\ln(y)\\cos(x+y),\\qquad g_y=\\frac{\\operatorname{sen}(x+y)}{y}+\\ln(y)\\cos(x+y).$$\nEn $P(0,1)$:\n$$g_x(0,1)=0,\\qquad g_y(0,1)=\\operatorname{sen}(1).$$\n\n(a) $D_u g(P)=\\dfrac{\\operatorname{sen}(1)}{\\sqrt2}$.\n\n(b) La dirección de máxima pendiente es $\\nabla g(P)=(0,\\operatorname{sen}1)$, y su valor máximo es $\\operatorname{sen}1$.\n\n(c) Como $g(0,1)=\\ln(1)\\operatorname{sen}(1)=0$, el plano tangente es\n$$z=0(x-0)+\\operatorname{sen}(1)(y-1)=\\operatorname{sen}(1)\\,(y-1).$$\n\n**Resultado:** (a) $\\operatorname{sen}(1)/\\sqrt2$; (b) dirección $(0,1)$, pendiente $\\operatorname{sen}1$; (c) $z=\\operatorname{sen}(1)(y-1)$.",
+      "quickAnswer": "sen(1)/sqrt(2)"
     },
     {
       "id": "cal-ej-t3-12",

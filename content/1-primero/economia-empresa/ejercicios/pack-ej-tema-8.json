@@ -1,0 +1,26 @@
+{
+  "tema": "Tema 8: Estrategia y planificación estratégica",
+  "type": "practica",
+  "exercises": [
+    {
+      "id": "eco-ej-t8-01",
+      "tema": "Tema 8: Estrategia y planificación estratégica",
+      "title": "Identificar nivel estratégico",
+      "statement": "La decisión de entrar en un nuevo negocio internacional pertenece a qué nivel estratégico: corporativo, business o funcional?",
+      "type": "desarrollo",
+      "year": "Curso 2025-2026",
+      "hints": ["Corporativo = qué negocios", "Business = cómo competir", "Funcional = apoyo operativo"], "quickAnswer": "corporativo",
+      "solution": "Paso 1: Recordar los tres niveles estratégicos:\\n- Corporativo: decisiones sobre qué negocios seguir, diversificación, entrada/salida de mercados\\n- Business (o competitivo): cómo competir en cada negocio (ventaja competitiva, posición)\\n- Funcional: recursos y operaciones concretas (RRHH, producción, marketing táctico)\\n\\nPaso 2: Decidir entrar en un nuevo negocio es una decisión sobre la composición del portafolio de la empresa: nivel corporativo.\\n\\n**Resultado:** Corporativo."
+    },
+    {
+      "id": "eco-ej-t8-02",
+      "tema": "Tema 8: Estrategia y planificación estratégica",
+      "title": "Aplicar FODA correctamente",
+      "statement": "Al realizar un análisis FODA, es un error listar factores en lugar de analizarlos. ¿Verdadero o falso?",
+      "type": "boletin",
+      "year": "Curso 2025-2026",
+      "hints": ["FODA requiere conexión entre factores y estrategia"], "quickAnswer": "verdadero",
+      "solution": "Paso 1: Recordar que FODA (Forzas, Oportunidades, Debilidades, Amenazas) es una herramienta de diagnóstico, no una simple lista.\\n\\nPaso 2: El valor de FODA radica en relacionar cada factor con la estrategia de la empresa y en usarlo para la toma de decisiones. Listar sin análisis no aporta valor estratégico.\\n\\n**Resultado:** La afirmación es verdadera: FODA requiere análisis, no solo listado."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "tema": "Tema 11: Liderazgo, motivaci?n y comunicaci?n",
+  "type": "test",
+  "questions": [
+    {
+      "q": "Herzberg: salario y condiciones son factores:",
+      "ops": [
+        "Higi?nicos",
+        "Motivadores",
+        "Neutrales",
+        "Extremos"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "Mejorar salarios ? rendimiento temporal que vuelve atr?s ? ?Son higi?nicos o motivadores?",
+      "ops": [
+        "Higi?nicos",
+        "Motivadores",
+        "Ambos",
+        "Ninguno"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "Liderazgo situacional Hersey-Blanchard:",
+      "ops": [
+        "Adapta estilo a madurez",
+        "Estilo ?nico",
+        "Carisma",
+        "Transformacional"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "Comunicaci?n en organizaci?n incluye:",
+      "ops": [
+        "Canales formales e informales",
+        "Solo escritos",
+        "Solo verbales",
+        "Solo gerencial"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "Clima organizacional refleja:",
+      "ops": [
+        "Ambiente interno",
+        "Exterior",
+        "Mercado",
+        "Competencia"
+      ],
+      "ans": 0
+    }
+  ]
+}

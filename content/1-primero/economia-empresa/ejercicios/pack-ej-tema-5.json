@@ -1,0 +1,26 @@
+{
+  "tema": "Tema 5: Otras variables del subsistema de producción",
+  "type": "practica",
+  "exercises": [
+    {
+      "id": "eco-ej-t5-01",
+      "tema": "Tema 5: Otras variables del subsistema de producción",
+      "title": "Principio Kanban: límite de WIP",
+      "statement": "En un sistema Kanban, si se triplica el número de tarjetas Kanban, ¿qué sucede con el límite de WIP (trabajo en proceso)?",
+      "type": "desarrollo",
+      "year": "Curso 2025-2026",
+      "hints": ["Kanban es sistema pull, las tarjetas limitan el WIP"], "quickAnswer": "se triplica|se multiplica por 3",
+      "solution": "Paso 1: Recordar el principio básico de Kanban: cada tarjeta representa una unidad de trabajo y limita el WIP en esa etapa.\\n\\nPaso 2: Si se triplican las tarjetas, el límite máximo de trabajo en proceso también se triplica, ya que hay más autorizaciones de producción en circulación.\\n\\n**Resultado:** El límite de WIP se triplica (se multiplica por 3)."
+    },
+    {
+      "id": "eco-ej-t5-02",
+      "tema": "Tema 5: Otras variables del subsistema de producción",
+      "title": "Calcular OEE básico",
+      "statement": "Una planta tiene disponibilidad del 90%, rendimiento del 85% y calidad del 95%. Calcula el OEE global.",
+      "type": "desarrollo",
+      "year": "Curso 2025-2026",
+      "hints": ["OEE = disponibilidad × rendimiento × calidad"], "quickAnswer": "0.73|73%",
+      "solution": "Paso 1: Aplicar fórmula: OEE = disponibilidad × rendimiento × calidad\\n\\nPaso 2: Sustituir: OEE = 0.90 × 0.85 × 0.95\\n\\nPaso 3: Calcular: 0.90 × 0.85 = 0.765; 0.765 × 0.95 = 0.72675\\n\\n**Resultado:** 0.72675 ≈ 72,7% (redondeado a 73%)."
+    }
+  ]
+}

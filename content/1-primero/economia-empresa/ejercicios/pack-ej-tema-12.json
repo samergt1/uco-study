@@ -1,0 +1,26 @@
+{
+  "tema": "Tema 12: Creación de empresas",
+  "type": "practica",
+  "exercises": [
+    {
+      "id": "eco-ej-t12-01",
+      "tema": "Tema 12: Creación de empresas",
+      "title": "Elegir forma jurídica",
+      "statement": "Un emprendedor quiere limitar su responsabilidad patrimonial a sus aportaciones y tributar por el IRPF de las personas físicas. La forma jurídica más adecuada es la...",
+      "type": "desarrollo",
+      "year": "Curso 2025-2026",
+      "hints": ["SL limita responsabilidad a aportaciones", "Empresario individual no limita responsabilidad"], "quickAnswer": "SL|Sociedad Limitada",
+      "solution": "Paso 1: Revisar las formas jurídicas y sus características:\\n- Empresario individual: responsabilidad ilimitaria con patrimonio personal\\n- Sociedad colectiva: socios con responsabilidad solidaria ilimitada\\n- Sociedad comanditaria: socios colectivos (responsabilidad ilimitada) y comanditarios (responsabilidad hasta sus aportaciones)\n- Sociedad Anónima (SA): capital dividido en acciones, responsabilidad limitada a aportaciones, pero requisitos formales más complejos\n- Sociedad Limitada (SL): como la SA pero con requisitos más flexibles, ideal para pymes y emprendedores\\n\\nPaso 2: Los requisitos del emprendedor (limitar responsabilidad a aportaciones + tributar por IRPF de personas físicas) caracterizan a la SL.\\n\\n**Resultado:** Sociedad Limitada (SL)."
+    },
+    {
+      "id": "eco-ej-t12-02",
+      "tema": "Tema 12: Creación de empresas",
+      "title": "Plan de empresa: sección financiera",
+      "statement": "En el plan de empresa, la sección financiera debe incluir al menos tres elementos básicos. Enuméralos.",
+      "type": "boletin",
+      "year": "Curso 2025-2026",
+      "hints": ["Inversión inicial, estado de resultados, flujo de caja"], "quickAnswer": "inversión inicial|estado de resultados|flujo de caja",
+      "solution": "Paso 1: Recordar los tres elementos esenciales de la sección financiera de un plan de empresa:\\n- Inversión inicial: cuantía de recursos necesarios para iniciar\\n- Estado de resultados proyectado: ingresos, costes y beneficios esperados\\n- Flujo de caja proyectado: entradas y salidas de efectivo a lo largo del tiempo\\n\\n**Resultado:** Los tres elementos son: inversión inicial, estado de resultados proyectado, flujo de caja proyectado."
+    }
+  ]
+}

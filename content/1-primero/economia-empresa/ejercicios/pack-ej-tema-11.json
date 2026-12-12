@@ -1,0 +1,26 @@
+{
+  "tema": "Tema 11: Liderazgo, motivación y comunicación",
+  "type": "practica",
+  "exercises": [
+    {
+      "id": "eco-ej-t11-01",
+      "tema": "Tema 11: Liderazgo, motivación y comunicación",
+      "title": "Identificar teoría de motivación",
+      "statement": "Una empresa mejora los salarios y las condiciones de trabajo, y el rendimiento aumenta temporalmente pero luego vuelve a los niveles anteriores. Según Herzberg, esto indica que los factores mejorados son...",
+      "type": "boletin",
+      "year": "Curso 2025-2026",
+      "hints": ["Herzberg: higiénicos satisfacen temporalmente, los motivadores son duraderos"], "quickAnswer": "higiénicos",
+      "solution": "Paso 1: Recordar la teoría de los dos factores de Herzberg:\\n- Factores higiénicos: salario, condiciones de trabajo, políticas empresariales. Si mejoran, satisfacción temporal; si empeoran, insatisfacción.\n- Factores motivadores: logro, reconocimiento, responsabilidad, crecimiento. Producen satisfacción real y duradera.\n\\nPaso 2: El enunciado describe un patrón típico de los factores higiénicos: mejora temporal que no perdura.\\n\\n**Resultado:** Los factores mejorados son higiénicos (salario y condiciones)."
+    },
+    {
+      "id": "eco-ej-t11-02",
+      "tema": "Tema 11: Liderazgo, motivación y comunicación",
+      "title": "Estilo de liderazgo situacional",
+      "statement": "Un líder que adapta su estilo (direccional, coach, de apoyo, delegador) según la madurez del empleado y la situación, está aplicando qué modelo?",
+      "type": "desarrollo",
+      "year": "Curso 2025-2026",
+      "hints": ["Modelo situacional de Hersey y Blanchard"], "quickAnswer": "situacional Hersey-Blanchard",
+      "solution": "Paso 1: Identificar las características del enunciado: adapta el estilo según la situación y el empleado.\\n\\nPaso 2: Este es el modelo de liderazgo situacional de Hersey y Blanchard, que propone cuatro estilos (directivo, coach, de apoyo, delegador) que se ajustan al nivel de madurez (competencia + compromiso) del subordinado.\\n\\n**Resultado:** Modelo de liderazgo situacional (Hersey-Blanchard)."
+    }
+  ]
+}

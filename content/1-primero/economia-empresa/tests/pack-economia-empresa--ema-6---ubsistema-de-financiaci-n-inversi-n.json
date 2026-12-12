@@ -1,0 +1,50 @@
+{
+  "tema": "Tema 6: Subsistema de financiaci?n-inversi?n",
+  "type": "test",
+  "questions": [
+    {
+      "q": "WACC = (0.6?0.12)+(0.4?0.08) =?",
+      "opts": [
+        "10,4%",
+        "9,6%",
+        "12%",
+        "8%"
+      ],
+      "ans": 1
+    },
+    {
+      "q": "Proyecto: inversi?n 10.000, flujos 3.500 4 a?os, tasa 10% ? VAN?",
+      "opts": [
+        "+1.099?",
+        "-1.099?",
+        "0",
+        "2.000?"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "VAN > 0 ? proyecto aceptado?",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "Fuentes propias: capital social, reservas",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "WACC une financiaci?n e inversi?n:",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "tema": "Tema 3: El sistema de producci?n",
+  "type": "test",
+  "questions": [
+    {
+      "q": "?Tipo de sistema: taller de carpinter?a a medida?",
+      "opts": [
+        "Job shop",
+        "Batch",
+        "Flow",
+        "Proyecto"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "?Capacidad efectiva de 500 u/d?a con 80% de eficiencia?",
+      "opts": [
+        "400",
+        "450",
+        "350",
+        "500"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "?Job shop se caracteriza por?",
+      "opts": [
+        "Vol?menes bajos, alta variedad",
+        "Vol?menes altos, m?nima variedad",
+        "Producci?n continua",
+        "Lotes medianos"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "?Flow se caracteriza por?",
+      "opts": [
+        "Vol?menes altos, m?nima variedad",
+        "Alta variedad, vol?menes bajos",
+        "Producci?n por lotes",
+        "Proyectos ?nicos"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "?ERROR: capacidad instalada siempre = efectiva?",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 1
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "tema": "Tema 2: Principales teor?as de la administraci?n",
+  "type": "test",
+  "questions": [
+    {
+      "q": "?Qu? enfoque integra lo cl?sico con lo humano y social?",
+      "opts": [
+        "Cl?sica",
+        "Neocl?sica",
+        "Moderna",
+        "Postmoderna"
+      ],
+      "ans": 1
+    },
+    {
+      "q": "?Cu?l de estas es una teor?a moderna de la administraci?n?",
+      "opts": [
+        "Enfoque por sistemas",
+        "Administraci?n cient?fica",
+        "Administraci?n por objetivos",
+        "Cadena de mando"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "?Error com?n en clasificaci?n: basarse solo en la ?poca hist?rica?",
+      "opts": [
+        "Verdadero",
+        "Falso"
+      ],
+      "ans": 0
+    },
+    {
+      "q": "?Qu? enfoque considera la calidad total como componente?",
+      "opts": [
+        "Cl?sica",
+        "Neocl?sica",
+        "Moderna",
+        "Por proyectos"
+      ],
+      "ans": 2
+    },
+    {
+      "q": "?Cu?l es el enfoque por sistemas, contingencia y calidad total?",
+      "opts": [
+        "Cl?sica",
+        "Neocl?sica",
+        "Moderna",
+        "Por proyectos"
+      ],
+      "ans": 2
+    }
+  ]
+}

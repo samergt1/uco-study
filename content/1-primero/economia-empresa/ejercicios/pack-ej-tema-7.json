@@ -1,0 +1,26 @@
+{
+  "tema": "Tema 7: La actividad comercial y el marketing",
+  "type": "practica",
+  "exercises": [
+    {
+      "id": "eco-ej-t7-01",
+      "tema": "Tema 7: La actividad comercial y el marketing",
+      "title": "Identificar el elemento incorrecto del mix",
+      "statement": "¿Cuál de los siguientes NO es uno de las 4P del mix de marketing: Producto, Precio, Plaza, Promoción, Personal?",
+      "type": "boletin",
+      "year": "Curso 2025-2026",
+      "hints": ["Las 4P son Producto, Precio, Plaza, Promoción"], "quickAnswer": "Personal",
+      "solution": "Paso 1: Recordar las 4P fundamentales del mix de marketing: Producto, Precio, Plaza y Promoción.\\n\\nPaso 2: El elemento "Personal" no es una de las 4P clásicas (aunque recursos humanos es importante en la estrategia global).\\n\\n**Resultado:** Personal es la respuesta correcta (no es una de las 4P)."
+    },
+    {
+      "id": "eco-ej-t7-02",
+      "tema": "Tema 7: La actividad comercial y el marketing",
+      "title": "Calcular margen de contribución",
+      "statement": "Un producto tiene precio de venta de 40€ por unidad y coste variable de 25€/unidad. Calcula el margen de contribución por unidad y el punto de equilibrio si los costes fijos son 8.000€.",
+      "type": "desarrollo",
+      "year": "Curso 2025-2026",
+      "hints": ["MC = P - CVu; BEP = CF / MC"], "quickAnswer": "15€|533,33",
+      "solution": "Paso 1: Calcular margen de contribución por unidad: MC = P - CVu = 40 - 25 = 15€\\n\\nPaso 2: Calcular punto de equilibrio: BEP = CF / MC = 8.000 / 15 = 533,33 unidades\\n\\n**Resultado:** Margen de contribución = 15€/unidad; Punto de equilibrio = 533,33 unidades (aprox. 533 unidades)."
+    }
+  ]
+}
