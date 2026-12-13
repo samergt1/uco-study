@@ -1,0 +1,128 @@
+{
+  "subject": "economia-empresa",
+  "type": "test",
+  "source": "teoria",
+  "tema": "Tema 6: Subsistema de financiación-inversión",
+  "questions": [
+    {
+      "id": "eco-t6-01",
+      "tema": "Tema 6: Subsistema de financiación-inversión",
+      "question": "¿Cuáles son fuentes de recursos propios de la empresa?",
+      "options": [
+        "El capital social y las reservas",
+        "Los préstamos bancarios a largo plazo",
+        "Los créditos de proveedores",
+        "Las emisiones de obligaciones y bonos"
+      ],
+      "correctIndex": 0,
+      "explanation": "Los recursos propios proceden del capital aportado por los socios y de las reservas generadas (autofinanciación); préstamos, créditos y bonos son recursos ajenos.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t6-02",
+      "tema": "Tema 6: Subsistema de financiación-inversión",
+      "question": "Los capitales permanentes de una empresa están formados por:",
+      "options": [
+        "El patrimonio neto y el pasivo no corriente",
+        "El pasivo no corriente y el pasivo corriente",
+        "El patrimonio neto y el pasivo corriente",
+        "El activo corriente y el activo no corriente"
+      ],
+      "correctIndex": 0,
+      "explanation": "Los capitales permanentes son los recursos a largo plazo: patrimonio neto más pasivo no corriente. Financian el activo no corriente y parte del corriente.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t6-03",
+      "tema": "Tema 6: Subsistema de financiación-inversión",
+      "question": "El fondo de maniobra o fondo de rotación se calcula como:",
+      "options": [
+        "Activo corriente menos pasivo corriente, o capitales permanentes menos activo no corriente",
+        "Activo no corriente menos pasivo no corriente",
+        "Patrimonio neto menos activo total",
+        "Pasivo corriente menos activo corriente"
+      ],
+      "correctIndex": 0,
+      "explanation": "El fondo de maniobra es la parte del activo corriente financiada con recursos permanentes: AC − PC = CP − ANC. Su signo negativo indica riesgo de liquidez.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t6-04",
+      "tema": "Tema 6: Subsistema de financiación-inversión",
+      "question": "¿Qué significa que el VAN de un proyecto sea positivo?",
+      "options": [
+        "Que el proyecto crea valor y es aceptable, al superar la rentabilidad exigida",
+        "Que el proyecto debe rechazarse por tener riesgo elevado",
+        "Que la TIR del proyecto es menor que el coste de capital",
+        "Que el desembolso inicial se recupera en el primer año"
+      ],
+      "correctIndex": 0,
+      "explanation": "VAN > 0 implica que los flujos actualizados superan el desembolso inicial y remuneran el coste de capital; el proyecto crea valor y debe aceptarse.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t6-05",
+      "tema": "Tema 6: Subsistema de financiación-inversión",
+      "question": "La TIR (tasa interna de rentabilidad) es:",
+      "options": [
+        "El tipo de descuento que hace el VAN igual a cero",
+        "El tipo de descuento que maximiza el VAN del proyecto",
+        "El plazo necesario para recuperar el desembolso inicial",
+        "El cociente entre el beneficio neto y los recursos propios"
+      ],
+      "correctIndex": 0,
+      "explanation": "La TIR es la tasa que anula el VAN. Se acepta el proyecto si TIR > coste de capital; es un criterio dinámico porque descuenta los flujos.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t6-06",
+      "tema": "Tema 6: Subsistema de financiación-inversión",
+      "question": "El plazo de recuperación o pay-back es un criterio:",
+      "options": [
+        "Estático, porque no tiene en cuenta el momento temporal de los flujos",
+        "Dinámico, porque actualiza todos los flujos de caja",
+        "Equivalente exacto a la TIR del proyecto",
+        "Que mide la rentabilidad por unidad monetaria invertida"
+      ],
+      "correctIndex": 0,
+      "explanation": "El pay-back indica cuánto tarda en recuperarse el desembolso inicial con los flujos de caja, sin descontarlos; por eso es un criterio estático.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t6-07",
+      "tema": "Tema 6: Subsistema de financiación-inversión",
+      "question": "La rentabilidad económica (RE) de una empresa se calcula como:",
+      "options": [
+        "Beneficio económico (BAIT) dividido entre el activo total",
+        "Beneficio neto dividido entre los recursos propios",
+        "Beneficio neto dividido entre las ventas",
+        "Activo total dividido entre el patrimonio neto"
+      ],
+      "correctIndex": 0,
+      "explanation": "La RE mide la rentabilidad de los activos (BAIT/Activo); la rentabilidad financiera (RF) relaciona el beneficio neto con los recursos propios.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t6-08",
+      "tema": "Tema 6: Subsistema de financiación-inversión",
+      "question": "¿En qué supuesto el endeudamiento empeora la rentabilidad financiera?",
+      "options": [
+        "Cuando la rentabilidad económica es inferior al coste de la deuda",
+        "Cuando la rentabilidad económica supera al coste de la deuda",
+        "Cuando la rentabilidad económica iguala al coste de la deuda",
+        "Cuando la empresa no tiene deudas"
+      ],
+      "correctIndex": 0,
+      "explanation": "El apalancamiento financiero solo es favorable si RE > coste de la deuda; si RE < i, cada euro prestado reduce la rentabilidad de los recursos propios.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    }
+  ]
+}

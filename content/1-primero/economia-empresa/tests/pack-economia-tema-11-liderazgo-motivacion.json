@@ -1,0 +1,113 @@
+{
+  "subject": "economia-empresa",
+  "type": "test",
+  "source": "teoria",
+  "tema": "Tema 11: Liderazgo, motivación y comunicación",
+  "questions": [
+    {
+      "id": "eco-t11-01",
+      "tema": "Tema 11: Liderazgo, motivación y comunicación",
+      "question": "Según la teoría bifactorial de Herzberg, el salario y las condiciones de trabajo son:",
+      "options": [
+        "Factores higiénicos: evitan la insatisfacción, pero no motivan por sí mismos",
+        "Factores motivadores: generan satisfacción y compromiso duradero",
+        "Factores neutros que no influyen en el comportamiento",
+        "Factores de autorrealización ligados al logro personal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Para Herzberg los factores higiénicos (salario, condiciones, políticas) previenen la insatisfacción; los motivadores (logro, reconocimiento, responsabilidad) generan satisfacción.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t11-02",
+      "tema": "Tema 11: Liderazgo, motivación y comunicación",
+      "question": "En la jerarquía de Maslow, ¿cuál es el orden correcto de las necesidades, de menor a mayor nivel?",
+      "options": [
+        "Fisiológicas, seguridad, sociales, estima y autorrealización",
+        "Seguridad, fisiológicas, estima, sociales y autorrealización",
+        "Sociales, fisiológicas, seguridad, autorrealización y estima",
+        "Autorrealización, estima, sociales, seguridad y fisiológicas"
+      ],
+      "correctIndex": 0,
+      "explanation": "Maslow ordena las necesidades en cinco niveles: fisiológicas, de seguridad, sociales, de estima y de autorrealización; al satisfacerse una, surge la siguiente.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t11-03",
+      "tema": "Tema 11: Liderazgo, motivación y comunicación",
+      "question": "El liderazgo situacional de Hersey y Blanchard sostiene que el líder debe:",
+      "options": [
+        "Adaptar su estilo al nivel de madurez y competencia de sus colaboradores",
+        "Aplicar siempre un estilo democrático en cualquier situación",
+        "Mantener un único estilo de dirección durante toda su carrera",
+        "Delegar todas las decisiones desde el primer día"
+      ],
+      "correctIndex": 0,
+      "explanation": "El modelo situacional propone adaptar el estilo (dirigir, persuadir, participar, delegar) al grado de madurez del colaborador para la tarea concreta.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t11-04",
+      "tema": "Tema 11: Liderazgo, motivación y comunicación",
+      "question": "El liderazgo transformacional se diferencia del transaccional en que:",
+      "options": [
+        "Inspira y cambia valores y actitudes, más allá del intercambio de recompensas",
+        "Se limita a supervisar el cumplimiento de las tareas asignadas",
+        "Se basa exclusivamente en el poder coercitivo del cargo",
+        "No tiene en cuenta la visión ni los objetivos de la organización"
+      ],
+      "correctIndex": 0,
+      "explanation": "El transaccional intercambia recompensas por rendimiento; el transformacional genera compromiso mediante una visión inspiradora y el desarrollo de las personas.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t11-05",
+      "tema": "Tema 11: Liderazgo, motivación y comunicación",
+      "question": "El clima organizacional refleja:",
+      "options": [
+        "El ambiente interno percibido por los miembros de la organización",
+        "El entorno económico y competitivo de la empresa",
+        "La cuota de mercado alcanzada por la empresa",
+        "El nivel de endeudamiento de la organización"
+      ],
+      "correctIndex": 0,
+      "explanation": "El clima organizacional es la percepción compartida del ambiente interno (satisfacción, compromiso, relaciones); se distingue de la cultura, que son los valores y supuestos profundos.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t11-06",
+      "tema": "Tema 11: Liderazgo, motivación y comunicación",
+      "question": "La comunicación en las organizaciones incluye:",
+      "options": [
+        "Canales formales e informales, verticales y horizontales",
+        "Únicamente los documentos escritos aprobados por la dirección",
+        "Solo la comunicación verbal entre directivos",
+        "Exclusivamente los mensajes enviados por correo electrónico"
+      ],
+      "correctIndex": 0,
+      "explanation": "Existen canales formales (previstos por la organización) e informales (los 'pasillos'), descendentes, ascendentes y horizontales; todos influyen en el clima y en los resultados.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t11-07",
+      "tema": "Tema 11: Liderazgo, motivación y comunicación",
+      "question": "La teoría X de McGregor considera que:",
+      "options": [
+        "El trabajador evita el trabajo y necesita control y supervisión estrecha",
+        "El trabajador se autodirige y busca responsabilidades",
+        "La motivación depende solo del entorno físico del trabajo",
+        "El liderazgo no influye en el rendimiento de las personas"
+      ],
+      "correctIndex": 0,
+      "explanation": "La teoría X parte de una visión pesimista del trabajador (control y coerción); la teoría Y confía en su capacidad de autocontrol y responsabilidad.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    }
+  ]
+}

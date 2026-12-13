@@ -1,0 +1,113 @@
+{
+  "subject": "economia-empresa",
+  "type": "test",
+  "source": "teoria",
+  "tema": "Tema 3: El sistema de producción",
+  "questions": [
+    {
+      "id": "eco-t3-01",
+      "tema": "Tema 3: El sistema de producción",
+      "question": "Son elementos ESTRATÉGICOS del sistema de producción:",
+      "options": [
+        "Localización, capacidad, selección del proceso y tecnología",
+        "Gestión de stocks, previsión de demanda y programación",
+        "Control de calidad, mantenimiento y mejora continua",
+        "Compras, almacenamiento y distribución física"
+      ],
+      "correctIndex": 0,
+      "explanation": "Las decisiones estratégicas de producción son las de largo plazo: localización, capacidad, proceso, tecnología e infraestructura. Las tácticas son las de stocks, previsión, planificación y control.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t3-02",
+      "tema": "Tema 3: El sistema de producción",
+      "question": "La decisión de localización de una planta es de tipo:",
+      "options": [
+        "Estratégica, porque compromete recursos a largo plazo y es difícil de revertir",
+        "Táctica, porque se revisa cada semana",
+        "Operativa, porque depende de la producción diaria",
+        "Logística inversa, porque afecta a las devoluciones"
+      ],
+      "correctIndex": 0,
+      "explanation": "La localización condiciona costes, accesibilidad y mercado durante toda la vida de la planta; es una decisión estratégica de largo plazo.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t3-03",
+      "tema": "Tema 3: El sistema de producción",
+      "question": "Respecto a la capacidad, ¿qué relación es correcta?",
+      "options": [
+        "La capacidad utilizada no puede superar a la capacidad efectiva, que a su vez no puede superar a la instalada",
+        "La capacidad efectiva es siempre igual a la capacidad instalada",
+        "La capacidad instalada depende de la demanda del mes",
+        "La capacidad utilizada es siempre mayor que la instalada"
+      ],
+      "correctIndex": 0,
+      "explanation": "La capacidad instalada es el máximo teórico de la planta; la efectiva descuenta paradas y limitaciones reales; la utilizada es la realmente empleada.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t3-04",
+      "tema": "Tema 3: El sistema de producción",
+      "question": "La producción múltiple es aquella que:",
+      "options": [
+        "Obtiene varios productos diferenciados en el mismo proceso",
+        "Repite el mismo producto en series durante todo el año",
+        "Integra los elementos en varias plantas industriales",
+        "Consta de una única etapa de transformación"
+      ],
+      "correctIndex": 0,
+      "explanation": "La producción múltiple se caracteriza por obtener varios productos diferenciados; la simple obtiene un único producto o familia muy homogénea.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t3-05",
+      "tema": "Tema 3: El sistema de producción",
+      "question": "La distribución en planta orientada al proceso (por talleres) se caracteriza por:",
+      "options": [
+        "Agrupar máquinas y operarios por tipo de operación, con productos que recorren distintos talleres",
+        "Ordenar las máquinas según la secuencia fija de fabricación de un producto",
+        "Situar el producto en una única posición y desplazar los recursos hasta él",
+        "Eliminar la necesidad de almacenamiento intermedio"
+      ],
+      "correctIndex": 0,
+      "explanation": "El layout por proceso agrupa por función (tornos, fresadoras, pintura) y da flexibilidad ante productos variados; el layout por producto ordena según la secuencia fija (cadena).",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t3-06",
+      "tema": "Tema 3: El sistema de producción",
+      "question": "Señala el rasgo propio de los servicios frente a los bienes:",
+      "options": [
+        "Son intangibles y se producen y consumen de forma simultánea",
+        "Se almacenan sin dificultad hasta su venta",
+        "Su calidad es siempre idéntica en cada prestación",
+        "No requieren contacto con el cliente en ningún caso"
+      ],
+      "correctIndex": 0,
+      "explanation": "Los servicios son intangibles, se producen y consumen simultáneamente, son heterogéneos (varían entre prestaciones) y no pueden almacenarse.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t3-07",
+      "tema": "Tema 3: El sistema de producción",
+      "question": "La producción por proyectos se emplea cuando:",
+      "options": [
+        "El producto es único, a medida y de gran complejidad, con fecha de entrega fija",
+        "Se fabrican miles de unidades idénticas en cadena",
+        "El producto es homogéneo y la demanda muy estable",
+        "No existe fecha de entrega comprometida con el cliente"
+      ],
+      "correctIndex": 0,
+      "explanation": "En la producción por proyectos (obra, buque, instalación) el producto es único, el proceso poco repetitivo y los recursos se desplazan al lugar del proyecto.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    }
+  ]
+}

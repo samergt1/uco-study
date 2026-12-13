@@ -1,0 +1,98 @@
+{
+  "subject": "economia-empresa",
+  "type": "test",
+  "source": "teoria",
+  "tema": "Tema 10: La función de recursos humanos",
+  "questions": [
+    {
+      "id": "eco-t10-01",
+      "tema": "Tema 10: La función de recursos humanos",
+      "question": "¿Cuál es la diferencia entre reclutamiento y selección?",
+      "options": [
+        "El reclutamiento atrae candidatos; la selección elige al más adecuado",
+        "El reclutamiento elige al candidato; la selección publica la oferta",
+        "Son dos nombres para la misma fase del proceso",
+        "El reclutamiento evalúa el desempeño; la selección forma al personal"
+      ],
+      "correctIndex": 0,
+      "explanation": "El reclutamiento genera un conjunto de candidatos (fuentes internas o externas); la selección aplica pruebas y entrevistas para elegir el que mejor encaja con el puesto.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t10-02",
+      "tema": "Tema 10: La función de recursos humanos",
+      "question": "El análisis de puestos de trabajo requiere información sobre:",
+      "options": [
+        "Las tareas del puesto y las características que deben tener quienes lo desempeñen",
+        "Los salarios del mercado y los beneficios sociales de la competencia",
+        "La estructura del balance y la cuenta de resultados",
+        "El plan de marketing y las previsiones de ventas"
+      ],
+      "correctIndex": 0,
+      "explanation": "El análisis de puestos describe tareas, responsabilidades y condiciones, así como el perfil (conocimientos, habilidades, actitudes) de la persona adecuada.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t10-03",
+      "tema": "Tema 10: La función de recursos humanos",
+      "question": "Dentro de la valoración de puestos de trabajo, el sistema de jerarquización es:",
+      "options": [
+        "Un método cualitativo que ordena los puestos por importancia relativa",
+        "Un método cuantitativo que asigna puntos a cada factor",
+        "Un sistema de retribución variable ligado a objetivos",
+        "Un procedimiento de evaluación del desempeño individual"
+      ],
+      "correctIndex": 0,
+      "explanation": "La jerarquización es cualitativa y se aplica a pocos puestos: se ordenan según su importancia. Los métodos cuantitativos son, por ejemplo, la comparación de factores y los puntos.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t10-04",
+      "tema": "Tema 10: La función de recursos humanos",
+      "question": "La evaluación del desempeño tiene como finalidad principal:",
+      "options": [
+        "Medir y mejorar el rendimiento del empleado mediante retroalimentación",
+        "Decidir el despido de forma automática cada año",
+        "Sustituir al análisis de puestos de trabajo",
+        "Fijar el precio de los productos de la empresa"
+      ],
+      "correctIndex": 0,
+      "explanation": "La evaluación aporta información sobre el rendimiento, orienta la formación, la promoción y la retribución variable, y debe apoyarse en criterios objetivos y retroalimentación.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t10-05",
+      "tema": "Tema 10: La función de recursos humanos",
+      "question": "La formación continua se justifica porque:",
+      "options": [
+        "Las competencias deben actualizarse ante cambios tecnológicos y organizativos",
+        "Solo sirve para justificar el gasto del departamento de RRHH",
+        "Sustituye por completo a la selección de personal",
+        "Es obligatoria únicamente para los directivos"
+      ],
+      "correctIndex": 0,
+      "explanation": "La tecnología, los procesos y el mercado cambian: la formación continua mantiene la empleabilidad y la competitividad de la empresa.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t10-06",
+      "tema": "Tema 10: La función de recursos humanos",
+      "question": "El salario base de un trabajador es 1.800 €, con un plus de antigüedad de 200 € y un plus de rendimiento de 300 €. ¿Cuál es su salario total?",
+      "options": [
+        "2.300 €",
+        "2.100 €",
+        "1.900 €",
+        "2.500 €"
+      ],
+      "correctIndex": 0,
+      "explanation": "El salario total suma base y complementos: 1.800 + 200 + 300 = 2.300 €. Los complementos retribuyen condiciones personales o resultados.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    }
+  ]
+}

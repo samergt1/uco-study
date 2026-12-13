@@ -32,6 +32,96 @@ const VALID_MATERIAL_TYPES: Record<string, MaterialType> = {
   practicas: 'practica',
 };
 
+/**
+ * Algunos packs de test llegan en formatos "heredados" (por ejemplo `{ q, opts, ans }`
+ * en lugar de `{ question, options, correctIndex }`). El cargador acepta las variantes
+ * habituales para que un pack nuevo no se quede invisible por un cambio de nombres.
+ */
+function firstNonEmptyString(...values: unknown[]): string | undefined {
+  for (const value of values) {
+    if (typeof value === 'string' && value.trim()) return value.trim();
+  }
+  return undefined;
+}
+
+function normalizeOptions(raw: unknown): string[] {
+  if (Array.isArray(raw)) {
+    return raw
+      .map((option) => (typeof option === 'string' ? option.trim() : ''))
+      .filter((option) => option.length > 0);
+  }
+  if (raw && typeof raw === 'object') {
+    return Object.values(raw as Record<string, unknown>)
+      .map((option) => (typeof option === 'string' ? option.trim() : ''))
+      .filter((option) => option.length > 0);
+  }
+  return [];
+}
+
+function normalizeCorrectIndex(raw: unknown, options: string[]): number {
+  if (typeof raw === 'number' && Number.isInteger(raw)) {
+    // 0-based si encaja; si no, 1-based (packs escritos por humanos).
+    if (raw >= 0 && raw < options.length) return raw;
+    if (raw >= 1 && raw <= options.length) return raw - 1;
+    return 0;
+  }
+  if (typeof raw === 'string') {
+    const value = raw.trim();
+    if (!value) return 0;
+    if (/^[a-z]$/i.test(value)) {
+      const index = value.toLowerCase().charCodeAt(0) - 'a'.charCodeAt(0);
+      if (index >= 0 && index < options.length) return index;
+    }
+    const parsed = Number(value);
+    if (Number.isInteger(parsed)) return normalizeCorrectIndex(parsed, options);
+    const matched = options.findIndex((option) => option === value);
+    if (matched >= 0) return matched;
+  }
+  return 0;
+}
+
+/** Normaliza texto para comparar preguntas (sin acentos, sin signos, en minúsculas). */
+function normalizeComparableText(value: string): string {
+  return value
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+}
+
+/** Puntuación de legibilidad: penaliza texto con acentos perdidos ("econ?mica"). */
+function textQuality(value: string): number {
+  const broken = (value.match(/\w\?\w/g) ?? []).length;
+  const accents = (value.match(/[áéíóúñÁÉÍÓÚÑ¿¡]/g) ?? []).length;
+  return accents - broken * 3;
+}
+
+/**
+ * Elimina preguntas repetidas entre packs (mismo enunciado y mismas opciones),
+ * conservando la copia mejor escrita. Evita que un pack duplicado con la
+ * codificación rota tape al bueno.
+ */
+function dedupeQuestions(list: TestQuestion[]): TestQuestion[] {
+  const byKey = new Map<string, TestQuestion>();
+  for (const question of list) {
+    const key = [
+      question.subjectId,
+      normalizeComparableText(question.question),
+      normalizeComparableText(question.options.join('|')),
+    ].join('::');
+    const existing = byKey.get(key);
+    if (
+      !existing ||
+      textQuality(`${question.question} ${question.options.join(' ')}`) >
+        textQuality(`${existing.question} ${existing.options.join(' ')}`)
+    ) {
+      byKey.set(key, question);
+    }
+  }
+  return Array.from(byKey.values());
+}
+
 function normalizeMaterialType(raw?: string): MaterialType {
   if (!raw) return 'temario';
   const key = raw.trim().toLowerCase();
@@ -190,36 +280,74 @@ export function loadStudyRepository(): StudyRepository {
           const packFile = path.basename(filePath);
           const packTema: string | undefined = Array.isArray(parsed) ? undefined : parsed.tema;
           const packSource: QuestionSource | undefined = Array.isArray(parsed) ? undefined : parsed.source;
-          const items: Partial<TestQuestion>[] = Array.isArray(parsed)
+          const items: Record<string, unknown>[] = Array.isArray(parsed)
             ? parsed
             : Array.isArray(parsed.questions)
               ? parsed.questions
               : [];
 
           items.forEach((item, idx) => {
-            if (!item.question || !Array.isArray(item.options) || item.options.length < 2) return;
+            const questionText = firstNonEmptyString(
+              item.question,
+              item.pregunta,
+              item.enunciado,
+              item.q,
+              item.texto
+            );
+            const options = normalizeOptions(
+              item.options ?? item.opts ?? item.ops ?? item.opciones ?? item.respuestas
+            );
+            if (!questionText || options.length < 2) {
+              if (process.env.NODE_ENV !== 'production') {
+                console.warn(
+                  `[content-loader] Pregunta ignorada en ${packFile} (#${idx + 1}): faltan enunciado u opciones.`
+                );
+              }
+              return;
+            }
+            const rawTema = firstNonEmptyString(item.tema, item.topic, item.temario);
+            const rawSource = firstNonEmptyString(item.source, item.fuente);
+            const rawExplanation = firstNonEmptyString(
+              item.explanation,
+              item.explicacion,
+              item.justificacion,
+              item.feedback
+            );
+            const rawYear = firstNonEmptyString(item.year, item.anio, item.curso);
             questions.push({
-              id: item.id ?? `${course.id}-${subject.id}-${packFile}-${idx}`,
-              courseId: item.courseId ?? course.id,
-              subjectId: item.subjectId ?? subject.id,
+              id:
+                firstNonEmptyString(item.id) ??
+                `${course.id}-${subject.id}-${packFile}-${idx}`,
+              courseId: firstNonEmptyString(item.courseId) ?? course.id,
+              subjectId: firstNonEmptyString(item.subjectId) ?? subject.id,
               tema:
-                findCanonicalTopic(subject.temas, item.tema ?? packTema) ??
-                item.tema ??
+                findCanonicalTopic(subject.temas, rawTema ?? packTema) ??
+                rawTema ??
                 packTema ??
                 subject.temas[0] ??
                 'General',
-              question: item.question,
-              code: item.code,
-              options: item.options,
-              correctIndex: typeof item.correctIndex === 'number' ? item.correctIndex : 0,
-              explanation: item.explanation ?? 'Revisa los apuntes del tema para ampliar esta respuesta.',
-              source: (item.source as QuestionSource) ?? packSource ?? 'teoria',
-              year: item.year,
-              tags: item.tags,
+              question: questionText,
+              code: firstNonEmptyString(item.code, item.codigo),
+              options,
+              correctIndex: normalizeCorrectIndex(
+                item.correctIndex ?? item.ans ?? item.correct ?? item.correcta ?? item.answer ?? item.solucion,
+                options
+              ),
+              explanation:
+                rawExplanation ?? 'Revisa los apuntes del tema para ampliar esta respuesta.',
+              source: (rawSource as QuestionSource) ?? packSource ?? 'teoria',
+              year: rawYear,
+              tags: Array.isArray(item.tags) ? (item.tags as string[]) : undefined,
               packFile,
             });
           });
-        } catch {
+        } catch (error) {
+          if (process.env.NODE_ENV !== 'production') {
+            console.warn(
+              `[content-loader] JSON de test ilegible: ${path.relative(process.cwd(), filePath)}`,
+              error
+            );
+          }
           // Skip malformed JSON without crashing the entire repository
         }
       }
@@ -303,7 +431,7 @@ export function loadStudyRepository(): StudyRepository {
     curriculum,
     notes,
     attachments,
-    questions,
+    questions: dedupeQuestions(questions),
     exercises,
   };
 }

@@ -1,0 +1,113 @@
+{
+  "subject": "economia-empresa",
+  "type": "test",
+  "source": "teoria",
+  "tema": "Tema 8: Estrategia y planificación estratégica",
+  "questions": [
+    {
+      "id": "eco-t8-01",
+      "tema": "Tema 8: Estrategia y planificación estratégica",
+      "question": "Respecto a la matriz DAFO, ¿qué afirmación es correcta?",
+      "options": [
+        "Debilidades y fortalezas son análisis interno; amenazas y oportunidades, del entorno",
+        "Debilidades y amenazas son internas; fortalezas y oportunidades, externas",
+        "Las cuatro variables se refieren al entorno general de la empresa",
+        "Recoge únicamente objetivos de ventas y cuotas de mercado"
+      ],
+      "correctIndex": 0,
+      "explanation": "El DAFO cruza el análisis interno (debilidades y fortalezas) con el externo (amenazas y oportunidades) para definir la estrategia.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t8-02",
+      "tema": "Tema 8: Estrategia y planificación estratégica",
+      "question": "Las fuerzas que influyen de modo indirecto y afectan de forma generalizada al conjunto de empresas pertenecen al:",
+      "options": [
+        "Entorno general",
+        "Entorno específico",
+        "Entorno interno",
+        "Entorno laboral"
+      ],
+      "correctIndex": 0,
+      "explanation": "El entorno general (político-legal, económico, sociocultural, tecnológico, ecológico) afecta a todas las empresas; el específico (clientes, proveedores, competidores) es propio del sector.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t8-03",
+      "tema": "Tema 8: Estrategia y planificación estratégica",
+      "question": "¿Cuáles son los tres niveles clásicos de la estrategia?",
+      "options": [
+        "Corporativo, de negocio y funcional",
+        "Económico, financiero y comercial",
+        "A corto, medio y largo plazo",
+        "Local, nacional e internacional"
+      ],
+      "correctIndex": 0,
+      "explanation": "El nivel corporativo decide en qué negocios estar; el de negocio, cómo competir en cada uno; el funcional, cómo apoyar desde cada área (marketing, producción, finanzas).",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t8-04",
+      "tema": "Tema 8: Estrategia y planificación estratégica",
+      "question": "Las cinco fuerzas de Porter sirven para:",
+      "options": [
+        "Analizar la intensidad competitiva de un sector y su atractivo",
+        "Establecer el organigrama de la empresa",
+        "Calcular el punto muerto de la producción",
+        "Diseñar la política de recursos humanos"
+      ],
+      "correctIndex": 0,
+      "explanation": "Porter analiza la rivalidad entre competidores, la amenaza de nuevos entrantes y de sustitutivos y el poder de negociación de clientes y proveedores.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t8-05",
+      "tema": "Tema 8: Estrategia y planificación estratégica",
+      "question": "¿Cuáles son las estrategias genéricas de Porter para competir?",
+      "options": [
+        "Liderazgo en costes, diferenciación y enfoque o alta segmentación",
+        "Crecimiento, estabilidad y reducción",
+        "Integración vertical, horizontal y diversificación",
+        "Penetración, desarrollo de producto y diversificación"
+      ],
+      "correctIndex": 0,
+      "explanation": "Porter plantea tres opciones genéricas: ser el líder en costes, diferenciarse o concentrarse en un nicho (enfoque).",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t8-06",
+      "tema": "Tema 8: Estrategia y planificación estratégica",
+      "question": "Los clientes de una empresa son un grupo de interés (stakeholder):",
+      "options": [
+        "Externo a la empresa",
+        "Interno a la empresa",
+        "Que no tiene relación con la empresa",
+        "Que solo influye en el entorno general"
+      ],
+      "correctIndex": 0,
+      "explanation": "Propietarios, directivos y trabajadores son grupos internos; clientes, proveedores, competidores y administraciones son externos. Los clientes forman parte del entorno específico.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t8-07",
+      "tema": "Tema 8: Estrategia y planificación estratégica",
+      "question": "En la matriz del Boston Consulting Group, los 'productos estrella' son aquellos que:",
+      "options": [
+        "Tienen alta cuota de mercado y alto crecimiento",
+        "Tienen baja cuota de mercado y bajo crecimiento",
+        "Generan liquidez sin necesidad de inversión",
+        "Se encuentran en la fase de declive del mercado"
+      ],
+      "correctIndex": 0,
+      "explanation": "La matriz BCG combina cuota de mercado relativa y crecimiento del mercado: estrella (alta-alta), vaca lechera, interrogante y perro.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    }
+  ]
+}

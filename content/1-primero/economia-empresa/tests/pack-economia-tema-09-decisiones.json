@@ -1,0 +1,98 @@
+{
+  "subject": "economia-empresa",
+  "type": "test",
+  "source": "teoria",
+  "tema": "Tema 9: Las decisiones empresariales",
+  "questions": [
+    {
+      "id": "eco-t9-01",
+      "tema": "Tema 9: Las decisiones empresariales",
+      "question": "El criterio de Laplace para decidir en situación de incertidumbre:",
+      "options": [
+        "Calcula la media aritmética de los resultados de cada alternativa y elige la mejor",
+        "Elige siempre el peor resultado posible de cada alternativa",
+        "Selecciona el resultado más elevado entre todos los posibles",
+        "Pondera el mejor y el peor resultado según un coeficiente de optimismo"
+      ],
+      "correctIndex": 0,
+      "explanation": "Laplace (racionalista o de máxima verosimilitud) asigna la misma probabilidad a cada estado de la naturaleza y elige la alternativa con mayor resultado medio.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t9-02",
+      "tema": "Tema 9: Las decisiones empresariales",
+      "question": "El criterio maximax se caracteriza por ser:",
+      "options": [
+        "Optimista: elige la alternativa con el mejor resultado posible",
+        "Pesimista: elige la alternativa con el mejor de los peores resultados",
+        "Neutro: asigna la misma probabilidad a todos los estados",
+        "Mixto: pondera optimismo y pesimismo con un coeficiente"
+      ],
+      "correctIndex": 0,
+      "explanation": "Maximax busca el máximo de los máximos; maximin o Wald busca el máximo de los mínimos (actitud pesimista).",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t9-03",
+      "tema": "Tema 9: Las decisiones empresariales",
+      "question": "El criterio de Wald o maximin consiste en:",
+      "options": [
+        "Elegir la alternativa cuyo peor resultado sea el mejor de todos los peores",
+        "Elegir la alternativa con el mejor resultado posible",
+        "Calcular la media aritmética de todos los resultados",
+        "Minimizar el coste de oportunidad respecto a la mejor alternativa"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wald es el criterio pesimista: se identifica el peor resultado de cada alternativa y se elige la que garantiza el mejor de esos peores resultados.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t9-04",
+      "tema": "Tema 9: Las decisiones empresariales",
+      "question": "El criterio de Hurwicz combina optimismo y pesimismo mediante:",
+      "options": [
+        "Un coeficiente alfa que pondera el mejor y el peor resultado de cada alternativa",
+        "La media aritmética de todos los resultados posibles",
+        "La suma de los costes de oportunidad de cada alternativa",
+        "El valor esperado de los flujos de caja descontados"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hurwicz calcula para cada alternativa α · mejor resultado + (1 − α) · peor resultado; α próximo a 1 refleja optimismo y próximo a 0, pesimismo.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t9-05",
+      "tema": "Tema 9: Las decisiones empresariales",
+      "question": "En un árbol de decisión, para elegir entre alternativas bajo riesgo se utiliza:",
+      "options": [
+        "El valor esperado de cada rama, ponderando resultados por sus probabilidades",
+        "El resultado más alto sin considerar su probabilidad",
+        "El peor resultado de cada rama",
+        "El coste fijo de cada alternativa"
+      ],
+      "correctIndex": 0,
+      "explanation": "Con probabilidades conocidas (riesgo), cada rama se valora por su valor esperado; el árbol permite comparar y podar las alternativas menos favorables.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t9-06",
+      "tema": "Tema 9: Las decisiones empresariales",
+      "question": "¿Qué distingue una decisión bajo riesgo de una decisión bajo incertidumbre?",
+      "options": [
+        "En el riesgo se conocen las probabilidades de los estados; en la incertidumbre, no",
+        "En el riesgo no se conocen los resultados posibles",
+        "En la incertidumbre se conocen las probabilidades exactas",
+        "Son exactamente lo mismo en la práctica empresarial"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bajo riesgo se conocen los estados y sus probabilidades (se usa el valor esperado); bajo incertidumbre solo se conocen los resultados, sin probabilidades (criterios de Laplace, Wald, maximax, Hurwicz, Savage).",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    }
+  ]
+}

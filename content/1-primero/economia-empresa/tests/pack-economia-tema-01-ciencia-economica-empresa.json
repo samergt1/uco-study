@@ -1,0 +1,803 @@
+{
+  "subject": "economia-empresa",
+  "type": "test",
+  "source": "teoria",
+  "tema": "Tema 1: La ciencia económica de la empresa",
+  "questions": [
+    {
+      "id": "eco-t1-01",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "¿Cuál es el objeto material de la economía de la empresa?",
+      "options": [
+        "La realidad económico-social que constituye la empresa",
+        "Las leyes de equilibrio y el comportamiento microeconómico",
+        "Las magnitudes agregadas de la economía nacional",
+        "La maximización del beneficio a corto plazo"
+      ],
+      "correctIndex": 0,
+      "explanation": "El objeto material son los hechos y fenómenos que la ciencia se propone estudiar: en Economía de la Empresa, la realidad económico-social de la empresa, que puede coincidir con la de la Economía General.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-02",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "¿Cuál es el objeto formal de la economía de la empresa?",
+      "options": [
+        "Las leyes de equilibrio y el comportamiento de la empresa en sentido microeconómico",
+        "La realidad físico-material de la empresa y sus instalaciones",
+        "El conjunto de normas contables y mercantiles que la regulan",
+        "Las magnitudes agregadas de la economía nacional"
+      ],
+      "correctIndex": 0,
+      "explanation": "El objeto formal es la perspectiva desde la que se estudia el objeto material. En Economía de la Empresa es lo microeconómico, y eso es justo lo que la diferencia de la Economía General, de carácter macroeconómico.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-03",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "¿Qué diferencia a la Economía de la Empresa de la Economía General?",
+      "options": [
+        "Su perspectiva microeconómica, centrada en la empresa concreta",
+        "Su carácter de ciencia exacta y matemática",
+        "Su renuncia al estudio de los hechos económicos",
+        "Su dedicación exclusiva a la política económica del Estado"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ambas pueden compartir objeto material, pero la Economía de la Empresa lo estudia microeconómicamente (la empresa y sus leyes de equilibrio), frente al enfoque macroeconómico de la Economía General.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-04",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "El principio de productividad se define como:",
+      "options": [
+        "La relación entre los outputs obtenidos y los inputs empleados",
+        "La relación entre el valor de los outputs y el valor de los inputs",
+        "La relación entre el resultado y el capital invertido",
+        "La relación entre el beneficio y la cifra de ventas"
+      ],
+      "correctIndex": 0,
+      "explanation": "La productividad es la eficiencia técnica: se mide en magnitudes físicas (unidades de output por unidad de input). La relación entre valores es la economicidad.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-05",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "El principio de economicidad se define como:",
+      "options": [
+        "La relación entre el valor de los outputs y el valor de los inputs",
+        "La relación entre outputs e inputs expresada en unidades físicas",
+        "La relación entre el beneficio neto y los recursos propios",
+        "La relación entre el crecimiento y la innovación tecnológica"
+      ],
+      "correctIndex": 0,
+      "explanation": "La economicidad es la eficiencia económica: se valoran outputs e inputs en unidades monetarias, a diferencia de la productividad, que es técnica.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-06",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "El principio de rentabilidad expresa:",
+      "options": [
+        "La relación entre el resultado obtenido y el capital empleado",
+        "La relación entre la producción y los factores consumidos",
+        "La relación entre el valor de la producción y su coste",
+        "La relación entre la estructura y la jerarquía internas"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rentabilidad = relación resultado-capital. Es un criterio de eficiencia económica que vincula el excedente con los recursos invertidos.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-07",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "¿Cuál de los siguientes NO es uno de los principios generales del equilibrio económico de la empresa?",
+      "options": [
+        "La especialización funcional de los departamentos",
+        "La productividad",
+        "La economicidad",
+        "La innovación"
+      ],
+      "correctIndex": 0,
+      "explanation": "Los seis principios del equilibrio económico son productividad, economicidad, rentabilidad, equilibrio interno, innovación y crecimiento. La especialización funcional es un criterio organizativo, no un principio del equilibrio.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-08",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "El principio de equilibrio interno hace referencia a:",
+      "options": [
+        "La estructura de la organización y la coherencia entre sus elementos",
+        "El equilibrio entre ingresos y gastos del ejercicio",
+        "La igualdad entre activo y patrimonio neto más pasivo",
+        "La estabilidad del precio de las acciones en el mercado"
+      ],
+      "correctIndex": 0,
+      "explanation": "El equilibrio interno se refiere a la estructura de la organización: cómo se ordenan y relacionan sus elementos para funcionar de forma congruente.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-09",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "En el contexto de los principios del equilibrio económico, la innovación se entiende como:",
+      "options": [
+        "Una actividad empresarial de nuevas combinaciones de factores y productos",
+        "Un aumento del volumen de producción con los mismos factores",
+        "Una mejora de la relación entre resultado y capital",
+        "Una formalización de las relaciones de autoridad"
+      ],
+      "correctIndex": 0,
+      "explanation": "La innovación es actividad empresarial: introducir nuevas combinaciones productivas, nuevos productos, procesos o mercados. Conecta directamente con la visión de Schumpeter.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-10",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "¿Con qué principio del equilibrio económico se relaciona directamente la consideración de la empresa como unidad económica?",
+      "options": [
+        "El crecimiento",
+        "La productividad",
+        "La rentabilidad",
+        "La economicidad"
+      ],
+      "correctIndex": 0,
+      "explanation": "En la tabla clásica de principios, el crecimiento se asocia a la empresa como unidad económica que se expande de forma sostenida y equilibrada.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-11",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "¿Cuál es la triple consideración desde la que la Economía de la Empresa aborda su realidad compleja?",
+      "options": [
+        "Técnico-económica, financiero-económica y psico-sociológico-económica",
+        "Productiva, comercial y financiera",
+        "Económica, jurídica y contable",
+        "Interna, externa y sectorial"
+      ],
+      "correctIndex": 0,
+      "explanation": "La empresa es una realidad compleja que se estudia desde una triple consideración: técnico-económica, financiero-económica y psico-sociológico-económica.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-12",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "El método inductivo consiste en:",
+      "options": [
+        "Partir de la observación de los hechos para formular enunciados generales",
+        "Comprobar hipótesis mediante experiencias y contrastación",
+        "Descomponer el todo en sus partes para estudiarlas aisladamente",
+        "Enjuiciar los hechos según normas y fijar objetivos y medios"
+      ],
+      "correctIndex": 0,
+      "explanation": "El método inductivo va de lo particular (observación) a lo general (hipótesis y enunciados). El deductivo recorre el camino inverso: verifica hipótesis con experiencias.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-13",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "El método deductivo consiste en:",
+      "options": [
+        "Verificar hipótesis mediante experiencias y contrastación",
+        "Obtener enunciados generales a partir de la observación",
+        "Describir los hechos sin pretender explicarlos",
+        "Explicar los hechos por su evolución histórica"
+      ],
+      "correctIndex": 0,
+      "explanation": "El método deductivo parte de enunciados generales (hipótesis) y los contrasta con la experiencia para confirmarlos o rechazarlos.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-14",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "El método Verstehen se caracteriza por:",
+      "options": [
+        "Que el observador participa del objeto de estudio, con menor objetividad",
+        "Que describe los hechos sin explicarlos ni valorarlos",
+        "Que explica los hechos únicamente por su evolución histórica",
+        "Que utiliza exclusivamente modelos matemáticos y técnicas cuantitativas"
+      ],
+      "correctIndex": 0,
+      "explanation": "En el método Verstehen el investigador se implica en el objeto estudiado, lo que aporta comprensión pero reduce la objetividad frente a otros métodos más descriptivos.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-15",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "El método normativo en Economía de la Empresa:",
+      "options": [
+        "Enjuicia los hechos según normas y fija objetivos y medios",
+        "Se limita a describir los hechos sin valorarlos",
+        "Reúne las partes buscando una explicación unitaria",
+        "Obtiene conclusiones generales a partir de la observación"
+      ],
+      "correctIndex": 0,
+      "explanation": "El método normativo no se queda en describir: enjuicia la realidad conforme a normas y prescribe objetivos y los medios para alcanzarlos.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-16",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "El método genético o histórico se caracteriza por:",
+      "options": [
+        "Explicar los hechos a partir de su evolución histórica",
+        "Descomponer el todo en las partes que lo integran",
+        "Reunir las partes en una explicación unitaria",
+        "Enjuiciar los hechos según normas establecidas"
+      ],
+      "correctIndex": 0,
+      "explanation": "El método genético o histórico busca la explicación de los fenómenos en su desarrollo y evolución a lo largo del tiempo.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-17",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "El método analítico consiste en:",
+      "options": [
+        "Descomponer el todo en sus partes para estudiarlas por separado",
+        "Reunir las partes para lograr una explicación unitaria",
+        "Describir los hechos sin explicar sus causas",
+        "Aplicar modelos matemáticos a la toma de decisiones"
+      ],
+      "correctIndex": 0,
+      "explanation": "El método analítico fragmenta la realidad para estudiar cada elemento; el sintético hace el recorrido inverso y reconstruye una explicación de conjunto.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-18",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "El método sintético consiste en:",
+      "options": [
+        "Reunir las partes para alcanzar una explicación unitaria del conjunto",
+        "Dividir el objeto de estudio en sus componentes más simples",
+        "Describir los hechos sin valorarlos ni explicarlos",
+        "Enjuiciar los hechos conforme a normas y objetivos"
+      ],
+      "correctIndex": 0,
+      "explanation": "El método sintético integra los elementos previamente analizados para ofrecer una explicación global y unitaria del fenómeno.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-19",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "¿Cuál es la definición de empresa que se maneja en el tema 1?",
+      "options": [
+        "Unidad económica que combina factores productivos bajo una estructura organizativa para alcanzar unos objetivos",
+        "Conjunto de normas jurídicas que regulan la actividad mercantil de las sociedades",
+        "Agrupación de consumidores que demandan bienes y servicios en un mercado",
+        "Institución pública encargada de diseñar la política económica del país"
+      ],
+      "correctIndex": 0,
+      "explanation": "La empresa combina factores productivos, los ordena según una estructura organizativa y los dirige bajo cierta relación de propiedad y control para alcanzar objetivos, entre ellos el beneficio.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-20",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "La función genérica de la empresa en la economía de mercado es:",
+      "options": [
+        "La creación de valor, obteniendo un producto de mayor valor que los factores sacrificados",
+        "La maximización de la cuota de mercado a cualquier coste",
+        "La reducción al mínimo de los costes laborales",
+        "El cumplimiento estricto de la normativa mercantil vigente"
+      ],
+      "correctIndex": 0,
+      "explanation": "La creación de valor es la función genérica; de ella derivan la dirección y control del proceso productivo, el descuento o anticipo del producto, la asunción del riesgo y la función social.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-21",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "¿Cuál de las siguientes NO es una función de la empresa en la economía de mercado?",
+      "options": [
+        "Fijar los precios del resto de empresas del sector",
+        "La dirección, coordinación y control del proceso productivo",
+        "El descuento o anticipo del producto",
+        "La asunción del riesgo de la actividad"
+      ],
+      "correctIndex": 0,
+      "explanation": "Las funciones son dirección/coordinación/control, descuento o anticipo del producto, asunción del riesgo y función social. Fijar los precios de las demás empresas no es una función propia.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-22",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "La función de descuento o anticipo del producto consiste en:",
+      "options": [
+        "Retribuir a los factores antes de recuperar el capital con la venta",
+        "Descontar del precio final los impuestos indirectos aplicables",
+        "Anticipar a los proveedores la compra de materias primas",
+        "Reducir el plazo de cobro a los clientes de la empresa"
+      ],
+      "correctIndex": 0,
+      "explanation": "La empresa paga a los factores productivos (salarios, materias primas, intereses) antes de haber cobrado la venta del producto: realiza un anticipo o descuento del producto.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-23",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "La función social de la empresa se concreta en:",
+      "options": [
+        "Contribuir al progreso, el empleo y la riqueza del entorno",
+        "Repartir dividendos entre los accionistas cada ejercicio",
+        "Cumplir las obligaciones fiscales establecidas por ley",
+        "Minimizar el impacto de la competencia en el mercado"
+      ],
+      "correctIndex": 0,
+      "explanation": "La función social incluye el progreso, la creación de empleo y riqueza, la I+D y la oferta de bienes y servicios de calidad a la sociedad.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-24",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "¿Qué son los factores pasivos de la empresa?",
+      "options": [
+        "Los bienes y recursos, como el capital financiero y el capital técnico",
+        "Las personas que aportan su trabajo a la organización",
+        "La imagen pública y el know-how acumulado",
+        "Las relaciones de autoridad y jerarquía interna"
+      ],
+      "correctIndex": 0,
+      "explanation": "Los factores pasivos son los bienes y recursos (capital financiero y capital técnico, duradero o corriente). Los activos son las personas.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-25",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "¿Quiénes forman los factores activos de la empresa?",
+      "options": [
+        "Los propietarios, los administradores y los trabajadores",
+        "El capital financiero y el capital técnico",
+        "La imagen pública, el know-how y la cultura",
+        "Los clientes, los proveedores y los acreedores"
+      ],
+      "correctIndex": 0,
+      "explanation": "Los factores activos son las personas: propietarios (socios o accionistas), administradores o directivos y trabajadores.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-26",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "Los elementos inmateriales de la empresa son:",
+      "options": [
+        "La imagen pública, el know-how, la tecnología y la cultura empresarial",
+        "El capital financiero y el capital técnico duradero",
+        "Los propietarios, administradores y trabajadores",
+        "La maquinaria, las instalaciones y las existencias"
+      ],
+      "correctIndex": 0,
+      "explanation": "Junto a factores pasivos, activos y organización, la empresa cuenta con elementos inmateriales: imagen, know-how, tecnología y cultura, cada vez más decisivos.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-27",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "Atendiendo a la naturaleza de la actividad, las empresas se clasifican en:",
+      "options": [
+        "Del sector primario, secundario y terciario",
+        "Privadas, públicas y mixtas",
+        "Grandes, medianas y pequeñas",
+        "Nacionales y multinacionales"
+      ],
+      "correctIndex": 0,
+      "explanation": "Por naturaleza de la actividad: primario (recursos naturales), secundario (transformación) y terciario (servicios). Los otros criterios son titularidad, tamaño y ámbito geográfico.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-28",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "Una empresa dedicada al cultivo de naranjas pertenece al sector:",
+      "options": [
+        "Primario",
+        "Secundario",
+        "Terciario",
+        "Cuaternario"
+      ],
+      "correctIndex": 0,
+      "explanation": "El cultivo es una actividad extractiva sobre recursos naturales, propia del sector primario; el secundario transforma y el terciario presta servicios.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-29",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "Según la titularidad del capital, las empresas se clasifican en:",
+      "options": [
+        "Privadas, públicas y mixtas",
+        "Grandes, medianas y pequeñas",
+        "Nacionales y multinacionales",
+        "Individuales y societarias"
+      ],
+      "correctIndex": 0,
+      "explanation": "Por titularidad del capital: privadas (particulares), públicas (Estado y poderes públicos) y mixtas (capital público y privado).",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-30",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "Atendiendo a su ámbito geográfico de actuación, las empresas pueden ser:",
+      "options": [
+        "Nacionales y multinacionales",
+        "Privadas, públicas y mixtas",
+        "Individuales, personalistas y capitalistas",
+        "Grandes, medianas y pequeñas"
+      ],
+      "correctIndex": 0,
+      "explanation": "Por ámbito geográfico se distingue entre empresas nacionales (actúan en un país) y multinacionales (operan en varios).",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-31",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "¿Qué caracteriza a la empresa individual?",
+      "options": [
+        "Una persona aporta el capital y asume toda la responsabilidad, incluso con su patrimonio personal",
+        "Los socios responden únicamente por el capital que han aportado",
+        "El capital se divide en acciones negociables en bolsa",
+        "Al menos el 51 % del capital pertenece a los trabajadores"
+      ],
+      "correctIndex": 0,
+      "explanation": "En la empresa individual el empresario aporta capital, dirige y asume una responsabilidad ilimitada: responde con todo su patrimonio, no solo con lo invertido.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-32",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "¿Cuál es una ventaja típica de la empresa individual?",
+      "options": [
+        "La libertad de dirección y la agilidad en la toma de decisiones",
+        "La limitación de la responsabilidad al capital aportado",
+        "La facilidad para captar grandes volúmenes de capital",
+        "La separación entre propiedad y control de la empresa"
+      ],
+      "correctIndex": 0,
+      "explanation": "La empresa individual destaca por su libertad de dirección y agilidad, pero tiene como inconvenientes la responsabilidad ilimitada y las limitaciones financieras.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-33",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "¿Cómo se define la sociedad colectiva?",
+      "options": [
+        "Los socios responden de forma ilimitada y participan en la gestión",
+        "Los socios comanditarios aportan solo capital y no gestionan",
+        "El capital se divide en acciones con responsabilidad limitada",
+        "Los trabajadores poseen al menos la mitad del capital"
+      ],
+      "correctIndex": 0,
+      "explanation": "La sociedad colectiva es personalista: todos los socios comprometen su patrimonio (responsabilidad ilimitada) y participan en la gestión con los mismos derechos y obligaciones.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-34",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "En la sociedad comanditaria coexisten:",
+      "options": [
+        "Socios colectivos, que gestionan con responsabilidad ilimitada, y comanditarios, que solo aportan capital",
+        "Socios capitalistas, que no responden de las deudas, y socios industriales",
+        "Accionistas con acciones negociables y trabajadores con participaciones",
+        "Un único socio fundador y los acreedores de la sociedad"
+      ],
+      "correctIndex": 0,
+      "explanation": "En la comanditaria hay dos tipos de socios: colectivos (gestión y responsabilidad ilimitada) y comanditarios (solo capital y responsabilidad limitada a lo aportado).",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-35",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "¿Qué caracteriza a la Sociedad de Responsabilidad Limitada (S.L.)?",
+      "options": [
+        "El capital se divide en participaciones no negociables y la responsabilidad se limita a lo aportado",
+        "El capital se divide en acciones libremente negociables en bolsa",
+        "Los socios responden ilimitadamente con todo su patrimonio personal",
+        "Exige un mínimo de diez socios y capital de origen público"
+      ],
+      "correctIndex": 0,
+      "explanation": "En la S.L. el capital está dividido en participaciones sociales no negociables libremente y la responsabilidad de los socios se limita a su aportación.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-36",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "¿Cuáles son los órganos sociales característicos de la Sociedad Anónima?",
+      "options": [
+        "La Junta General de Accionistas y el Consejo de Administración",
+        "El comité de empresa y la asamblea de trabajadores",
+        "Los socios colectivos y los socios comanditarios",
+        "La asamblea general y el consejo rector de la cooperativa"
+      ],
+      "correctIndex": 0,
+      "explanation": "En la S.A. el capital se divide en acciones y su gobierno corresponde a la Junta General de Accionistas, que designa al Consejo de Administración.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-37",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "¿Qué rasgo distingue a las sociedades laborales?",
+      "options": [
+        "Al menos el 51 % del capital pertenece a los trabajadores",
+        "Todos los socios son trabajadores con idéntico porcentaje de capital",
+        "El capital es íntegramente de titularidad pública",
+        "La responsabilidad de los socios es siempre ilimitada"
+      ],
+      "correctIndex": 0,
+      "explanation": "En las sociedades laborales al menos el 51 % del capital social está en manos de los trabajadores, lo que las configura como sociedades de economía social.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-38",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "¿Qué caracteriza el reparto de excedentes en una cooperativa?",
+      "options": [
+        "Se reparten según el trabajo o el consumo, no según el capital aportado",
+        "Se reparten en proporción exacta al capital aportado por cada socio",
+        "Se reparten solo entre los socios fundadores de la cooperativa",
+        "No se reparten nunca: se destinan íntegramente al Estado"
+      ],
+      "correctIndex": 0,
+      "explanation": "La cooperativa es una comunidad de personas con adhesión libre e igualdad entre socios; los excedentes se reparten conforme al trabajo o consumo, no al capital.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-39",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "¿Qué es una empresa pública?",
+      "options": [
+        "Aquella cuyo capital o control corresponde al Estado o a los poderes públicos",
+        "Toda empresa que recibe alguna subvención de la administración",
+        "Una empresa cuyo capital pertenece íntegramente a sus trabajadores",
+        "Una empresa sin ánimo de lucro de economía social"
+      ],
+      "correctIndex": 0,
+      "explanation": "La empresa pública es la propiedad del Estado u otros poderes públicos, que deciden sobre su actividad y objetivos.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-40",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "Para Marshall, el empresario es:",
+      "options": [
+        "El cuarto factor de producción, que coordina trabajo, tierra y capital",
+        "El propietario de los medios de producción y del capital",
+        "El innovador que protagoniza el desarrollo económico",
+        "El que asume el riesgo de la actividad empresarial"
+      ],
+      "correctIndex": 0,
+      "explanation": "Marshall sitúa al empresario como cuarto factor de producción, encargado de coordinar los demás factores para obtener el producto final.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-41",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "La visión del empresario como innovador corresponde a:",
+      "options": [
+        "Schumpeter",
+        "Marshall",
+        "Adam Smith",
+        "Knight"
+      ],
+      "correctIndex": 0,
+      "explanation": "Schumpeter define al empresario como protagonista del desarrollo económico mediante nuevas combinaciones productivas (innovación).",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-42",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "La teoría del empresario como asumidor del riesgo está asociada a:",
+      "options": [
+        "Knight",
+        "Cantillon y Say",
+        "Galbraith",
+        "Bennis y Schein"
+      ],
+      "correctIndex": 0,
+      "explanation": "Knight considera que la esencia del empresario es asumir el riesgo de la actividad, a cambio de obtener un beneficio incierto.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-43",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "La tecnoestructura de Galbraith designa:",
+      "options": [
+        "A los directivos profesionales que controlan la empresa separados de la propiedad",
+        "Al propietario-capitalista que dirige personalmente su empresa",
+        "A los trabajadores organizados en cooperativa de producción",
+        "A los acreedores que financian la actividad de la empresa"
+      ],
+      "correctIndex": 0,
+      "explanation": "Galbraith describe la tecnoestructura como el grupo de directivos profesionales que toman las decisiones, reflejo de la separación entre propiedad y control.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-44",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "Para Adam Smith, el empresario es fundamentalmente:",
+      "options": [
+        "El capitalista, propietario de los medios de producción",
+        "El cuarto factor de producción que coordina los demás",
+        "El innovador que introduce nuevas combinaciones productivas",
+        "El directivo profesional separado de la propiedad"
+      ],
+      "correctIndex": 0,
+      "explanation": "En la visión clásica de Adam Smith el empresario se identifica con el capitalista, propietario de los medios de producción.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-45",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "¿Qué son los costes de agencia?",
+      "options": [
+        "Los costes derivados de que los objetivos de la dirección no coincidan con los de los propietarios",
+        "Los costes de emitir nuevas acciones en el mercado de capitales",
+        "Los honorarios de los asesores legales y fiscales de la empresa",
+        "Las comisiones pagadas a los agentes comerciales por sus ventas"
+      ],
+      "correctIndex": 0,
+      "explanation": "La separación entre propiedad y control hace que los objetivos personales de la dirección (remuneración, poder, prestigio) puedan diferir de los de los propietarios, generando costes de agencia.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-46",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "La teoría del empresario como tomador de decisiones o control corresponde a:",
+      "options": [
+        "Simon",
+        "Schumpeter",
+        "Marshall",
+        "Galbraith"
+      ],
+      "correctIndex": 0,
+      "explanation": "Simon entiende el empresario como el decisor que controla el proceso, con racionalidad limitada; su obra conecta con el enfoque decisional.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-47",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "Según Mintzberg, ¿qué roles decisionales asume el directivo?",
+      "options": [
+        "Emprendedor, manejador de problemas, asignador de recursos y negociador",
+        "Representante, líder y enlace",
+        "Monitor, diseminador y portavoz",
+        "Planificador, organizador, director y controlador"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mintzberg agrupa los roles en interpersonales (representante, líder, enlace), informativos (monitor, diseminador, portavoz) y decisionales (emprendedor, manejador de problemas, asignador de recursos y negociador).",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-48",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "Según Mintzberg, ¿qué roles informativos asume el directivo?",
+      "options": [
+        "Monitor, diseminador y portavoz",
+        "Representante, líder y enlace",
+        "Emprendedor, manejador de problemas y negociador",
+        "Planificador, organizador y controlador"
+      ],
+      "correctIndex": 0,
+      "explanation": "Los roles informativos son monitor (busca información), diseminador (la difunde) y portavoz (la transmite al exterior).",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-49",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "Según Mintzberg, ¿qué roles interpersonales asume el directivo?",
+      "options": [
+        "Representante, líder y enlace",
+        "Monitor, diseminador y portavoz",
+        "Emprendedor, negociador y asignador de recursos",
+        "Planificador, organizador y director"
+      ],
+      "correctIndex": 0,
+      "explanation": "Los roles interpersonales son representante (imagen de la organización), líder (motiva y orienta) y enlace (conecta con otras unidades).",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-50",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "Según Katz, las tres habilidades directivas son:",
+      "options": [
+        "Técnica, humana y conceptual",
+        "Planificar, dirigir y controlar",
+        "Interpersonales, informativas y decisionales",
+        "Estratégica, táctica y operativa"
+      ],
+      "correctIndex": 0,
+      "explanation": "Katz distingue habilidad técnica (primera línea), humana (nivel medio) y conceptual (alta dirección). Las otras opciones son funciones o roles.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-51",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "¿Qué habilidad directiva es especialmente necesaria en la alta dirección?",
+      "options": [
+        "La habilidad conceptual, para comprender la organización en su conjunto",
+        "La habilidad técnica, para ejecutar las tareas operativas",
+        "La habilidad comercial, para negociar con los clientes",
+        "La habilidad contable, para elaborar los estados financieros"
+      ],
+      "correctIndex": 0,
+      "explanation": "En la alta dirección predomina la habilidad conceptual; la técnica es clave en la primera línea y la humana resulta importante en todos los niveles.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-52",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "Según Mintzberg, el trabajo directivo se caracteriza por ser:",
+      "options": [
+        "Intenso, breve, variado y fragmentado, con preferencia por la comunicación verbal",
+        "Planificado, rutinario y centrado en la documentación escrita",
+        "Solitario, estable y orientado al largo plazo sin interrupciones",
+        "Exclusivamente técnico y alejado del contacto con las personas"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mintzberg describe el trabajo del directivo como intenso, breve, variado y fragmentado, con clara preferencia por la comunicación verbal.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t1-53",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "Las funciones directivas clásicas son:",
+      "options": [
+        "Planificación, organización, liderazgo y control",
+        "Producción, comercialización, financiación y contabilidad",
+        "Técnica, humana, conceptual y política",
+        "Previsión, coordinación, innovación y crecimiento"
+      ],
+      "correctIndex": 0,
+      "explanation": "El proceso directivo se compone de planificación (fijar metas y medios), organización (estructura), liderazgo (influir en las personas) y control (verificar y corregir).",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    }
+  ]
+}

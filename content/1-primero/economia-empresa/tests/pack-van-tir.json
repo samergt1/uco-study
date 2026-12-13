@@ -1,8 +1,8 @@
 {
   "questions": [
     {
-      "id": "eco-t3-01",
-      "tema": "Tema 3: Selección de inversiones: VAN, TIR y Payback",
+      "id": "eco-t6-van-01",
+      "tema": "Tema 6: Subsistema de financiación-inversión",
       "question": "Según el criterio del Valor Actual Neto (VAN), un proyecto de inversión es económicamente viable cuando:",
       "options": [
         "El Payback supera la vida útil",
@@ -16,8 +16,8 @@
       "year": "2024-2025"
     },
     {
-      "id": "eco-t2-01",
-      "tema": "Tema 2: Balance, cuenta de resultados y ratios",
+      "id": "eco-t6-balance-01",
+      "tema": "Tema 6: Subsistema de financiación-inversión",
       "question": "¿Cuál es la ecuación fundamental del patrimonio en contabilidad?",
       "options": [
         "$\\text{Activo} = \\text{Patrimonio Neto} + \\text{Pasivo}$",

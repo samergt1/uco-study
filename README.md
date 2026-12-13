@@ -22,6 +22,34 @@ Plataforma de estudio estática / sin backend pesado diseñada para estudiantes 
 4. **Apuntes Markdown**: crea un `.md` en:
    `content/<curso>/<asignatura>/apuntes/mi-apunte.md`
 
+## Formato de los packs de test
+
+Cada pack es un JSON guardado en **UTF-8** (con tildes y `¿`) con esta forma:
+
+```json
+{
+  "tema": "Tema 1: La ciencia económica de la empresa",
+  "source": "teoria",
+  "questions": [
+    {
+      "id": "eco-t1-01",
+      "tema": "Tema 1: La ciencia económica de la empresa",
+      "question": "¿Cuál es el objeto material de la economía de la empresa?",
+      "options": ["Opción A", "Opción B", "Opción C", "Opción D"],
+      "correctIndex": 0,
+      "explanation": "Por qué es correcta la respuesta.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    }
+  ]
+}
+```
+
+- El `tema` debe coincidir con uno de los `temas` del `content/curriculum.json`; si no coincide textualmente, el cargador intenta emparejarlo por número ("Tema 3", "T3", "tema-3").
+- `correctIndex` es la posición de la respuesta correcta (empieza en **0**).
+- El cargador también acepta packs con nombres de campo alternativos (`q`/`question`, `opts`/`ops`/`options`, `ans`/`correctIndex`), pero el formato de arriba es el recomendado.
+- Las preguntas repetidas entre packs se deduplican automáticamente, conservando la copia mejor escrita.
+
 ## Exámenes con el original + transcripción
 
 Puedes subir la imagen o el PDF original del examen y, en el mismo apunte, la

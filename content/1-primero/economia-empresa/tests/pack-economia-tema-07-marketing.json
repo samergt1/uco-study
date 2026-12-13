@@ -1,0 +1,113 @@
+{
+  "subject": "economia-empresa",
+  "type": "test",
+  "source": "teoria",
+  "tema": "Tema 7: La actividad comercial y el marketing",
+  "questions": [
+    {
+      "id": "eco-t7-01",
+      "tema": "Tema 7: La actividad comercial y el marketing",
+      "question": "Las cuatro P del marketing mix son:",
+      "options": [
+        "Producto, precio, distribución (plaza) y promoción",
+        "Producto, personas, procesos y productividad",
+        "Precio, publicidad, personal y previsión",
+        "Producto, plaza, publicidad y patrocinio"
+      ],
+      "correctIndex": 0,
+      "explanation": "El mix de marketing se compone de producto, precio, plaza o distribución y promoción; las cuatro variables deben ser coherentes entre sí y con el público objetivo.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t7-02",
+      "tema": "Tema 7: La actividad comercial y el marketing",
+      "question": "Con relación al ciclo de vida del producto, ¿en qué etapa se producen guerras de precios entre competidores?",
+      "options": [
+        "En la madurez, cuando el mercado está saturado y la competencia es máxima",
+        "En la introducción, cuando apenas hay competidores",
+        "En el crecimiento, cuando la demanda crece con fuerza",
+        "En el declive, cuando ya no quedan competidores"
+      ],
+      "correctIndex": 0,
+      "explanation": "En la madurez el crecimiento se estanca, el mercado está saturado y las empresas compiten con descuentos y guerras de precios para mantener cuota.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t7-03",
+      "tema": "Tema 7: La actividad comercial y el marketing",
+      "question": "La estrategia de marca que consiste en poner la misma marca a todos los productos de la empresa se denomina:",
+      "options": [
+        "Marca única o marca paraguas",
+        "Marcas múltiples",
+        "Segundas marcas",
+        "Marca blanca"
+      ],
+      "correctIndex": 0,
+      "explanation": "La marca única o paraguas aprovecha la reputación para toda la cartera de productos; las marcas múltiples y las segundas marcas segmentan el mercado.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t7-04",
+      "tema": "Tema 7: La actividad comercial y el marketing",
+      "question": "Cuando un fabricante elige un número limitado de mayoristas o minoristas en una zona geográfica aplica una distribución:",
+      "options": [
+        "Selectiva",
+        "Intensiva",
+        "Exclusiva",
+        "Directa"
+      ],
+      "correctIndex": 0,
+      "explanation": "La distribución selectiva usa un número limitado de intermediarios; la intensiva busca la máxima cobertura y la exclusiva concede la venta a un único intermediario por zona.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t7-05",
+      "tema": "Tema 7: La actividad comercial y el marketing",
+      "question": "La segmentación del mercado consiste en:",
+      "options": [
+        "Dividir el mercado en grupos de consumidores con características y necesidades homogéneas",
+        "Fijar un precio único para todos los clientes",
+        "Elegir el canal de distribución más corto posible",
+        "Repartir la publicidad en todos los medios a la vez"
+      ],
+      "correctIndex": 0,
+      "explanation": "Segmentar es agrupar consumidores con perfiles y necesidades similares para diseñar una oferta y un posicionamiento específicos para cada segmento.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t7-06",
+      "tema": "Tema 7: La actividad comercial y el marketing",
+      "question": "El coeficiente de cobertura se calcula como:",
+      "options": [
+        "Margen de cobertura dividido entre el precio de venta",
+        "Precio de venta dividido entre el coste variable",
+        "Beneficio neto dividido entre las ventas totales",
+        "Coste fijo dividido entre el margen de cobertura"
+      ],
+      "correctIndex": 0,
+      "explanation": "El coeficiente de cobertura es la relación entre el margen de cobertura (p − cv) y el precio de venta; permite expresar el punto muerto en unidades monetarias.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t7-07",
+      "tema": "Tema 7: La actividad comercial y el marketing",
+      "question": "La política de precios de penetración consiste en:",
+      "options": [
+        "Fijar un precio inicial bajo para ganar cuota de mercado rápidamente",
+        "Fijar un precio inicial alto para obtener márgenes elevados",
+        "Mantener el precio constante durante todo el ciclo de vida",
+        "Igualar siempre el precio del competidor líder"
+      ],
+      "correctIndex": 0,
+      "explanation": "La penetración usa precios bajos de lanzamiento para atraer demanda y ganar cuota; el descremado fija precios altos iniciales y los reduce después.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "subject": "economia-empresa",
+  "type": "test",
+  "source": "teoria",
+  "tema": "Tema 12: Creación de empresas",
+  "questions": [
+    {
+      "id": "eco-t12-01",
+      "tema": "Tema 12: Creación de empresas",
+      "question": "¿Qué diferencia una idea de negocio de una oportunidad de negocio?",
+      "options": [
+        "La oportunidad está validada por el mercado y es viable y rentable",
+        "La idea siempre requiere más inversión que la oportunidad",
+        "La oportunidad es solo una ocurrencia sin comprobación",
+        "Ambas son sinónimos y no requieren validación"
+      ],
+      "correctIndex": 0,
+      "explanation": "No toda idea es una oportunidad: la oportunidad exige una necesidad real del mercado, viabilidad técnica y económica y capacidad del equipo para aprovecharla.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t12-02",
+      "tema": "Tema 12: Creación de empresas",
+      "question": "¿Qué parte del plan de empresa suele considerarse imprescindible y más exigente?",
+      "options": [
+        "El plan financiero, con inversión inicial y proyecciones de tesorería",
+        "El resumen ejecutivo, que no requiere cifras",
+        "La descripción de la idea, sin estudio de mercado",
+        "El organigrama de la plantilla a cinco años"
+      ],
+      "correctIndex": 0,
+      "explanation": "El plan financiero cuantifica la inversión, los ingresos, los costes y la tesorería. Un plan de empresa sin viabilidad financiera está incompleto.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t12-03",
+      "tema": "Tema 12: Creación de empresas",
+      "question": "Al elegir la forma jurídica de una nueva empresa hay que valorar principalmente:",
+      "options": [
+        "La responsabilidad de los socios, el régimen fiscal y las necesidades de capital",
+        "Solo el nombre comercial y el logotipo de la empresa",
+        "Únicamente el número de empleados previsto",
+        "El color corporativo y la ubicación de la oficina"
+      ],
+      "correctIndex": 0,
+      "explanation": "La forma jurídica determina la responsabilidad patrimonial, la fiscalidad, el capital mínimo y los trámites; es una decisión clave del emprendedor.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t12-04",
+      "tema": "Tema 12: Creación de empresas",
+      "question": "¿Qué distingue una startup de una pyme tradicional?",
+      "options": [
+        "La startup busca un modelo de negocio escalable y crece bajo alta incertidumbre",
+        "La startup tiene siempre menos de dos empleados",
+        "La pyme no puede obtener financiación de entidades bancarias",
+        "Ambas son formas jurídicas recogidas en el Código de Comercio"
+      ],
+      "correctIndex": 0,
+      "explanation": "La startup explora y valida un modelo escalable en condiciones de incertidumbre; la pyme suele operar con un modelo de negocio conocido y crecimiento más predecible.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t12-05",
+      "tema": "Tema 12: Creación de empresas",
+      "question": "¿Cuál de estas fuentes de financiación es propia de etapas iniciales de un proyecto emprendedor?",
+      "options": [
+        "Los business angels y el capital riesgo",
+        "La financiación mediante emisión de bonos corporativos",
+        "El crédito sindicado de grandes entidades",
+        "Las ampliaciones de capital en bolsa"
+      ],
+      "correctIndex": 0,
+      "explanation": "En fases iniciales el emprendedor recurre a ahorro propio, familia (3F), subvenciones, business angels y capital riesgo; bonos, créditos sindicados y salida a bolsa llegan con mayor tamaño.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t12-06",
+      "tema": "Tema 12: Creación de empresas",
+      "question": "El estudio de mercado dentro del plan de empresa sirve para:",
+      "options": [
+        "Estimar la demanda, la competencia y el precio que el cliente estaría dispuesto a pagar",
+        "Sustituir al plan financiero del proyecto",
+        "Determinar la forma jurídica definitiva de la sociedad",
+        "Fijar el convenio colectivo de los futuros trabajadores"
+      ],
+      "correctIndex": 0,
+      "explanation": "El estudio de mercado cuantifica y valida la oportunidad: tamaño y segmentos del mercado, competidores, clientes potenciales y disposición a pagar.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    }
+  ]
+}

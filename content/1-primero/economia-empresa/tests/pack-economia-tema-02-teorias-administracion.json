@@ -1,0 +1,758 @@
+{
+  "subject": "economia-empresa",
+  "type": "test",
+  "source": "teoria",
+  "tema": "Tema 2: Principales teorías de la administración",
+  "questions": [
+    {
+      "id": "eco-t2-01",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "Según Bueno, Cruz y Durán, el término organización puede entenderse de tres formas. ¿Cuál NO es una de ellas?",
+      "options": [
+        "El conjunto de normas jurídicas que regulan la actividad de la empresa",
+        "Un conjunto de elementos ordenados para la consecución de un fin común",
+        "La acción y efecto de organizar",
+        "Un conjunto de proposiciones teóricas que determinan leyes y principios"
+      ],
+      "correctIndex": 0,
+      "explanation": "Los tres significados son: institución social o grupo organizado, acción y efecto de organizar, y cuerpo de proposiciones teóricas. Las normas jurídicas pertenecen al Derecho, no a la teoría organizativa.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-02",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "¿Cuál de las siguientes afirmaciones sobre empresa y organización es correcta?",
+      "options": [
+        "Todas las empresas son organizaciones, pero no todas las organizaciones son empresas",
+        "Todas las organizaciones son empresas, pero no todas las empresas son organizaciones",
+        "Empresa y organización son términos equivalentes sin matices",
+        "La organización es la actividad comercial de la empresa"
+      ],
+      "correctIndex": 0,
+      "explanation": "La empresa es un tipo particular de organización (organización empresarial) con características propias que la distinguen de organizaciones políticas, culturales o profesionales.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-03",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "La administración se entiende como un proceso continuo basado en las funciones de:",
+      "options": [
+        "Planificación, organización, dirección y control",
+        "Compras, producción, ventas y cobros",
+        "Previsión, financiación, contabilidad y auditoría",
+        "Investigación, desarrollo, innovación y crecimiento"
+      ],
+      "correctIndex": 0,
+      "explanation": "El proceso administrativo se apoya en cuatro funciones: planificación, organización, dirección y control, que permiten llevar la actividad de la empresa de forma racional y eficiente.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-04",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "¿Qué término inglés se aproxima más al concepto de administración, con una visión general y estratégica?",
+      "options": [
+        "Management",
+        "Marketing",
+        "Accounting",
+        "Logistics"
+      ],
+      "correctIndex": 0,
+      "explanation": "La corriente más generalizada identifica administración con management, que aporta una visión general y estratégica superior a la simple gestión rutinaria de cosas concretas.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-05",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "¿Cómo se distingue la dirección de la gestión en el nivel de actuación administradora?",
+      "options": [
+        "La dirección es el nivel estratégico y a largo plazo; la gestión es el nivel táctico y a corto plazo",
+        "La dirección es el nivel táctico; la gestión es siempre el nivel estratégico",
+        "Ambas son sinónimos exactos y se usan indistintamente",
+        "La dirección se ocupa de la producción y la gestión de las ventas"
+      ],
+      "correctIndex": 0,
+      "explanation": "El nivel directivo o estratégico plantea el largo plazo y marca las líneas generales; el nivel de gestión o táctico instrumentaliza y ejecuta esas actividades a corto plazo.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-06",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "Tena Millán clasifica las escuelas administrativas atendiendo a dos variables. ¿Cuáles son?",
+      "options": [
+        "Estructura frente a personas e interior frente a entorno",
+        "Tamaño de la empresa y sector de actividad",
+        "Antigüedad de la teoría y nacionalidad del autor",
+        "Tecnología empleada y nivel de beneficios"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tena Millán distingue si la teoría atiende a la estructura organizativa o a las personas, y si pone el énfasis en los aspectos internos o en el entorno.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-07",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "La clasificación de Scott combina dos dimensiones. ¿Cuáles?",
+      "options": [
+        "Sistema cerrado o abierto y orientación racional o social de la estructura",
+        "Empresa grande o pequeña y mercado nacional o internacional",
+        "Producción continua o intermitente y gestión pública o privada",
+        "Teoría clásica o moderna y método inductivo o deductivo"
+      ],
+      "correctIndex": 0,
+      "explanation": "Scott cruza el tipo de sistema (cerrado/abierto) con la orientación de la estructura (racional/social), dando lugar a cuatro grandes grupos de modelos.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-08",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "¿Qué enfoques se encuadran en los sistemas racionales cerrados según la clasificación de Scott?",
+      "options": [
+        "Escuela clásica, modelo burocrático y enfoque decisional",
+        "Escuela de relaciones humanas y escuela del comportamiento",
+        "Enfoque sociotécnico, contingente y neoclásico",
+        "Escuela moderna y enfoque constructivista"
+      ],
+      "correctIndex": 0,
+      "explanation": "Los sistemas racionales cerrados incluyen la escuela clásica, el modelo burocrático y el enfoque decisional; los sociales cerrados, relaciones humanas y comportamiento.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-09",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "¿Qué enfoques corresponden a los sistemas sociales cerrados?",
+      "options": [
+        "La escuela de relaciones humanas y la escuela del comportamiento",
+        "La escuela clásica y el modelo burocrático",
+        "El enfoque sociotécnico y el contingente",
+        "La escuela neoclásica y la escuela moderna"
+      ],
+      "correctIndex": 0,
+      "explanation": "Los sistemas sociales cerrados ponen el acento en las personas pero sin considerar el entorno: relaciones humanas y escuela del comportamiento (behaviorismo).",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-10",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "¿Qué enfoques se consideran sistemas racionales abiertos?",
+      "options": [
+        "Enfoque sociotécnico, enfoque contingente y escuela neoclásica",
+        "Escuela clásica, burocracia y enfoque decisional",
+        "Relaciones humanas y escuela del comportamiento",
+        "Escuela moderna y perspectivas antropológicas"
+      ],
+      "correctIndex": 0,
+      "explanation": "Los sistemas racionales abiertos combinan racionalidad con apertura al entorno: sociotécnico, contingente y neoclásico. Los sistemas sociales abiertos corresponden a la escuela moderna.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-11",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "La escuela clásica surge como respuesta a los problemas generados por:",
+      "options": [
+        "La Revolución Industrial y el crecimiento desorganizado de las empresas",
+        "La crisis del petróleo de los años setenta",
+        "La globalización y las tecnologías de la información",
+        "La aparición de las cooperativas de trabajo asociado"
+      ],
+      "correctIndex": 0,
+      "explanation": "La escuela clásica responde al crecimiento acelerado y desorganizado de las empresas tras la Revolución Industrial y a la necesidad de aumentar la eficiencia.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-12",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "¿A quién se considera el padre de la Administración Científica?",
+      "options": [
+        "Frederick W. Taylor",
+        "Henri Fayol",
+        "Max Weber",
+        "Elton Mayo"
+      ],
+      "correctIndex": 0,
+      "explanation": "Taylor desarrolló la Administración Científica centrada en la racionalización del trabajo del operario mediante el estudio de tiempos y movimientos.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-13",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "¿En qué obra expone Taylor sus postulados sobre la administración científica?",
+      "options": [
+        "Principios de la Administración Científica",
+        "Administración Industrial y General",
+        "La ética protestante y el espíritu del capitalismo",
+        "La empresa y su entorno"
+      ],
+      "correctIndex": 0,
+      "explanation": "Taylor publica Shop Management (1903) y The Principles of Scientific Management (1911). Administración Industrial y General es la obra de Fayol (1916).",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-14",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "El principio del 'one best way' sostiene que:",
+      "options": [
+        "Para toda actividad existe una única forma óptima de actuar, basada en leyes científicas",
+        "Cada trabajador debe elegir libremente cómo realizar su tarea",
+        "La mejor forma de organizarse depende siempre del entorno",
+        "El directivo debe cambiar de método en cada situación"
+      ],
+      "correctIndex": 0,
+      "explanation": "El 'one best way' es un postulado taylorista: existe una forma óptima y única de realizar cada actividad, determinada científicamente.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-15",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "El postulado del 'homo economicus' afirma que:",
+      "options": [
+        "El hombre está motivado exclusivamente por razones económicas",
+        "El hombre se motiva sobre todo por las relaciones sociales",
+        "El trabajador busca la autorrealización personal",
+        "El directivo actúa movido por el poder y el prestigio"
+      ],
+      "correctIndex": 0,
+      "explanation": "El homo economicus, junto al one best way, es uno de los dos postulados básicos del taylorismo: el trabajador responde únicamente a incentivos económicos.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-16",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "La supervisión funcional propuesta por Taylor implica que:",
+      "options": [
+        "Cada obrero recibe órdenes de varios supervisores especializados en una función",
+        "Cada obrero depende de un único jefe con autoridad total",
+        "Los propios operarios se autogestionan y reparten las tareas",
+        "La supervisión se ejerce por comités paritarios de empresa"
+      ],
+      "correctIndex": 0,
+      "explanation": "Frente a la unidad de mando, Taylor propone la supervisión funcional: varios supervisores especialistas dan instrucciones al mismo operario.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-17",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "Uno de los principios de Taylor consiste en:",
+      "options": [
+        "Separar de forma absoluta la concepción del trabajo de su ejecución",
+        "Mantener la unidad de mando por encima de cualquier especialización",
+        "Integrar al operario en las decisiones sobre el diseño de su tarea",
+        "Sustituir el estudio de tiempos por la experiencia del capataz"
+      ],
+      "correctIndex": 0,
+      "explanation": "Taylor separa concepción (técnicos pensantes) y ejecución (obreros), fragmenta el trabajo y sustituye las reglas prácticas por conocimiento organizado.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-18",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "Según Taylor, el objetivo principal de la Administración Científica era:",
+      "options": [
+        "Compatibilizar la prosperidad de los empresarios con la de los trabajadores",
+        "Reducir los salarios para mejorar la competitividad de la empresa",
+        "Aumentar la conflictividad laboral para negociar mejor",
+        "Eliminar la figura del directivo en el taller"
+      ],
+      "correctIndex": 0,
+      "explanation": "Taylor sostenía que al aumentar la productividad los trabajadores obtendrían mayores salarios y los empresarios mayores beneficios, haciendo coincidir ambos intereses.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-19",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "¿Qué autor desarrolló la Teoría Clásica de la administración en Francia, en 1916?",
+      "options": [
+        "Henri Fayol",
+        "Frederick Taylor",
+        "Elton Mayo",
+        "Henry Mintzberg"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fayol publica en 1916 Administración Industrial y General, centrada en la estructura de la empresa y en principios generales de administración.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-20",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "¿Cuál es la diferencia esencial entre Taylor y Fayol?",
+      "options": [
+        "Taylor se centra en las tareas del operario y Fayol en la estructura de la empresa",
+        "Taylor estudia el entorno y Fayol las personas",
+        "Taylor rechaza la eficiencia y Fayol la persigue",
+        "Taylor propone el proceso administrativo y Fayol el estudio de tiempos"
+      ],
+      "correctIndex": 0,
+      "explanation": "Taylor parte del trabajo concreto (visión microscópica) y Fayol del todo organizacional y su estructura (visión macroscópica), aunque ambos buscan la eficiencia.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-21",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "Las funciones que Fayol distingue en toda empresa son:",
+      "options": [
+        "Técnicas, comerciales, financieras, de seguridad, contables y administrativas",
+        "Producción, marketing, recursos humanos y finanzas",
+        "Planificación, organización, dirección y control",
+        "Investigación, desarrollo, producción y distribución"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fayol distingue seis grupos funcionales y considera que las cinco primeras son conocidas, por lo que dedica su obra a la función administrativa, que las coordina.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-22",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "Para Fayol, los elementos del proceso administrativo son:",
+      "options": [
+        "Previsión, organización, dirección, coordinación y control",
+        "Planificación, ejecución y evaluación",
+        "Previsión, financiación, producción y venta",
+        "Autoridad, disciplina, orden y jerarquía"
+      ],
+      "correctIndex": 0,
+      "explanation": "En la exposición de Fayol el proceso administrativo comprende previsión, organización, dirección, coordinación y control, que formulan el programa general de acción.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-23",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "¿Cuál de los siguientes es un principio administrativo de Fayol?",
+      "options": [
+        "La unidad de mando",
+        "El one best way",
+        "La supervisión funcional",
+        "El homo economicus"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fayol formula catorce principios, entre ellos división del trabajo, autoridad y responsabilidad, unidad de mando, unidad de dirección y cadena de mando.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-24",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "La escuela clásica adopta una perspectiva:",
+      "options": [
+        "Prescriptivo-normativa, con un modelo ideal de organización y leyes para que funcione",
+        "Descriptiva y puramente empírica, sin normas",
+        "Social y abierta al entorno",
+        "Psicológica, centrada en la motivación individual"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tanto Taylor como Fayol (y Weber) parten de una perspectiva prescriptivo-normativa: existen normas, recetas y un modelo ideal de organización.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-25",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "¿Qué experimentos marcan el punto de partida de la Escuela de Relaciones Humanas?",
+      "options": [
+        "Los experimentos de Hawthorne, en la Western Electric",
+        "Los estudios de tiempos y movimientos en Midvale Steel",
+        "Las investigaciones de Tavistock en minas de carbón",
+        "Los experimentos de Lawrence y Lorsch sobre el entorno"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elton Mayo y sus colaboradores de Harvard investigaron en la planta Hawthorne (Western Electric, Chicago) entre 1927 y 1932, inicialmente sobre iluminación y productividad.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-26",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "¿Cuál fue una conclusión central de los experimentos de Hawthorne?",
+      "options": [
+        "La producción depende más de las normas sociales del grupo que de las condiciones físicas",
+        "La iluminación es el factor decisivo en la productividad",
+        "El salario es el único motivador relevante del trabajador",
+        "La especialización extrema aumenta siempre la satisfacción"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mayo comprobó que el nivel de producción venía determinado por las normas sociales del grupo y por necesidades de reconocimiento, seguridad y pertenencia.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-27",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "Para la Escuela de Relaciones Humanas, los grupos informales:",
+      "options": [
+        "Constituyen una organización paralela a la formal, a veces en contraposición a ella",
+        "No existen en las organizaciones con estructura jerárquica",
+        "Coinciden siempre con los departamentos formales",
+        "Se crean por decisión expresa de la dirección"
+      ],
+      "correctIndex": 0,
+      "explanation": "Los grupos informales surgen de las relaciones espontáneas entre trabajadores y forman una organización paralela a la formal, con normas propias.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-28",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "La Escuela de Relaciones Humanas supone el paso del 'homo economicus' al:",
+      "options": [
+        "Hombre social, que actúa movido por la pertenencia al grupo",
+        "Hombre político, que busca el poder en la organización",
+        "Hombre racional, que optimiza todas sus decisiones",
+        "Hombre tecnológico, condicionado por las máquinas"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mayo reconoce la dimensión informal y social: el trabajador responde también a la necesidad de reconocimiento, seguridad y relación con los demás.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-29",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "¿Qué crítica principal se hace a la Escuela de Relaciones Humanas?",
+      "options": [
+        "Su excesivo optimismo sobre la eficacia del grupo y el olvido del factor económico",
+        "Su desprecio absoluto por las relaciones informales",
+        "Su defensa de la especialización extrema del trabajo",
+        "La ausencia total de investigaciones empíricas"
+      ],
+      "correctIndex": 0,
+      "explanation": "Se critica el optimismo excesivo, las limitaciones metodológicas (posible efecto de la observación) y que las relaciones sociales no sustituyen a la satisfacción de necesidades económicas.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-30",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "La Escuela del Comportamiento (behaviorismo) se apoya especialmente en:",
+      "options": [
+        "El estudio de la motivación humana, con Maslow y Herzberg",
+        "El estudio de tiempos y la selección científica de trabajadores",
+        "El análisis de la estructura formal y los principios generales",
+        "La teoría de la burocracia y la dominación legal"
+      ],
+      "correctIndex": 0,
+      "explanation": "La teoría behaviorista se fundamenta en la conducta individual y la motivación; Maslow y Herzberg presentaron teorías sobre las necesidades humanas.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-31",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "¿Quién propuso el modelo burocrático de organización?",
+      "options": [
+        "Max Weber",
+        "Henri Fayol",
+        "Elton Mayo",
+        "Herbert Simon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Weber, sociólogo alemán, inspira la teoría de la burocracia: una forma de organización basada en la racionalidad y en la legitimidad legal-racional.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-32",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "Según Weber, las tres formas de legitimación del poder son:",
+      "options": [
+        "Carismática, tradicional y legal-racional",
+        "Formal, informal y mixta",
+        "Económica, política y social",
+        "Directiva, técnica y administrativa"
+      ],
+      "correctIndex": 0,
+      "explanation": "Weber distingue la dominación carismática (liderazgo), la tradicional (costumbre histórica) y la legal (racionalidad de la ley), a la que corresponde la burocracia.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-33",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "¿Cuál es una característica del modelo burocrático de Weber?",
+      "options": [
+        "La jerarquía piramidal, en la que ningún cargo queda sin supervisión",
+        "La flexibilidad total y la ausencia de normas escritas",
+        "La desaparición de la división del trabajo",
+        "La promoción por preferencias personales del jefe"
+      ],
+      "correctIndex": 0,
+      "explanation": "La burocracia se basa en normas escritas, división racional del trabajo, jerarquía piramidal, despersonalización del cargo y mérito para la promoción.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-34",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "Weber, Taylor y Fayol comparten que:",
+      "options": [
+        "Ignoran la dimensión informal de la organización y conciben modelos cerrados",
+        "Consideran el entorno como la variable explicativa principal",
+        "Estudian la motivación individual del trabajador",
+        "Rechazan la división del trabajo como principio organizativo"
+      ],
+      "correctIndex": 0,
+      "explanation": "Los tres modelos se consideran 'teoría de la máquina': ignoran la dimensión informal y abordan los problemas como sistema cerrado, no abierto.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-35",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "El enfoque decisional engloba:",
+      "options": [
+        "La Teoría de la Decisión y la Teoría Matemática de la Administración",
+        "La escuela clásica y el modelo burocrático",
+        "La escuela de relaciones humanas y el behaviorismo",
+        "El enfoque sociotécnico y el contingente"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ambas parten de un decisor racional y del proceso lógico de toma de decisiones; la organización se concibe como un complejo sistema de decisiones.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-36",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "¿En qué contexto surgió la Investigación Operativa (I.O.)?",
+      "options": [
+        "En Gran Bretaña durante la II Guerra Mundial, para operaciones militares",
+        "En Estados Unidos durante la Gran Depresión, para la banca",
+        "En Francia en el siglo XIX, para la minería del carbón",
+        "En Japón tras la II Guerra Mundial, para la calidad total"
+      ],
+      "correctIndex": 0,
+      "explanation": "La I.O. nació en Gran Bretaña en la II Guerra Mundial y, aplicada después a problemas empresariales, recibió el nombre de Management Science.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-37",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "Según Churchman, Ackoff y Arnoff, la I.O. se desarrolla en seis fases. ¿Cuál es la primera?",
+      "options": [
+        "La formulación del problema",
+        "La aplicación de la solución",
+        "La comprobación del modelo",
+        "El establecimiento de controles"
+      ],
+      "correctIndex": 0,
+      "explanation": "Las fases son: formulación del problema, construcción del modelo, obtención de una solución, comprobación, controles sobre la solución y aplicación.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-38",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "El enfoque sociotécnico fue propuesto por investigadores del:",
+      "options": [
+        "Instituto de Relaciones Humanas de Tavistock, en Londres",
+        "Instituto de Tecnología de Massachusetts, en Boston",
+        "Centro de Estudios Industriales de París",
+        "Instituto de Administración de la Universidad de Harvard"
+      ],
+      "correctIndex": 0,
+      "explanation": "El modelo sociotécnico fue propuesto por sociólogos y psicólogos de Tavistock a partir de investigaciones en minas inglesas y empresas textiles hindúes.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-39",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "En el enfoque sociotécnico, ¿qué papel juega el subsistema técnico?",
+      "options": [
+        "Es el responsable de la eficiencia potencial de la organización",
+        "Es el que transforma la eficiencia potencial en eficiencia real",
+        "Determina las relaciones informales entre los trabajadores",
+        "Sustituye por completo al subsistema social"
+      ],
+      "correctIndex": 0,
+      "explanation": "El subsistema técnico (tecnología, ambiente físico y operaciones) fija la eficiencia potencial; el social (personas y relaciones) la convierte en eficiencia real.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-40",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "La idea central del enfoque contingente es que:",
+      "options": [
+        "No existe una única forma óptima de organizarse: depende del entorno y la tecnología",
+        "Existe un modelo universal de organización aplicable a toda empresa",
+        "La estructura debe mantenerse fija para no perder eficiencia",
+        "La tecnología no influye en el diseño organizativo"
+      ],
+      "correctIndex": 0,
+      "explanation": "La contingencia significa que la eficiencia no se alcanza con un único modelo: diferentes entornos y tecnologías exigen relaciones organizacionales distintas.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-41",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "Lawrence y Lorsch, en su teoría de la contingencia, destacan:",
+      "options": [
+        "La necesidad de diferenciación entre unidades y de integración entre ellas",
+        "La superioridad indiscutible de la centralización",
+        "La desaparición de la estructura formal con la tecnología",
+        "La motivación como única variable relevante"
+      ],
+      "correctIndex": 0,
+      "explanation": "Las organizaciones se adaptan a su entorno mediante diferenciación suficiente entre unidades, pero precisan mecanismos de integración para evitar conflictos.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-42",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "La escuela neoclásica se caracteriza por:",
+      "options": [
+        "Actualizar los postulados clásicos, con énfasis en la práctica y en los objetivos",
+        "Rechazar por completo los principios de Fayol y Taylor",
+        "Centrarse exclusivamente en la motivación del trabajador",
+        "Estudiar solo la influencia del entorno político"
+      ],
+      "correctIndex": 0,
+      "explanation": "La neoclásica reafirma los postulados clásicos de forma relativa, pone el acento en la práctica, en los resultados y en los objetivos, y es ecléctica.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-43",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "La principal aportación de la teoría neoclásica en materia de objetivos es:",
+      "options": [
+        "La Administración por Objetivos (APO)",
+        "El estudio de tiempos y movimientos",
+        "La teoría de la burocracia",
+        "Los experimentos de Hawthorne"
+      ],
+      "correctIndex": 0,
+      "explanation": "De la preocupación neoclásica por los objetivos y resultados surge la Administración por Objetivos (APO).",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-44",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "¿Qué transformación propone la escuela neoclásica respecto al 'span de control'?",
+      "options": [
+        "Sustituirlo por el 'span de información', prácticamente sin límite con la tecnología adecuada",
+        "Reducirlo a un máximo de dos subordinados por directivo",
+        "Eliminarlo para no limitar la autoridad del directivo",
+        "Aplicarlo solo en el nivel operativo de la empresa"
+      ],
+      "correctIndex": 0,
+      "explanation": "El número de personas supervisadas por un directivo (span de control) se sustituye por el span de información: los sistemas de información directiva amplían enormemente la capacidad de supervisión.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-45",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "¿Qué caracteriza a la escuela moderna?",
+      "options": [
+        "Considerar las organizaciones desde una perspectiva social y de sistema abierto",
+        "Defender un modelo cerrado y racional de organización",
+        "Centrarse exclusivamente en la estructura formal",
+        "Negar la influencia del entorno en la empresa"
+      ],
+      "correctIndex": 0,
+      "explanation": "La escuela moderna agrupa aportaciones recientes que comparten la perspectiva social y de sistema abierto, entre ellas la constructivista.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-46",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "La perspectiva constructivista de la escuela moderna señala que:",
+      "options": [
+        "El cambio organizativo es algo natural y los directivos no son los únicos protagonistas",
+        "La organización tiende siempre al equilibrio estático",
+        "La dimensión informal carece de relevancia práctica",
+        "La adaptación al entorno es el único objetivo posible"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sus cinco elementos incluyen organizaciones como sistemas sociales contingentes, relevancia de lo informal, equilibrio más que adaptación, cambio natural y protagonismo compartido.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-47",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "¿Qué factor NO ha favorecido la evolución de la teoría de la administración?",
+      "options": [
+        "La reducción de la incertidumbre y de la competencia en los mercados",
+        "La creciente complejidad y versatilidad del entorno",
+        "El mayor dinamismo del factor humano en las decisiones",
+        "La necesidad de compatibilizar objetivos económicos y sociales"
+      ],
+      "correctIndex": 0,
+      "explanation": "Los factores que impulsan la evolución son la mayor complejidad e incertidumbre, el aumento de la competencia, el dinamismo del factor humano y la doble dimensión económica y social.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-48",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "¿Qué autor calificó de 'jungla de teorías' la multiplicidad de escuelas administrativas?",
+      "options": [
+        "Koontz",
+        "Taylor",
+        "Mayo",
+        "Weber"
+      ],
+      "correctIndex": 0,
+      "explanation": "Koontz denomina 'jungla de teorías' a la situación creada por los múltiples intentos de clasificación de las aportaciones administrativas.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-49",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "En la evolución del pensamiento administrativo, el orden cronológico correcto es:",
+      "options": [
+        "Administración científica, relaciones humanas, burocracia y enfoques de sistemas",
+        "Enfoques de sistemas, burocracia, relaciones humanas y administración científica",
+        "Relaciones humanas, administración científica, enfoques de sistemas y burocracia",
+        "Burocracia, enfoques de sistemas, administración científica y relaciones humanas"
+      ],
+      "correctIndex": 0,
+      "explanation": "Las primeras teorías (Taylor, 1903; Weber, 1909; Fayol, 1916) ofrecían planteamientos estructurales; después llegaron las relaciones humanas (Mayo, 1932) y los enfoques de sistemas.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t2-50",
+      "tema": "Tema 2: Principales teorías de la administración",
+      "question": "¿Qué modelo de organización corresponde a la 'dominación legal' de Weber?",
+      "options": [
+        "La burocracia, como aparato administrativo basado en la racionalidad de la ley",
+        "La organización carismática liderada por un caudillo",
+        "La organización tradicional basada en la costumbre",
+        "La organización informal de los grupos de trabajo"
+      ],
+      "correctIndex": 0,
+      "explanation": "A la dominación legal corresponde la burocracia: normas escritas, jerarquía, mérito y despersonalización de los cargos.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    }
+  ]
+}

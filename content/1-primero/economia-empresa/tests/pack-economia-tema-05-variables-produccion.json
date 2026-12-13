@@ -1,0 +1,113 @@
+{
+  "subject": "economia-empresa",
+  "type": "test",
+  "source": "teoria",
+  "tema": "Tema 5: Otras variables del subsistema de producción",
+  "questions": [
+    {
+      "id": "eco-t5-01",
+      "tema": "Tema 5: Otras variables del subsistema de producción",
+      "question": "El sistema Kanban se caracteriza por:",
+      "options": [
+        "Ser un sistema de arrastre (pull) en el que las tarjetas autorizan la producción",
+        "Ser un sistema de empuje basado en previsiones de demanda",
+        "Eliminar la necesidad de controlar las existencias",
+        "Aumentar el tamaño de los lotes para reducir costes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kanban es un sistema pull: cada etapa produce solo lo que la siguiente demanda, usando tarjetas como señal y limitando el trabajo en curso.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t5-02",
+      "tema": "Tema 5: Otras variables del subsistema de producción",
+      "question": "La filosofía Just-in-Time (JIT) busca:",
+      "options": [
+        "Producir y entregar justo lo necesario, en el momento y cantidad requeridos",
+        "Acumular grandes stocks para evitar rupturas",
+        "Producir en exceso para aprovechar la capacidad instalada",
+        "Alargar los plazos de entrega para reducir costes"
+      ],
+      "correctIndex": 0,
+      "explanation": "El JIT minimiza inventarios y desperdicios: se produce lo que se demanda, cuando se demanda, lo que exige fiabilidad de proveedores y del proceso.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t5-03",
+      "tema": "Tema 5: Otras variables del subsistema de producción",
+      "question": "El modelo de Wilson o del lote económico de pedido determina:",
+      "options": [
+        "El volumen de pedido que minimiza la suma de costes de pedido y de almacenamiento",
+        "El número máximo de proveedores a los que puede comprar la empresa",
+        "El plazo de entrega exigible a los proveedores",
+        "El precio de venta óptimo del producto terminado"
+      ],
+      "correctIndex": 0,
+      "explanation": "El modelo de Wilson (Harris-Wilson) equilibra el coste de emitir pedidos y el de mantener existencias para hallar el lote económico.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t5-04",
+      "tema": "Tema 5: Otras variables del subsistema de producción",
+      "question": "El stock de seguridad sirve para:",
+      "options": [
+        "Cubrir variaciones imprevistas de la demanda o retrasos de los proveedores",
+        "Sustituir a la previsión de la demanda",
+        "Aumentar el coste de almacenamiento sin contrapartida",
+        "Garantizar que nunca se produzca un exceso de existencias"
+      ],
+      "correctIndex": 0,
+      "explanation": "El stock de seguridad es una reserva adicional frente a la incertidumbre de demanda y plazos; reduce el riesgo de ruptura a cambio de mayor coste de almacenamiento.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t5-05",
+      "tema": "Tema 5: Otras variables del subsistema de producción",
+      "question": "El mantenimiento preventivo consiste en:",
+      "options": [
+        "Actuar antes de que se produzca la avería, según un plan de revisiones",
+        "Reparar el equipo una vez que ha dejado de funcionar",
+        "Sustituir la maquinaria cada año obligatoriamente",
+        "Medir el rendimiento del equipo solo al final del ejercicio"
+      ],
+      "correctIndex": 0,
+      "explanation": "El preventivo actúa antes del fallo; el correctivo repara tras la avería; el predictivo anticipa el fallo midiendo el estado del equipo.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t5-06",
+      "tema": "Tema 5: Otras variables del subsistema de producción",
+      "question": "El indicador OEE (eficiencia global de los equipos) se obtiene multiplicando:",
+      "options": [
+        "Disponibilidad, rendimiento y calidad",
+        "Beneficio, ventas y costes",
+        "Productividad, rentabilidad y economicidad",
+        "Stock medio, plazo de entrega y demanda"
+      ],
+      "correctIndex": 0,
+      "explanation": "OEE = disponibilidad × rendimiento × calidad; permite localizar las pérdidas de eficiencia de un equipo (paradas, lentitud, defectos).",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    },
+    {
+      "id": "eco-t5-07",
+      "tema": "Tema 5: Otras variables del subsistema de producción",
+      "question": "¿Qué es la ruptura de stock?",
+      "options": [
+        "El agotamiento de las existencias antes de poder atender los pedidos",
+        "El nivel de existencias en el que se lanza un nuevo pedido",
+        "La cantidad mínima que se mantiene por seguridad",
+        "El exceso de existencias acumulado en el almacén"
+      ],
+      "correctIndex": 0,
+      "explanation": "La ruptura de stock ocurre cuando no hay existencias para servir la demanda; genera pérdidas de ventas y de imagen. El punto de pedido es otro concepto.",
+      "source": "teoria",
+      "year": "Curso 2025-2026"
+    }
+  ]
+}
