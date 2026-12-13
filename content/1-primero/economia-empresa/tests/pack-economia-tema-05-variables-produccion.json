@@ -14,7 +14,7 @@
         "Eliminar la necesidad de controlar las existencias",
         "Aumentar el tamaño de los lotes para reducir costes"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Kanban es un sistema pull: cada etapa produce solo lo que la siguiente demanda, usando tarjetas como señal y limitando el trabajo en curso.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -74,7 +74,7 @@
         "Sustituir la maquinaria cada año obligatoriamente",
         "Medir el rendimiento del equipo solo al final del ejercicio"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "El preventivo actúa antes del fallo; el correctivo repara tras la avería; el predictivo anticipa el fallo midiendo el estado del equipo.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -89,7 +89,7 @@
         "Productividad, rentabilidad y economicidad",
         "Stock medio, plazo de entrega y demanda"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "OEE = disponibilidad × rendimiento × calidad; permite localizar las pérdidas de eficiencia de un equipo (paradas, lentitud, defectos).",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -104,7 +104,7 @@
         "La cantidad mínima que se mantiene por seguridad",
         "El exceso de existencias acumulado en el almacén"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "La ruptura de stock ocurre cuando no hay existencias para servir la demanda; genera pérdidas de ventas y de imagen. El punto de pedido es otro concepto.",
       "source": "teoria",
       "year": "Curso 2025-2026"

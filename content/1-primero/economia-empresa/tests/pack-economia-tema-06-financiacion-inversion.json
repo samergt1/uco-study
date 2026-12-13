@@ -44,7 +44,7 @@
         "Patrimonio neto menos activo total",
         "Pasivo corriente menos activo corriente"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "El fondo de maniobra es la parte del activo corriente financiada con recursos permanentes: AC − PC = CP − ANC. Su signo negativo indica riesgo de liquidez.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -59,7 +59,7 @@
         "Que la TIR del proyecto es menor que el coste de capital",
         "Que el desembolso inicial se recupera en el primer año"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "VAN > 0 implica que los flujos actualizados superan el desembolso inicial y remuneran el coste de capital; el proyecto crea valor y debe aceptarse.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -74,7 +74,7 @@
         "El plazo necesario para recuperar el desembolso inicial",
         "El cociente entre el beneficio neto y los recursos propios"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "La TIR es la tasa que anula el VAN. Se acepta el proyecto si TIR > coste de capital; es un criterio dinámico porque descuenta los flujos.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -89,7 +89,7 @@
         "Equivalente exacto a la TIR del proyecto",
         "Que mide la rentabilidad por unidad monetaria invertida"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "El pay-back indica cuánto tarda en recuperarse el desembolso inicial con los flujos de caja, sin descontarlos; por eso es un criterio estático.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -104,7 +104,7 @@
         "Beneficio neto dividido entre las ventas",
         "Activo total dividido entre el patrimonio neto"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "La RE mide la rentabilidad de los activos (BAIT/Activo); la rentabilidad financiera (RF) relaciona el beneficio neto con los recursos propios.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -119,7 +119,7 @@
         "Cuando la rentabilidad económica iguala al coste de la deuda",
         "Cuando la empresa no tiene deudas"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "El apalancamiento financiero solo es favorable si RE > coste de la deuda; si RE < i, cada euro prestado reduce la rentabilidad de los recursos propios.",
       "source": "teoria",
       "year": "Curso 2025-2026"

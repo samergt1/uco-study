@@ -14,7 +14,7 @@
         "Las cuatro variables se refieren al entorno general de la empresa",
         "Recoge únicamente objetivos de ventas y cuotas de mercado"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "El DAFO cruza el análisis interno (debilidades y fortalezas) con el externo (amenazas y oportunidades) para definir la estrategia.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -59,7 +59,7 @@
         "Calcular el punto muerto de la producción",
         "Diseñar la política de recursos humanos"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Porter analiza la rivalidad entre competidores, la amenaza de nuevos entrantes y de sustitutivos y el poder de negociación de clientes y proveedores.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -89,7 +89,7 @@
         "Que no tiene relación con la empresa",
         "Que solo influye en el entorno general"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Propietarios, directivos y trabajadores son grupos internos; clientes, proveedores, competidores y administraciones son externos. Los clientes forman parte del entorno específico.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -104,7 +104,7 @@
         "Generan liquidez sin necesidad de inversión",
         "Se encuentran en la fase de declive del mercado"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "La matriz BCG combina cuota de mercado relativa y crecimiento del mercado: estrella (alta-alta), vaca lechera, interrogante y perro.",
       "source": "teoria",
       "year": "Curso 2025-2026"

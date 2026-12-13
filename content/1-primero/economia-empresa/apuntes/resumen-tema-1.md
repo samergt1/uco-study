@@ -10,7 +10,7 @@ tema: "Tema 1: La ciencia económica de la empresa"
 
 La economía de la empresa es una ciencia social que estudia microeconómicamente la empresa, sus leyes de equilibrio, las interrelaciones entre sus elementos y de éstos con el exterior. Los principios esenciales son:
 
-- **Productividad:** Eficiencia técnica relación outputs/inputs
+- **Productividad:** Eficiencia técnica relación outputs (productos/salidas) / inputs (recursos/entradas)
 - **Economicidad:** Eficiencia económica valor outputs/valor inputs  
 - **Rentabilidad:** Relación resultado-capital
 - **Equilibrio interno:** Estructura de la organización
@@ -18,6 +18,16 @@ La economía de la empresa es una ciencia social que estudia microeconómicament
 - **Crecimiento:** Unidad económica
 
 Errores típicos en examen: confundir objet formal con objet material; aplicar criterios macroeconómicos a nivel de empresa; olvidar la triple consideración técnico-económica, financiero-económico y psico-sociológico-económico.
+
+⚠️ **Nota sobre formas jurídicas:**
+- **Sociedad Anónima (SA):** Capital dividido en acciones, número ilimitado de socios.
+- **Sociedad de Responsabilidad Limitada (SRL):** Capital dividido en participaciones, máximo 50 socios.
+- **No confundir "Sociedad Anónima Limitada"** que es una mezcla incorrecta de dos formas distintas.
+
+⚠️ **Nota sobre socios de Comanditaria:**
+- **Mínimo 2 socios** (obligatorio).
+- **No hay límite máximo** de socios en comandita simple.
+- En **Comandita por Acciones**, el número mínimo es de 2 socios (y como máximo 50, al igual que en la SRL).
 
 ## Gran resumen del tema
 

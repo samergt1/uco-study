@@ -14,7 +14,7 @@
         "Son dos nombres para la misma fase del proceso",
         "El reclutamiento evalúa el desempeño; la selección forma al personal"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "El reclutamiento genera un conjunto de candidatos (fuentes internas o externas); la selección aplica pruebas y entrevistas para elegir el que mejor encaja con el puesto.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -29,7 +29,7 @@
         "La estructura del balance y la cuenta de resultados",
         "El plan de marketing y las previsiones de ventas"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "El análisis de puestos describe tareas, responsabilidades y condiciones, así como el perfil (conocimientos, habilidades, actitudes) de la persona adecuada.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -44,7 +44,7 @@
         "Un sistema de retribución variable ligado a objetivos",
         "Un procedimiento de evaluación del desempeño individual"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "La jerarquización es cualitativa y se aplica a pocos puestos: se ordenan según su importancia. Los métodos cuantitativos son, por ejemplo, la comparación de factores y los puntos.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -59,7 +59,7 @@
         "Sustituir al análisis de puestos de trabajo",
         "Fijar el precio de los productos de la empresa"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "La evaluación aporta información sobre el rendimiento, orienta la formación, la promoción y la retribución variable, y debe apoyarse en criterios objetivos y retroalimentación.",
       "source": "teoria",
       "year": "Curso 2025-2026"

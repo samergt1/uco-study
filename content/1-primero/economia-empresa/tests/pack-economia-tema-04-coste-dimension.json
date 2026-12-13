@@ -29,7 +29,7 @@
         "El desgaste de neumáticos por kilómetro",
         "La comisión pagada a la aplicación por servicio"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "El seguro se paga con independencia de los kilómetros recorridos; combustible, neumáticos y comisiones varían con la actividad (variables).",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -44,7 +44,7 @@
         "Ser siempre decrecientes al aumentar la producción",
         "No influir en el cálculo del punto muerto"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "El coste variable depende de la cantidad producida: a producción cero es nulo y aumenta (habitualmente) con cada unidad adicional.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -74,7 +74,7 @@
         "833 unidades",
         "2.000 unidades"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Q = CF / (p − cv) = 10.000 / (20 − 12) = 10.000 / 8 = 1.250 unidades. Por debajo de esa cantidad la empresa pierde dinero.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -104,7 +104,7 @@
         "La suma de los costes fijos y variables del proyecto",
         "El importe de los impuestos que gravan la inversión"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "El coste de oportunidad mide lo que se deja de ganar por no elegir la siguiente mejor alternativa; es relevante en toda decisión económica.",
       "source": "teoria",
       "year": "Curso 2025-2026"

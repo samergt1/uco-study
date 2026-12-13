@@ -14,7 +14,7 @@
         "Selecciona el resultado más elevado entre todos los posibles",
         "Pondera el mejor y el peor resultado según un coeficiente de optimismo"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Laplace (racionalista o de máxima verosimilitud) asigna la misma probabilidad a cada estado de la naturaleza y elige la alternativa con mayor resultado medio.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -44,7 +44,7 @@
         "Calcular la media aritmética de todos los resultados",
         "Minimizar el coste de oportunidad respecto a la mejor alternativa"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Wald es el criterio pesimista: se identifica el peor resultado de cada alternativa y se elige la que garantiza el mejor de esos peores resultados.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -74,7 +74,7 @@
         "El peor resultado de cada rama",
         "El coste fijo de cada alternativa"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Con probabilidades conocidas (riesgo), cada rama se valora por su valor esperado; el árbol permite comparar y podar las alternativas menos favorables.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -89,7 +89,7 @@
         "En la incertidumbre se conocen las probabilidades exactas",
         "Son exactamente lo mismo en la práctica empresarial"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Bajo riesgo se conocen los estados y sus probabilidades (se usa el valor esperado); bajo incertidumbre solo se conocen los resultados, sin probabilidades (criterios de Laplace, Wald, maximax, Hurwicz, Savage).",
       "source": "teoria",
       "year": "Curso 2025-2026"

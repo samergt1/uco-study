@@ -29,7 +29,7 @@
         "La descripción de la idea, sin estudio de mercado",
         "El organigrama de la plantilla a cinco años"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "El plan financiero cuantifica la inversión, los ingresos, los costes y la tesorería. Un plan de empresa sin viabilidad financiera está incompleto.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -44,7 +44,7 @@
         "Únicamente el número de empleados previsto",
         "El color corporativo y la ubicación de la oficina"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "La forma jurídica determina la responsabilidad patrimonial, la fiscalidad, el capital mínimo y los trámites; es una decisión clave del emprendedor.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -59,7 +59,7 @@
         "La pyme no puede obtener financiación de entidades bancarias",
         "Ambas son formas jurídicas recogidas en el Código de Comercio"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "La startup explora y valida un modelo escalable en condiciones de incertidumbre; la pyme suele operar con un modelo de negocio conocido y crecimiento más predecible.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -89,7 +89,7 @@
         "Determinar la forma jurídica definitiva de la sociedad",
         "Fijar el convenio colectivo de los futuros trabajadores"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "El estudio de mercado cuantifica y valida la oportunidad: tamaño y segmentos del mercado, competidores, clientes potenciales y disposición a pagar.",
       "source": "teoria",
       "year": "Curso 2025-2026"
