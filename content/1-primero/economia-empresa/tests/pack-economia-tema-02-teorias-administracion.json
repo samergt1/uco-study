@@ -14,7 +14,7 @@
         "La acción y efecto de organizar",
         "Un conjunto de proposiciones teóricas que determinan leyes y principios"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "explanation": "Los tres significados son: institución social o grupo organizado, acción y efecto de organizar, y cuerpo de proposiciones teóricas. Las normas jurídicas pertenecen al Derecho, no a la teoría organizativa.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -29,7 +29,7 @@
         "Empresa y organización son términos equivalentes sin matices",
         "La organización es la actividad comercial de la empresa"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "explanation": "La empresa es un tipo particular de organización (organización empresarial) con características propias que la distinguen de organizaciones políticas, culturales o profesionales.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -44,7 +44,7 @@
         "Previsión, financiación, contabilidad y auditoría",
         "Investigación, desarrollo, innovación y crecimiento"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanation": "El proceso administrativo se apoya en cuatro funciones: planificación, organización, dirección y control, que permiten llevar la actividad de la empresa de forma racional y eficiente.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -59,7 +59,7 @@
         "Accounting",
         "Logistics"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "La corriente más generalizada identifica administración con management, que aporta una visión general y estratégica superior a la simple gestión rutinaria de cosas concretas.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -74,7 +74,7 @@
         "Ambas son sinónimos exactos y se usan indistintamente",
         "La dirección se ocupa de la producción y la gestión de las ventas"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "explanation": "El nivel directivo o estratégico plantea el largo plazo y marca las líneas generales; el nivel de gestión o táctico instrumentaliza y ejecuta esas actividades a corto plazo.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -89,7 +89,7 @@
         "Antigüedad de la teoría y nacionalidad del autor",
         "Tecnología empleada y nivel de beneficios"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanation": "Tena Millán distingue si la teoría atiende a la estructura organizativa o a las personas, y si pone el énfasis en los aspectos internos o en el entorno.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -119,7 +119,7 @@
         "Enfoque sociotécnico, contingente y neoclásico",
         "Escuela moderna y enfoque constructivista"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanation": "Los sistemas racionales cerrados incluyen la escuela clásica, el modelo burocrático y el enfoque decisional; los sociales cerrados, relaciones humanas y comportamiento.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -134,7 +134,7 @@
         "El enfoque sociotécnico y el contingente",
         "La escuela neoclásica y la escuela moderna"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanation": "Los sistemas sociales cerrados ponen el acento en las personas pero sin considerar el entorno: relaciones humanas y escuela del comportamiento (behaviorismo).",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -149,7 +149,7 @@
         "Relaciones humanas y escuela del comportamiento",
         "Escuela moderna y perspectivas antropológicas"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanation": "Los sistemas racionales abiertos combinan racionalidad con apertura al entorno: sociotécnico, contingente y neoclásico. Los sistemas sociales abiertos corresponden a la escuela moderna.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -164,7 +164,7 @@
         "La globalización y las tecnologías de la información",
         "La aparición de las cooperativas de trabajo asociado"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanation": "La escuela clásica responde al crecimiento acelerado y desorganizado de las empresas tras la Revolución Industrial y a la necesidad de aumentar la eficiencia.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -224,7 +224,7 @@
         "El trabajador busca la autorrealización personal",
         "El directivo actúa movido por el poder y el prestigio"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanation": "El homo economicus, junto al one best way, es uno de los dos postulados básicos del taylorismo: el trabajador responde únicamente a incentivos económicos.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -254,7 +254,7 @@
         "Integrar al operario en las decisiones sobre el diseño de su tarea",
         "Sustituir el estudio de tiempos por la experiencia del capataz"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Taylor separa concepción (técnicos pensantes) y ejecución (obreros), fragmenta el trabajo y sustituye las reglas prácticas por conocimiento organizado.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -284,7 +284,7 @@
         "Elton Mayo",
         "Henry Mintzberg"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "explanation": "Fayol publica en 1916 Administración Industrial y General, centrada en la estructura de la empresa y en principios generales de administración.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -314,7 +314,7 @@
         "Planificación, organización, dirección y control",
         "Investigación, desarrollo, producción y distribución"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanation": "Fayol distingue seis grupos funcionales y considera que las cinco primeras son conocidas, por lo que dedica su obra a la función administrativa, que las coordina.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -329,7 +329,7 @@
         "Previsión, financiación, producción y venta",
         "Autoridad, disciplina, orden y jerarquía"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "En la exposición de Fayol el proceso administrativo comprende previsión, organización, dirección, coordinación y control, que formulan el programa general de acción.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -374,7 +374,7 @@
         "Las investigaciones de Tavistock en minas de carbón",
         "Los experimentos de Lawrence y Lorsch sobre el entorno"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanation": "Elton Mayo y sus colaboradores de Harvard investigaron en la planta Hawthorne (Western Electric, Chicago) entre 1927 y 1932, inicialmente sobre iluminación y productividad.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -389,7 +389,7 @@
         "El salario es el único motivador relevante del trabajador",
         "La especialización extrema aumenta siempre la satisfacción"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "explanation": "Mayo comprobó que el nivel de producción venía determinado por las normas sociales del grupo y por necesidades de reconocimiento, seguridad y pertenencia.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -404,7 +404,7 @@
         "Coinciden siempre con los departamentos formales",
         "Se crean por decisión expresa de la dirección"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "explanation": "Los grupos informales surgen de las relaciones espontáneas entre trabajadores y forman una organización paralela a la formal, con normas propias.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -419,7 +419,7 @@
         "Hombre racional, que optimiza todas sus decisiones",
         "Hombre tecnológico, condicionado por las máquinas"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Mayo reconoce la dimensión informal y social: el trabajador responde también a la necesidad de reconocimiento, seguridad y relación con los demás.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -464,7 +464,7 @@
         "Elton Mayo",
         "Herbert Simon"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Weber, sociólogo alemán, inspira la teoría de la burocracia: una forma de organización basada en la racionalidad y en la legitimidad legal-racional.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -479,7 +479,7 @@
         "Económica, política y social",
         "Directiva, técnica y administrativa"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Weber distingue la dominación carismática (liderazgo), la tradicional (costumbre histórica) y la legal (racionalidad de la ley), a la que corresponde la burocracia.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -494,7 +494,7 @@
         "La desaparición de la división del trabajo",
         "La promoción por preferencias personales del jefe"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "La burocracia se basa en normas escritas, división racional del trabajo, jerarquía piramidal, despersonalización del cargo y mérito para la promoción.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -509,7 +509,7 @@
         "Estudian la motivación individual del trabajador",
         "Rechazan la división del trabajo como principio organizativo"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Los tres modelos se consideran 'teoría de la máquina': ignoran la dimensión informal y abordan los problemas como sistema cerrado, no abierto.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -524,7 +524,7 @@
         "La escuela de relaciones humanas y el behaviorismo",
         "El enfoque sociotécnico y el contingente"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "explanation": "Ambas parten de un decisor racional y del proceso lógico de toma de decisiones; la organización se concibe como un complejo sistema de decisiones.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -539,7 +539,7 @@
         "En Francia en el siglo XIX, para la minería del carbón",
         "En Japón tras la II Guerra Mundial, para la calidad total"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanation": "La I.O. nació en Gran Bretaña en la II Guerra Mundial y, aplicada después a problemas empresariales, recibió el nombre de Management Science.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -554,7 +554,7 @@
         "La comprobación del modelo",
         "El establecimiento de controles"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Las fases son: formulación del problema, construcción del modelo, obtención de una solución, comprobación, controles sobre la solución y aplicación.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -569,7 +569,7 @@
         "Centro de Estudios Industriales de París",
         "Instituto de Administración de la Universidad de Harvard"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "explanation": "El modelo sociotécnico fue propuesto por sociólogos y psicólogos de Tavistock a partir de investigaciones en minas inglesas y empresas textiles hindúes.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -584,7 +584,7 @@
         "Determina las relaciones informales entre los trabajadores",
         "Sustituye por completo al subsistema social"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "explanation": "El subsistema técnico (tecnología, ambiente físico y operaciones) fija la eficiencia potencial; el social (personas y relaciones) la convierte en eficiencia real.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -599,7 +599,7 @@
         "La estructura debe mantenerse fija para no perder eficiencia",
         "La tecnología no influye en el diseño organizativo"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanation": "La contingencia significa que la eficiencia no se alcanza con un único modelo: diferentes entornos y tecnologías exigen relaciones organizacionales distintas.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -614,7 +614,7 @@
         "La desaparición de la estructura formal con la tecnología",
         "La motivación como única variable relevante"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Las organizaciones se adaptan a su entorno mediante diferenciación suficiente entre unidades, pero precisan mecanismos de integración para evitar conflictos.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -629,7 +629,7 @@
         "Centrarse exclusivamente en la motivación del trabajador",
         "Estudiar solo la influencia del entorno político"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "explanation": "La neoclásica reafirma los postulados clásicos de forma relativa, pone el acento en la práctica, en los resultados y en los objetivos, y es ecléctica.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -644,7 +644,7 @@
         "La teoría de la burocracia",
         "Los experimentos de Hawthorne"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "De la preocupación neoclásica por los objetivos y resultados surge la Administración por Objetivos (APO).",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -674,7 +674,7 @@
         "Centrarse exclusivamente en la estructura formal",
         "Negar la influencia del entorno en la empresa"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "explanation": "La escuela moderna agrupa aportaciones recientes que comparten la perspectiva social y de sistema abierto, entre ellas la constructivista.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -704,7 +704,7 @@
         "El mayor dinamismo del factor humano en las decisiones",
         "La necesidad de compatibilizar objetivos económicos y sociales"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "Los factores que impulsan la evolución son la mayor complejidad e incertidumbre, el aumento de la competencia, el dinamismo del factor humano y la doble dimensión económica y social.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -719,7 +719,7 @@
         "Mayo",
         "Weber"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "explanation": "Koontz denomina 'jungla de teorías' a la situación creada por los múltiples intentos de clasificación de las aportaciones administrativas.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -734,7 +734,7 @@
         "Relaciones humanas, administración científica, enfoques de sistemas y burocracia",
         "Burocracia, enfoques de sistemas, administración científica y relaciones humanas"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "explanation": "Las primeras teorías (Taylor, 1903; Weber, 1909; Fayol, 1916) ofrecían planteamientos estructurales; después llegaron las relaciones humanas (Mayo, 1932) y los enfoques de sistemas.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -749,7 +749,7 @@
         "La organización tradicional basada en la costumbre",
         "La organización informal de los grupos de trabajo"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "A la dominación legal corresponde la burocracia: normas escritas, jerarquía, mérito y despersonalización de los cargos.",
       "source": "teoria",
       "year": "Curso 2025-2026"
