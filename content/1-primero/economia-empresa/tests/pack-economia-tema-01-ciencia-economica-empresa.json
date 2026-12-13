@@ -14,7 +14,7 @@
         "Las magnitudes agregadas de la economía nacional",
         "La maximización del beneficio a corto plazo"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "El objeto material son los hechos y fenómenos que la ciencia se propone estudiar: en Economía de la Empresa, la realidad económico-social de la empresa, que puede coincidir con la de la Economía General.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -29,7 +29,7 @@
         "El conjunto de normas contables y mercantiles que la regulan",
         "Las magnitudes agregadas de la economía nacional"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "El objeto formal es la perspectiva desde la que se estudia el objeto material. En Economía de la Empresa es lo microeconómico, y eso es justo lo que la diferencia de la Economía General, de carácter macroeconómico.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -44,7 +44,7 @@
         "Su renuncia al estudio de los hechos económicos",
         "Su dedicación exclusiva a la política económica del Estado"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Ambas pueden compartir objeto material, pero la Economía de la Empresa lo estudia microeconómicamente (la empresa y sus leyes de equilibrio), frente al enfoque macroeconómico de la Economía General.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -59,7 +59,7 @@
         "La relación entre el resultado y el capital invertido",
         "La relación entre el beneficio y la cifra de ventas"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "La productividad es la eficiencia técnica: se mide en magnitudes físicas (unidades de output por unidad de input). La relación entre valores es la economicidad.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -74,7 +74,7 @@
         "La relación entre el beneficio neto y los recursos propios",
         "La relación entre el crecimiento y la innovación tecnológica"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "La economicidad es la eficiencia económica: se valoran outputs e inputs en unidades monetarias, a diferencia de la productividad, que es técnica.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -104,7 +104,7 @@
         "La economicidad",
         "La innovación"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Los seis principios del equilibrio económico son productividad, economicidad, rentabilidad, equilibrio interno, innovación y crecimiento. La especialización funcional es un criterio organizativo, no un principio del equilibrio.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -134,7 +134,7 @@
         "Una mejora de la relación entre resultado y capital",
         "Una formalización de las relaciones de autoridad"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "La innovación es actividad empresarial: introducir nuevas combinaciones productivas, nuevos productos, procesos o mercados. Conecta directamente con la visión de Schumpeter.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -149,7 +149,7 @@
         "La rentabilidad",
         "La economicidad"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "En la tabla clásica de principios, el crecimiento se asocia a la empresa como unidad económica que se expande de forma sostenida y equilibrada.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -164,7 +164,7 @@
         "Económica, jurídica y contable",
         "Interna, externa y sectorial"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "La empresa es una realidad compleja que se estudia desde una triple consideración: técnico-económica, financiero-económica y psico-sociológico-económica.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -194,7 +194,7 @@
         "Describir los hechos sin pretender explicarlos",
         "Explicar los hechos por su evolución histórica"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "El método deductivo parte de enunciados generales (hipótesis) y los contrasta con la experiencia para confirmarlos o rechazarlos.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -209,7 +209,7 @@
         "Que explica los hechos únicamente por su evolución histórica",
         "Que utiliza exclusivamente modelos matemáticos y técnicas cuantitativas"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "En el método Verstehen el investigador se implica en el objeto estudiado, lo que aporta comprensión pero reduce la objetividad frente a otros métodos más descriptivos.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -224,7 +224,7 @@
         "Reúne las partes buscando una explicación unitaria",
         "Obtiene conclusiones generales a partir de la observación"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "El método normativo no se queda en describir: enjuicia la realidad conforme a normas y prescribe objetivos y los medios para alcanzarlos.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -239,7 +239,7 @@
         "Reunir las partes en una explicación unitaria",
         "Enjuiciar los hechos según normas establecidas"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "El método genético o histórico busca la explicación de los fenómenos en su desarrollo y evolución a lo largo del tiempo.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -254,7 +254,7 @@
         "Describir los hechos sin explicar sus causas",
         "Aplicar modelos matemáticos a la toma de decisiones"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "El método analítico fragmenta la realidad para estudiar cada elemento; el sintético hace el recorrido inverso y reconstruye una explicación de conjunto.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -269,7 +269,7 @@
         "Describir los hechos sin valorarlos ni explicarlos",
         "Enjuiciar los hechos conforme a normas y objetivos"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "El método sintético integra los elementos previamente analizados para ofrecer una explicación global y unitaria del fenómeno.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -284,7 +284,7 @@
         "Agrupación de consumidores que demandan bienes y servicios en un mercado",
         "Institución pública encargada de diseñar la política económica del país"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "La empresa combina factores productivos, los ordena según una estructura organizativa y los dirige bajo cierta relación de propiedad y control para alcanzar objetivos, entre ellos el beneficio.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -299,7 +299,7 @@
         "La reducción al mínimo de los costes laborales",
         "El cumplimiento estricto de la normativa mercantil vigente"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "La creación de valor es la función genérica; de ella derivan la dirección y control del proceso productivo, el descuento o anticipo del producto, la asunción del riesgo y la función social.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -344,7 +344,7 @@
         "Cumplir las obligaciones fiscales establecidas por ley",
         "Minimizar el impacto de la competencia en el mercado"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "La función social incluye el progreso, la creación de empleo y riqueza, la I+D y la oferta de bienes y servicios de calidad a la sociedad.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -389,7 +389,7 @@
         "Los propietarios, administradores y trabajadores",
         "La maquinaria, las instalaciones y las existencias"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Junto a factores pasivos, activos y organización, la empresa cuenta con elementos inmateriales: imagen, know-how, tecnología y cultura, cada vez más decisivos.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -419,7 +419,7 @@
         "Terciario",
         "Cuaternario"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "El cultivo es una actividad extractiva sobre recursos naturales, propia del sector primario; el secundario transforma y el terciario presta servicios.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -449,7 +449,7 @@
         "Individuales, personalistas y capitalistas",
         "Grandes, medianas y pequeñas"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Por ámbito geográfico se distingue entre empresas nacionales (actúan en un país) y multinacionales (operan en varios).",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -464,7 +464,7 @@
         "El capital se divide en acciones negociables en bolsa",
         "Al menos el 51 % del capital pertenece a los trabajadores"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "En la empresa individual el empresario aporta capital, dirige y asume una responsabilidad ilimitada: responde con todo su patrimonio, no solo con lo invertido.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -494,7 +494,7 @@
         "El capital se divide en acciones con responsabilidad limitada",
         "Los trabajadores poseen al menos la mitad del capital"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "La sociedad colectiva es personalista: todos los socios comprometen su patrimonio (responsabilidad ilimitada) y participan en la gestión con los mismos derechos y obligaciones.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -509,7 +509,7 @@
         "Accionistas con acciones negociables y trabajadores con participaciones",
         "Un único socio fundador y los acreedores de la sociedad"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "En la comanditaria hay dos tipos de socios: colectivos (gestión y responsabilidad ilimitada) y comanditarios (solo capital y responsabilidad limitada a lo aportado).",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -524,7 +524,7 @@
         "Los socios responden ilimitadamente con todo su patrimonio personal",
         "Exige un mínimo de diez socios y capital de origen público"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "En la S.L. el capital está dividido en participaciones sociales no negociables libremente y la responsabilidad de los socios se limita a su aportación.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -554,7 +554,7 @@
         "El capital es íntegramente de titularidad pública",
         "La responsabilidad de los socios es siempre ilimitada"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "En las sociedades laborales al menos el 51 % del capital social está en manos de los trabajadores, lo que las configura como sociedades de economía social.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -569,7 +569,7 @@
         "Se reparten solo entre los socios fundadores de la cooperativa",
         "No se reparten nunca: se destinan íntegramente al Estado"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "La cooperativa es una comunidad de personas con adhesión libre e igualdad entre socios; los excedentes se reparten conforme al trabajo o consumo, no al capital.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -584,7 +584,7 @@
         "Una empresa cuyo capital pertenece íntegramente a sus trabajadores",
         "Una empresa sin ánimo de lucro de economía social"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "La empresa pública es la propiedad del Estado u otros poderes públicos, que deciden sobre su actividad y objetivos.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -599,7 +599,7 @@
         "El innovador que protagoniza el desarrollo económico",
         "El que asume el riesgo de la actividad empresarial"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Marshall sitúa al empresario como cuarto factor de producción, encargado de coordinar los demás factores para obtener el producto final.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -614,7 +614,7 @@
         "Adam Smith",
         "Knight"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Schumpeter define al empresario como protagonista del desarrollo económico mediante nuevas combinaciones productivas (innovación).",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -629,7 +629,7 @@
         "Galbraith",
         "Bennis y Schein"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Knight considera que la esencia del empresario es asumir el riesgo de la actividad, a cambio de obtener un beneficio incierto.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -644,7 +644,7 @@
         "A los trabajadores organizados en cooperativa de producción",
         "A los acreedores que financian la actividad de la empresa"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Galbraith describe la tecnoestructura como el grupo de directivos profesionales que toman las decisiones, reflejo de la separación entre propiedad y control.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -659,7 +659,7 @@
         "El innovador que introduce nuevas combinaciones productivas",
         "El directivo profesional separado de la propiedad"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "En la visión clásica de Adam Smith el empresario se identifica con el capitalista, propietario de los medios de producción.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -689,7 +689,7 @@
         "Marshall",
         "Galbraith"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Simon entiende el empresario como el decisor que controla el proceso, con racionalidad limitada; su obra conecta con el enfoque decisional.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -704,7 +704,7 @@
         "Monitor, diseminador y portavoz",
         "Planificador, organizador, director y controlador"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Mintzberg agrupa los roles en interpersonales (representante, líder, enlace), informativos (monitor, diseminador, portavoz) y decisionales (emprendedor, manejador de problemas, asignador de recursos y negociador).",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -734,7 +734,7 @@
         "Emprendedor, negociador y asignador de recursos",
         "Planificador, organizador y director"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "Los roles interpersonales son representante (imagen de la organización), líder (motiva y orienta) y enlace (conecta con otras unidades).",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -749,7 +749,7 @@
         "Interpersonales, informativas y decisionales",
         "Estratégica, táctica y operativa"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Katz distingue habilidad técnica (primera línea), humana (nivel medio) y conceptual (alta dirección). Las otras opciones son funciones o roles.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -764,7 +764,7 @@
         "La habilidad comercial, para negociar con los clientes",
         "La habilidad contable, para elaborar los estados financieros"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "En la alta dirección predomina la habilidad conceptual; la técnica es clave en la primera línea y la humana resulta importante en todos los niveles.",
       "source": "teoria",
       "year": "Curso 2025-2026"
@@ -779,7 +779,7 @@
         "Solitario, estable y orientado al largo plazo sin interrupciones",
         "Exclusivamente técnico y alejado del contacto con las personas"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "Mintzberg describe el trabajo del directivo como intenso, breve, variado y fragmentado, con clara preferencia por la comunicación verbal.",
       "source": "teoria",
       "year": "Curso 2025-2026"
