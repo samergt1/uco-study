@@ -218,6 +218,7 @@ export function loadStudyRepository(): StudyRepository {
   const notes: NoteDocument[] = [];
   const attachments: AttachmentFile[] = [];
   const questions: TestQuestion[] = [];
+  const seenQuestionIds = new Set<string>();
   const exercises: ExerciseItem[] = [];
 
   for (const course of curriculum.courses) {
@@ -314,10 +315,14 @@ export function loadStudyRepository(): StudyRepository {
               item.feedback
             );
             const rawYear = firstNonEmptyString(item.year, item.anio, item.curso);
+            const questionId =
+              firstNonEmptyString(item.id) ??
+              `${course.id}-${subject.id}-${packFile}-${idx}`;
+            if (seenQuestionIds.has(questionId)) return;
+            seenQuestionIds.add(questionId);
+
             questions.push({
-              id:
-                firstNonEmptyString(item.id) ??
-                `${course.id}-${subject.id}-${packFile}-${idx}`,
+              id: questionId,
               courseId: firstNonEmptyString(item.courseId) ?? course.id,
               subjectId: firstNonEmptyString(item.subjectId) ?? subject.id,
               tema:

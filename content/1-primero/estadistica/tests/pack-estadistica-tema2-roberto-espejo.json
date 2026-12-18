@@ -1,0 +1,919 @@
+{
+  "tema": "Estadística · Tema 2 (Roberto Espejo)",
+  "type": "test",
+  "source": "teoria",
+  "author": "Roberto Espejo",
+  "questions": [
+    {
+      "id": "est-re-01",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "La esperanza Matemática es:",
+      "options": [
+        "El valor esperado de una variable aleatoria.",
+        "Ninguna de las demás respuestas es correcta.",
+        "Es una media aritmética.",
+        "Es la media de los posibles valores de una variable aleatoria."
+      ],
+      "correctIndex": 0,
+      "explanation": "La esperanza matemática E[X] representa el valor esperado (media ponderada por probabilidades) de una variable aleatoria.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo",
+      "aviso": "⚠️ Este pack contiene solo preguntas del Tema 2 (Variable Aleatoria). El pack maestro completo incluye Temas 1-5."
+    },
+    {
+      "id": "est-re-02",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "La varianza Matemática:",
+      "options": [
+        "Es una esperanza.",
+        "Ninguna de las demás respuestas es correcta.",
+        "Es una medida de dispersión.",
+        "El valor esperado de una variable aleatoria."
+      ],
+      "correctIndex": 0,
+      "explanation": "La varianza se define formalmente como una esperanza: V[X] = E[(X - E[X])^2], y además actúa como medida de dispersión.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-03",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "Dada la variable aleatoria discreta X, entonces:",
+      "options": [
+        "F(x) = P(X <= x).",
+        "Ninguna de las demás respuestas es correcta.",
+        "f(x) = P(X < x).",
+        "F(x) = P(X < x)."
+      ],
+      "correctIndex": 0,
+      "explanation": "Por definición, la función de distribución acumulada es F(x) = P(X <= x).",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-04",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "Dada la variable aleatoria continua X, entonces:",
+      "options": [
+        "f(x) = derivada F(x) / derivada(x).",
+        "Ninguna de las respuestas es correcta.",
+        "F(X) = P(X <= X).",
+        "F(x) = P(X = x)."
+      ],
+      "correctIndex": 0,
+      "explanation": "En variables aleatorias continuas, la función de densidad f(x) es la derivada de la función de distribución F(x).",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-05",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "Dada la variable aleatoria X y la v.a Y = X + b entonces:",
+      "options": [
+        "E[Y] = E[X] + b.",
+        "E[Y] = E[X].",
+        "V[Y] = V[X] + b.",
+        "Ninguna de las demás respuestas es correcta."
+      ],
+      "correctIndex": 0,
+      "explanation": "Por linealidad de la esperanza, E[X + b] = E[X] + b (mientras que V[X + b] = V[X]).",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-06",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "Siendo x1 y x2 dos valores cualesquiera de una v.a X, tales que x1 < x2 entonces:",
+      "options": [
+        "F(x1) <= F(x2).",
+        "Ninguna de las demás respuestas es correcta.",
+        "f(x1) <= f(x2).",
+        "F(x1) < F(x2)."
+      ],
+      "correctIndex": 0,
+      "explanation": "La función de distribución es monótona no decreciente: si x1 < x2, entonces F(x1) <= F(x2).",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-07",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "Para una variable aleatoria X y un intervalo I, se tiene que X^-1(I) es:",
+      "options": [
+        "Un subconjunto del espacio muestral.",
+        "Ninguna de las demás respuestas es correcta.",
+        "Un suceso aleatorio.",
+        "Un espacio muestral."
+      ],
+      "correctIndex": 0,
+      "explanation": "La antiimagen de un intervalo real por una variable aleatoria es un suceso aleatorio (elemento del álgebra de sucesos).",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-08",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "Una variable aleatoria:",
+      "options": [
+        "Es una función del espacio muestral en R que verifica ciertas propiedades.",
+        "Es una función del espacio muestral en R que verifica ciertas características.",
+        "Ninguna de las demás respuestas es correcta.",
+        "Es una función del espacio muestral R asociada a un suceso."
+      ],
+      "correctIndex": 0,
+      "explanation": "Una variable aleatoria es una aplicación medible del espacio muestral en el conjunto de los números reales R.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-09",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "Las variables aleatorias continuas están definidas por:",
+      "options": [
+        "La función de densidad.",
+        "Ninguna de las demás es correcta.",
+        "La función de cuantía.",
+        "La función de probabilidad."
+      ],
+      "correctIndex": 0,
+      "explanation": "Las variables continuas se caracterizan por su función de densidad f(x).",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-10",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "Dos variables aleatorias están idénticamente distribuidas si:",
+      "options": [
+        "Sus funciones de distribución son iguales en todos sus puntos.",
+        "Sus funciones de densidad son iguales en todos sus puntos.",
+        "Sus funciones de distribución son iguales siendo independientes estas entre sí.",
+        "Ninguna de las demás respuestas es correcta."
+      ],
+      "correctIndex": 0,
+      "explanation": "Dos variables son idénticamente distribuidas cuando tienen la misma función de distribución F(x) para todo x real.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-11",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "La función de distribución de una variable aleatoria:",
+      "options": [
+        "Está comprendida entre 0 y 1.",
+        "Está comprendida entre 1 y 0.",
+        "Está determinada por puntos concretos.",
+        "Ninguna de las demás respuestas es correcta."
+      ],
+      "correctIndex": 0,
+      "explanation": "Al ser una probabilidad acumulada, siempre cumple 0 <= F(x) <= 1.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-12",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "¿Cuál de las siguientes distribuciones es reproductiva?",
+      "options": [
+        "Poisson, P(λ).",
+        "Binomial.",
+        "Binaria.",
+        "Geométrica."
+      ],
+      "correctIndex": 0,
+      "explanation": "La suma de variables independientes de Poisson sigue también una distribución de Poisson (con parámetro igual a la suma de sus parámetros).",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-13",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "En un control de calidad se determina el número de artículos defectuosos en una inspección de 100 artículos. Se define la variable aleatoria X = \"Número de artículos defectuosos\". X se puede modelar siguiendo una distribución:",
+      "options": [
+        "Binomial.",
+        "Binaria.",
+        "Binomial negativa.",
+        "Ninguna de las demás respuestas es correcta."
+      ],
+      "correctIndex": 0,
+      "explanation": "El número de éxitos (defectuosos) en n = 100 pruebas independientes de Bernoulli sigue una distribución Binomial.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-14",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "Sea un control de calidad en el que se determina si un artículo es defectuoso o no. Se define la variable aleatoria X = \"Artículo defectuoso\". X se puede modelar siguiendo una distribución:",
+      "options": [
+        "Binaria.",
+        "Ninguna de las demás respuestas es correcta.",
+        "Geométrica.",
+        "Binomial."
+      ],
+      "correctIndex": 0,
+      "explanation": "Una sola prueba con dos posibles resultados (defectuoso o no) sigue una distribución de Bernoulli o Binaria.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-15",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "En un control de calidad se toma la variable X = \"Número de artículos necesarios hasta conseguir el primer defectuoso\". X se puede modelar siguiendo una distribución:",
+      "options": [
+        "Geométrica.",
+        "Hipergeométrica.",
+        "Binomial.",
+        "Binaria."
+      ],
+      "correctIndex": 0,
+      "explanation": "El número de ensayos independientes necesarios hasta obtener el primer éxito sigue una distribución Geométrica.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-16",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "Dada una v.a X con distribución h(1, a, b) se verifica:",
+      "options": [
+        "X es B(p) con p = a/(a+b).",
+        "X es B(p) con p = b/(a+b).",
+        "X es B(p) con p = a/(a^2+b).",
+        "Ninguna de las demás respuestas es correcta."
+      ],
+      "correctIndex": 0,
+      "explanation": "Una hipergeométrica con una sola extracción (n=1) equivale a una distribución Binaria B(p) con p = a/(a+b).",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-17",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "¿Cuál de las siguientes distribuciones no es reproductiva?",
+      "options": [
+        "Binaria, B(p).",
+        "Ninguna de las demás respuestas es correcta.",
+        "Binomial.",
+        "Binomial negativa."
+      ],
+      "correctIndex": 0,
+      "explanation": "La suma de variables Binarias independientes no es una Binaria, sino una Binomial.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-18",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "En un control de calidad de un componente electrónico, se deja funcionar el mismo durante dos horas. El componente es defectuoso si falla más de N veces, no lo es si falla menos de N veces. Sea X = \"El componente es defectuoso\", X se puede modelar siguiendo una distribución:",
+      "options": [
+        "Binaria.",
+        "Binomial.",
+        "Poisson.",
+        "Ninguna de las demás respuestas es correcta."
+      ],
+      "correctIndex": 0,
+      "explanation": "La variable solo indica si el componente es defectuoso o no (dos posibles valores: 0 o 1), por lo que es Binaria.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-19",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "Se están anotando los datos de las averías de una máquina en una fábrica. Sea X = \"Número de averías en un mes\". X se puede modelar siguiendo una distribución:",
+      "options": [
+        "Poisson.",
+        "Binomial.",
+        "Binaria.",
+        "Ninguna de las demás respuestas es correcta."
+      ],
+      "correctIndex": 0,
+      "explanation": "El número de sucesos raros o averías en un intervalo de tiempo fijo sigue una distribución de Poisson.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-18",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "El número de accidentes al mes en un punto negro de la carretera se puede modelar siguiendo una distribución:",
+      "options": [
+        "Poisson.",
+        "Binaria.",
+        "Binomial.",
+        "Ninguna de las anteriores es correcta."
+      ],
+      "correctIndex": 0,
+      "explanation": "La llegada de personas en un intervalo temporal fijo se modela mediante una distribución de Poisson.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-20",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "El número de bytes usados en un ordenador con una memoria de N bytes se puede modelar siguiendo una distribución:",
+      "options": [
+        "Binomial.",
+        "Binaria.",
+        "Poisson.",
+        "Ninguna de las anteriores es correcta."
+      ],
+      "correctIndex": 0,
+      "explanation": "Cada byte puede estar usado o no (2 estados) de un total de N bytes, por lo que el conteo total se modela con una Binomial.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-21",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "El número de bytes no usados en un ordenador con una memoria de N bytes se puede modelar siguiendo una distribución:",
+      "options": [
+        "Binomial negativa.",
+        "Ninguna de las anteriores es correcta.",
+        "Binaria.",
+        "Geométrica."
+      ],
+      "correctIndex": 0,
+      "explanation": "Al igual que el número de bytes usados, sigue una distribución Binomial (no binomial negativa, binaria ni geométrica).",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-22",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "En un control de calidad se toma un lote de 1000 artículos que están enumerados. Sea la variable aleatoria X = \"El artículo i es seleccionado\". X se puede modelar siguiendo una distribución:",
+      "options": [
+        "Uniforme.",
+        "Uniforme continua.",
+        "Binaria.",
+        "Binaria negativa."
+      ],
+      "correctIndex": 0,
+      "explanation": "Al seleccionar al azar entre 1000 artículos numerados con igual probabilidad, X sigue una distribución Uniforme discreta.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-23",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "El número de personas que llegan a urgencias una noche se puede modelar siguiendo una distribución:",
+      "options": [
+        "Poisson.",
+        "Binaria.",
+        "Binomial negativa.",
+        "Geométrica."
+      ],
+      "correctIndex": 0,
+      "explanation": "La llegada de personas en un intervalo temporal fijo se modela mediante una distribución de Poisson.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-24",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "El número de accidentes al mes en un punto negro de la carretera se puede modelar siguiendo una distribución:",
+      "options": [
+        "Poisson.",
+        "Binaria.",
+        "Binomial.",
+        "Ninguna de las anteriores es correcta."
+      ],
+      "correctIndex": 0,
+      "explanation": "Los conteos de sucesos aleatorios en un periodo de tiempo determinado (como accidentes al mes) siguen una distribución de Poisson.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-25",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "Sean Xi ∈ B(p), i = 1...8 independientes. La v.a X = Σ(i=1 hasta 8) Xi tiene por distribución:",
+      "options": [
+        "b(8, p).",
+        "bn(8, p).",
+        "b(p).",
+        "Ninguna de las demás es correcta."
+      ],
+      "correctIndex": 0,
+      "explanation": "La suma de 8 variables Binarias (Bernoulli) independientes e idénticamente distribuidas con parámetro p sigue una Binomial b(8, p).",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-26",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "En un avión hay N plazas. Sea X = \"Número de mujeres en pasaje\". X se puede modelar siguiendo una distribución:",
+      "options": [
+        "Binomial.",
+        "Binomial negativa.",
+        "Ninguna de las demás respuestas es correcta.",
+        "Geométrica."
+      ],
+      "correctIndex": 0,
+      "explanation": "Para N pasajeros independientes con dos posibles categorías (mujer/hombre), el número total sigue una distribución Binomial.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-27",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "En un control de calidad se considera la variable X = \"Número de artículos necesarios hasta conseguir el segundo defectuoso\". X se puede modelar siguiendo una distribución:",
+      "options": [
+        "Binomial negativa.",
+        "Binomial.",
+        "Poisson.",
+        "Hipergeométrica."
+      ],
+      "correctIndex": 0,
+      "explanation": "El número de ensayos hasta conseguir el r-ésimo éxito (aquí r = 2) sigue una distribución Binomial negativa.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-28",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "En un control de calidad, un lote es defectuoso cuando al ir sacando uno a uno los artículos, salen 3 defectuosos. El proceso se para cuando ha salido el tercer defectuoso. Sea X = \"Número de artículos necesarios hasta parar el proceso\". X se puede modelar siguiendo una distribución:",
+      "options": [
+        "Binomial negativa.",
+        "Binomial.",
+        "Poisson.",
+        "Hipergeométrica."
+      ],
+      "correctIndex": 0,
+      "explanation": "Se cuenta el número de extracciones hasta obtener el tercer éxito (defectuoso), lo que define a la distribución Binomial negativa.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-29",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "En una cafetería hay N tipos de bocadillos. La variable aleatoria X = \"Seleccionar al azar el bocadillo i\" se puede modelar siguiendo una distribución:",
+      "options": [
+        "Uniforme.",
+        "Binomial.",
+        "Uniforme continua.",
+        "Ninguna de las demás respuesta es correcta."
+      ],
+      "correctIndex": 0,
+      "explanation": "Elegir al azar uno de los N tipos de bocadillos con igual probabilidad corresponde a una distribución Uniforme discreta.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-30",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "En un control de calidad de un componente electrónico, se deja funcionar el mismo durante dos horas. El componente es defectuoso si falla más de N veces, y no lo es si falla menos de N veces. Sea X = \"Número de fallos en dos horas del componente\". X se puede modelar siguiendo una distribución:",
+      "options": [
+        "Poisson.",
+        "Binomial negativa.",
+        "Binomial.",
+        "Ninguna de las demás respuestas es correcta."
+      ],
+      "correctIndex": 0,
+      "explanation": "El número de fallos en un intervalo de tiempo fijo (dos horas) se modela con una distribución de Poisson.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-31",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "Si X1 ∈ χ^2(n1), X2 ∈ χ^2(n2), ..., Xk ∈ χ^2(nk), e independientes entre sí, ¿qué distribución sigue la variable X = Σ Xi?",
+      "options": [
+        "χ^2(n1, n2, ..., nk).",
+        "Ninguna de las demás respuestas es correcta.",
+        "B(n2, n3, ..., nk, p).",
+        "χ^2(n1 + n2 + ... + nk)."
+      ],
+      "correctIndex": 0,
+      "explanation": "La distribución Chi-cuadrado es reproductiva: la suma de variables independientes sigue una χ^2 con grados de libertad iguales a la suma n1 + n2 + ... + nk.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-32",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "Entre las condiciones que han de cumplir las variables aleatorias para poder aplicar el teorema central del límite:",
+      "options": [
+        "Pueden ser independientes e idénticamente distribuidas.",
+        "Deben ser independientes e idénticamente distribuidas.",
+        "Ninguna de las demás respuesta es correcta.",
+        "Sus funciones de densidad deben ser iguales."
+      ],
+      "correctIndex": 0,
+      "explanation": "En la formulación clásica (Lindeberg-Lévy) del Teorema Central del Límite, las variables deben ser independientes e idénticamente distribuidas.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-33",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "La media de la suma de dos variables aleatorias normales es igual a:",
+      "options": [
+        "La suma de las medias de cada una de ellas.",
+        "La diferencia de las medias de cada una de ellas.",
+        "La suma de las medias aritméticas.",
+        "Ninguna de las demás respuestas es correcta."
+      ],
+      "correctIndex": 0,
+      "explanation": "Por linealidad de la esperanza, E[X + Y] = E[X] + E[Y].",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-34",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "La media de la diferencia de dos variables aleatorias normales es igual a:",
+      "options": [
+        "La diferencia de las medias de cada una de ellas.",
+        "La suma de las medias de cada una de ellas.",
+        "La diferencia de la suma de las medias de cada una de ellas.",
+        "Ninguna de las demás respuestas es correcta."
+      ],
+      "correctIndex": 0,
+      "explanation": "Por linealidad de la esperanza, E[X - Y] = E[X] - E[Y].",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-35",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "La varianza de la diferencia de dos variables aleatorias normales independientes es igual a:",
+      "options": [
+        "La suma de las varianzas de cada una de ellas.",
+        "La diferencia de las varianzas de cada una de ellas.",
+        "La suma de las medias de cada una de ellas.",
+        "Ninguna de las demás respuestas es correcta."
+      ],
+      "correctIndex": 0,
+      "explanation": "Si X e Y son independientes, V[X - Y] = V[X] + (-1)^2 V[Y] = V[X] + V[Y].",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-36",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "Si X e Y no son independientes:",
+      "options": [
+        "La suma de las esperanzas es la esperanza de la suma.",
+        "La suma de las varianzas es la esperanza de la suma.",
+        "Ninguna de las demás respuestas es correcta.",
+        "La diferencia de la suma es la esperanza de la resta."
+      ],
+      "correctIndex": 0,
+      "explanation": "La linealidad de la esperanza E[X + Y] = E[X] + E[Y] se cumple siempre, sean o no independientes.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-37",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "La función de Distribución de la N(0,1) es:",
+      "options": [
+        "Creciente.",
+        "No decreciente.",
+        "No decreciente y monótona.",
+        "Escalonada."
+      ],
+      "correctIndex": 0,
+      "explanation": "Como su función de densidad es estrictamente positiva en todo R, la función de distribución de la N(0,1) es estrictamente creciente.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-38",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "Dada una variable aleatoria normal, se tiene que su función de densidad es:",
+      "options": [
+        "Simétrica respecto a su esperanza y su varianza.",
+        "Asimétrica respecto a su varianza.",
+        "Asimétrica respecto a su esperanza.",
+        "Asimétrica respecto a su esperanza y varianza."
+      ],
+      "correctIndex": 0,
+      "explanation": "La función de densidad normal es simétrica respecto a su esperanza (media), no respecto a su varianza.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-38",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "Sea Z1 ∈ N(0,1), independiente de Z2 ∈ N(0,1) y sea X = Z1/Z2, entonces:",
+      "options": [
+        "X ∈ t(1).",
+        "X ∈ t(0).",
+        "Ninguna de las demás respuestas es correcta.",
+        "No hay resultado pues son independientes."
+      ],
+      "correctIndex": 0,
+      "explanation": "El cociente de dos normales estándar independientes sigue una distribución de Cauchy, que equivale a una t de Student con 1 grado de libertad t(1).",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-39",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "La distribución de F de Snedecor es:",
+      "options": [
+        "El cociente entre dos variables aleatorias chi-cuadrado independientes.",
+        "El cociente entre dos variables aleatorias chi-cuadrado dependientes.",
+        "El cociente entre dos variables aleatorias t student independientes.",
+        "Ninguna de las demás respuestas es correcta."
+      ],
+      "correctIndex": 0,
+      "explanation": "La distribución F de Snedecor se define como el cociente de dos variables Chi-cuadrado independientes divididas cada una por sus grados de libertad.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-40",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "La función de densidad N(0,1) es:",
+      "options": [
+        "Simétrica.",
+        "Escalonada.",
+        "Asimétrica.",
+        "Ninguna de las respuestas es correcta."
+      ],
+      "correctIndex": 0,
+      "explanation": "La campana de Gauss de la distribución N(0,1) es simétrica respecto a 0.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-41",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "La distribución T de Student es:",
+      "options": [
+        "El cociente entre una variable aleatoria normal de media cero y varianza uno y la raíz de una variable Chi-cuadrado independientes.",
+        "El cociente entre una variable aleatoria normal de media uno y varianza cero y la raíz de una variable Chi-cuadrado independientes.",
+        "El cociente entre una variable aleatoria normal de media cero y varianza uno y la suma de una variable Chi-cuadrado independientes.",
+        "El cociente entre una variable aleatoria normal de media cero y varianza uno y la resta de una variable Chi-cuadrado independientes."
+      ],
+      "correctIndex": 0,
+      "explanation": "La distribución t de Student se define como el cociente entre una normal estándar N(0,1) y la raíz cuadrada de una chi-cuadrado independiente dividida por sus grados de libertad.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-42",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "Una variable tipificada es tal que:",
+      "options": [
+        "Su media es 0 y su desviación típica 1.",
+        "Su media es 1 y su desviación típica 0.",
+        "Su media es 0 y su varianza 1.",
+        "Su media es 1 y su varianza 0."
+      ],
+      "correctIndex": 0,
+      "explanation": "Una variable tipificada Z = (X - μ)/σ tiene siempre media 0 y desviación típica 1 (y por tanto también varianza 1).",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-43",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "Un proceso de tipificación de una variable estadística, consiste en:",
+      "options": [
+        "Un cambio de origen y escala.",
+        "Un cambio de origen.",
+        "Un cambio de escala.",
+        "Ninguna de las demás respuestas es correcta."
+      ],
+      "correctIndex": 0,
+      "explanation": "Tipificar (Z = (X - μ)/σ) combina un cambio de origen (restar la media) y un cambio de escala (dividir por la desviación típica).",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-44",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "Tipificar unos datos, consiste en:",
+      "options": [
+        "Centrar los datos y dividirlos por su desviación típica.",
+        "Centrar los datos y dividirlos por su varianza.",
+        "Desviar los datos y centralizarlos.",
+        "Ninguna de las demás respuestas es correcta."
+      ],
+      "correctIndex": 0,
+      "explanation": "Se resta la media para centrar los datos y se divide por la desviación típica.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-45",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "Sean Xi ∈ B(p=0,5) independientes, la v.a X = Σ(de i=1 hasta 60) Xi, tiene por distribución:",
+      "options": [
+        "N(μ=30; σ^2=15).",
+        "N(μ=30; σ^2=60).",
+        "N(μ=15; σ^2=60).",
+        "N(μ=30; σ^2=30)."
+      ],
+      "correctIndex": 0,
+      "explanation": "Por el TCL, X ~ Binomial(60, 0.5) se aproxima a Normal con μ = n·p = 60·0.5 = 30 y σ^2 = n·p·(1-p) = 60·0.5·0.5 = 15.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-51",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "El cuartil F(0.095) sigue una F de Snedecor con 5 grados de libertad en el numerador y 7 en el denominador:",
+      "correctIndex": 0,
+      "explanation": "Por la propiedad recíproca de la F de Snedecor (en el test suele corresponder a F(0.05; 5, 7) = 1 / F(0.95; 7, 5)).",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-51",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "Si X ∈ N(μ=0, σ^2=2), la variable aleatoria Y = 2X + 1 tiene por distribución:",
+      "options": [
+        "N(μ=1, σ^2=8).",
+        "N(μ=1, σ^2=16).",
+        "N(μ=1, σ^2=4).",
+        "Ninguna de las opciones es correcta."
+      ],
+      "correctIndex": 0,
+      "explanation": "E[Y] = 2·0 + 1 = 1 y V[Y] = 2^2 · 2 = 8.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-52",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "Si X ∈ N(μ=0, σ=2), la variable aleatoria Y = 4X + 2 tiene por distribución:",
+      "correctIndex": 0,
+      "explanation": "Como σ = 2, entonces σ^2 = 4. E[Y] = 4·0 + 2 = 2 y V[Y] = 4^2 · 4 = 16 · 4 = 64.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-53",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "Si X ∈ N(μ=0, σ=2), la variable aleatoria Y = 3X + 1 tiene por distribución:",
+      "correctIndex": 0,
+      "explanation": "Como σ = 2, σ^2 = 4. E[Y] = 3·0 + 1 = 1 y V[Y] = 3^2 · 4 = 9 · 4 = 36.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-54",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "Las variables aleatorias discretas toman siempre:",
+      "options": [
+        "Un conjunto numerable de valores.",
+        "Un conjunto infinito numerable de valores.",
+        "Un intervalo entre valores.",
+        "Ninguna de las demás respuestas es correcta."
+      ],
+      "correctIndex": 0,
+      "explanation": "Una variable aleatoria discreta toma un conjunto finito o infinito numerable de valores.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-54",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "Las variables aleatorias discretas están definidas por:",
+      "options": [
+        "La función de probabilidad o de cuantía.",
+        "La función de distribución.",
+        "La función de distribución y densidad.",
+        "Ninguna de las demás respuestas es correcta."
+      ],
+      "correctIndex": 0,
+      "explanation": "Las variables discretas se caracterizan por su función de probabilidad o de cuantía p(x) = P(X = x).",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-55",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "Dada la variable aleatoria X y la v.a Y = aX + b, donde a = 2,4 y b = 4,9 y además se sabe que E[X] = 8,2. En este caso, la E[Y] es:",
+      "correctIndex": 0,
+      "explanation": "E[Y] = 2,4 · 8,2 + 4,9 = 19,68 + 4,9 = 24,58.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-56",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "Dada la variable aleatoria X y la v.a Y = aX - b, donde a = 3,4 y b = 5,7 y además se sabe que E[X] = 8,1. En este caso, la E[Y] es:",
+      "correctIndex": 0,
+      "explanation": "E[Y] = 3,4 · 8,1 - 5,7 = 27,54 - 5,7 = 21,84.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-57",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "Dada la variable aleatoria X y la v.a Y = aX + b, donde a = 2,3 y b = 4,4 y además se sabe que V[X] = 7,2. En este caso, la V[Y] es:",
+      "correctIndex": 0,
+      "explanation": "V[Y] = a^2 · V[X] = (2,3)^2 · 7,2 = 5,29 · 7,2 = 38,088.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-57",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "Sean las variables aleatorias X e Y = aX con a = 3,0. Además, se sabe que V[X] = 8,0. En este caso, y si b = 4,3, la V[bY] es:",
+      "correctIndex": 0,
+      "explanation": "V[bY] = V[b·a·X] = (4,3 · 3,0)^2 · 8,0 = (12,9)^2 · 8,0 = 166,41 · 8,0 = 1331,28.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-58",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "Para medir la variabilidad de una variable aleatoria, es aconsejable usar como medida:",
+      "correctIndex": 0,
+      "explanation": "La desviación típica es preferible a la varianza para interpretar la variabilidad porque está expresada en las mismas unidades que la variable.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-58",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "Para comparar la variabilidad de los valores entre dos variables aleatorias, es aconsejable usar como medida:",
+      "correctIndex": 0,
+      "explanation": "El coeficiente de variación (CV = σ / |μ|) es adimensional, por lo que permite comparar la dispersión de variables con distinta escala o unidades.",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-58",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "El teorema central del límite de Lindeberg - Lévy:",
+      "correctIndex": 0,
+      "explanation": "El Teorema Central del Límite es válido para sumas de variables aleatorias i.i.d. tanto discretas como continuas (con varianza finita).",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    },
+    {
+      "id": "est-re-58",
+      "tema": "Tema 2: Variable Aleatoria (Roberto Espejo)",
+      "question": "La homogeneidad de una variable aleatoria decrece cuando:",
+      "correctIndex": 0,
+      "explanation": "La homogeneidad decrece cuando aumenta el coeficiente de variación (o aumenta la varianza / disminuye la media).",
+      "source": "teoria",
+      "year": "2026-2027",
+      "author": "Roberto Espejo"
+    }
+  ]
+}

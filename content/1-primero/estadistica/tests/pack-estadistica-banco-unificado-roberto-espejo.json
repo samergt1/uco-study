@@ -1,11 +1,11 @@
 {
-  "tema": "Estadística · Banco Completo (Temas 2 al 5)",
+  "tema": "Estadística · Banco Roberto Espejo (Organizado en Temas 1, 3 y 4)",
   "type": "test",
   "source": "teoria",
   "questions": [
     {
       "id": "est-t2-01",
-      "tema": "Tema 2: Variable Aleatoria",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
       "question": "La esperanza Matemática es:",
       "options": [
         "El valor esperado de una variable aleatoria.",
@@ -14,13 +14,14 @@
         "Es la media de los posibles valores de una variable aleatoria."
       ],
       "correctIndex": 0,
-      "explanation": "La esperanza matemática E[X] representa el valor esperado (o media ponderada por probabilidades) de una variable aleatoria.",
+      "explanation": "La esperanza matemática $E[X]$ representa el valor esperado (o media ponderada por probabilidades) de una variable aleatoria.",
+      "difficulty": "facil",
       "source": "teoria",
       "year": "2026-2027"
     },
     {
       "id": "est-t2-02",
-      "tema": "Tema 2: Variable Aleatoria",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
       "question": "La varianza Matemática:",
       "options": [
         "Es una esperanza.",
@@ -29,103 +30,110 @@
         "El valor esperado de una variable aleatoria."
       ],
       "correctIndex": 0,
-      "explanation": "La varianza se define formalmente como una esperanza: V[X] = E[(X - E[X])^2], y además actúa como medida de dispersión.",
+      "explanation": "La varianza se define formalmente como una esperanza: $V[X] = E[(X - E[X])^2]$, y además actúa como medida de dispersión.",
+      "difficulty": "facil",
       "source": "teoria",
       "year": "2026-2027"
     },
     {
       "id": "est-t2-03",
-      "tema": "Tema 2: Variable Aleatoria",
-      "question": "Dada la variable aleatoria discreta X, entonces:",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "Dada la variable aleatoria discreta $X$, entonces:",
       "options": [
-        "F(x) = P(X <= x).",
+        "$F(x) = P(X \\le x)$.",
         "Ninguna de las demás respuestas es correcta.",
-        "f(x) = P(X < x).",
-        "F(x) = P(X < x)."
+        "$f(x) = P(X < x)$.",
+        "$F(x) = P(X < x)$."
       ],
       "correctIndex": 0,
-      "explanation": "Por definición, la función de distribución acumulada es F(x) = P(X <= x).",
+      "explanation": "Por definición, la función de distribución acumulada es $F(x) = P(X \\le x)$.",
+      "difficulty": "facil",
       "source": "teoria",
       "year": "2026-2027"
     },
     {
       "id": "est-t2-04",
-      "tema": "Tema 2: Variable Aleatoria",
-      "question": "Dada la variable aleatoria continua X, entonces:",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "Dada la variable aleatoria continua $X$, entonces:",
       "options": [
-        "f(x) = derivada F(x) / derivada(x).",
+        "$f(x) = \\frac{dF(x)}{dx}$.",
         "Ninguna de las respuestas es correcta.",
-        "F(X) = P(X <= X).",
-        "F(x) = P(X = x)."
+        "$F(X) = P(X \\le X)$.",
+        "$F(x) = P(X = x)$."
       ],
       "correctIndex": 0,
-      "explanation": "En variables aleatorias continuas, la función de densidad f(x) es la derivada de la función de distribución F(x).",
+      "explanation": "En variables aleatorias continuas, la función de densidad $f(x)$ es la derivada de la función de distribución $F(x)$.",
+      "difficulty": "facil",
       "source": "teoria",
       "year": "2026-2027"
     },
     {
       "id": "est-t2-05",
-      "tema": "Tema 2: Variable Aleatoria",
-      "question": "Dada la variable aleatoria X y la v.a Y = X + b entonces:",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "Dada la variable aleatoria $X$ y la v.a. $Y = X + b$ entonces:",
       "options": [
-        "E[Y] = E[X] + b.",
-        "E[Y] = E[X].",
-        "V[Y] = V[X] + b.",
+        "$E[Y] = E[X] + b$.",
+        "$E[Y] = E[X]$.",
+        "$V[Y] = V[X] + b$.",
         "Ninguna de las demás respuestas es correcta."
       ],
       "correctIndex": 0,
-      "explanation": "Por linealidad de la esperanza, E[X + b] = E[X] + b (mientras que V[X + b] = V[X]).",
+      "explanation": "Por linealidad de la esperanza, $E[X + b] = E[X] + b$ (mientras que $V[X + b] = V[X]$).",
+      "difficulty": "facil",
       "source": "teoria",
       "year": "2026-2027"
     },
     {
       "id": "est-t2-06",
-      "tema": "Tema 2: Variable Aleatoria",
-      "question": "Siendo x1 y x2 dos valores cualesquiera de una v.a X, tales que x1 < x2 entonces:",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "Siendo $x_1$ y $x_2$ dos valores cualesquiera de una v.a. $X$, tales que $x_1 < x_2$ entonces:",
       "options": [
-        "F(x1) <= F(x2).",
+        "$F(x_1) \\le F(x_2)$.",
         "Ninguna de las demás respuestas es correcta.",
-        "f(x1) <= f(x2).",
-        "F(x1) < F(x2)."
+        "$f(x_1) \\le f(x_2)$.",
+        "$F(x_1) < F(x_2)$."
       ],
       "correctIndex": 0,
-      "explanation": "La función de distribución es monótona no decreciente: si x1 < x2, entonces F(x1) <= F(x2).",
+      "explanation": "La función de distribución es monótona no decreciente: si $x_1 < x_2$, entonces $F(x_1) \\le F(x_2)$.",
+      "difficulty": "facil",
       "source": "teoria",
       "year": "2026-2027"
     },
     {
       "id": "est-t2-07",
-      "tema": "Tema 2: Variable Aleatoria",
-      "question": "Para una variable aleatoria X y un intervalo I, se tiene que X^-1(I) es:",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "Para una variable aleatoria $X$ y un intervalo $I$, se tiene que $X^{-1}(I)$ es:",
       "options": [
         "Un subconjunto del espacio muestral.",
         "Ninguna de las demás respuestas es correcta.",
         "Un suceso aleatorio.",
         "Un espacio muestral."
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "La antiimagen de un intervalo real por una variable aleatoria es un suceso aleatorio (elemento del álgebra de sucesos).",
+      "difficulty": "media",
       "source": "teoria",
       "year": "2026-2027"
     },
     {
       "id": "est-t2-08",
-      "tema": "Tema 2: Variable Aleatoria",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
       "question": "Una variable aleatoria:",
       "options": [
-        "Es una función del espacio muestral en R que verifica ciertas propiedades.",
-        "Es una función del espacio muestral en R que verifica ciertas características.",
+        "Es una función del espacio muestral en $\\mathbb{R}$ que verifica ciertas propiedades.",
+        "Es una función del espacio muestral en $\\mathbb{R}$ que verifica ciertas características.",
         "Ninguna de las demás respuestas es correcta.",
-        "Es una función del espacio muestral R asociada a un suceso."
+        "Es una función del espacio muestral $\\mathbb{R}$ asociada a un suceso."
       ],
       "correctIndex": 0,
-      "explanation": "Una variable aleatoria es una aplicación medible del espacio muestral en el conjunto de los números reales R.",
+      "explanation": "Una variable aleatoria es una aplicación medible del espacio muestral en el conjunto de los números reales $\\mathbb{R}$.",
+      "difficulty": "facil",
       "source": "teoria",
       "year": "2026-2027"
     },
     {
       "id": "est-t2-09",
-      "tema": "Tema 2: Variable Aleatoria",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
       "question": "Las variables aleatorias continuas están definidas por:",
       "options": [
         "La función de densidad.",
@@ -134,13 +142,14 @@
         "La función de probabilidad."
       ],
       "correctIndex": 0,
-      "explanation": "Las variables continuas se caracterizan por su función de densidad f(x).",
+      "explanation": "Las variables continuas se caracterizan por su función de densidad $f(x)$.",
+      "difficulty": "facil",
       "source": "teoria",
       "year": "2026-2027"
     },
     {
       "id": "est-t2-10",
-      "tema": "Tema 2: Variable Aleatoria",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
       "question": "Dos variables aleatorias están idénticamente distribuidas si:",
       "options": [
         "Sus funciones de distribución son iguales en todos sus puntos.",
@@ -149,13 +158,30 @@
         "Ninguna de las demás es correcta."
       ],
       "correctIndex": 0,
-      "explanation": "Dos variables son idénticamente distribuidas cuando tienen la misma función de distribución F(x) para todo x real.",
+      "explanation": "Dos variables son idénticamente distribuidas cuando tienen la misma función de distribución $F(x)$ para todo $x$ real.",
+      "difficulty": "media",
+      "source": "teoria",
+      "year": "2026-2027"
+    },
+    {
+      "id": "est-t4-01",
+      "tema": "Tema 3: Variables aleatorias y distribuciones (Binomial, Poisson, Normal)",
+      "question": "Las variables aleatorias discretas toman siempre:",
+      "options": [
+        "Un conjunto no numerable de valores.",
+        "Ninguna de las demás respuestas es correcta.",
+        "Un conjunto de valores en un intervalo.",
+        "Un conjunto infinito de valores."
+      ],
+      "correctIndex": 1,
+      "explanation": "Las variables aleatorias discretas toman un conjunto finito o infinito numerable de valores.",
+      "difficulty": "media",
       "source": "teoria",
       "year": "2026-2027"
     },
     {
       "id": "est-t3-01",
-      "tema": "Tema 3: Estadística Descriptiva",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
       "question": "Un estadístico es:",
       "options": [
         "Un suceso.",
@@ -163,14 +189,15 @@
         "Una variable discreta.",
         "Una variable nominal."
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "Un estadístico es una función de los datos de la muestra; al depender de la muestra aleatoria, es en sí mismo una variable aleatoria.",
+      "difficulty": "facil",
       "source": "teoria",
       "year": "2026-2027"
     },
     {
       "id": "est-t3-02",
-      "tema": "Tema 3: Estadística Descriptiva",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
       "question": "Para una variable estadística de tipo número cualquiera:",
       "options": [
         "Es posible calcular cualquier tipo de medida.",
@@ -178,14 +205,15 @@
         "Hay que utilizar un determinado tipo de medida.",
         "Ninguna de las demás respuestas es correcta."
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "No todas las medidas son aplicables a cualquier variable numérica; depende de la escala de medida (ordinal, de intervalo, de razón).",
+      "difficulty": "media",
       "source": "teoria",
       "year": "2026-2027"
     },
     {
       "id": "est-t3-03",
-      "tema": "Tema 3: Estadística Descriptiva",
+      "tema": "Tema 1: Estadística descriptiva y regresión",
       "question": "La media, mediana y moda:",
       "options": [
         "Son medidas de centralización.",
@@ -195,54 +223,41 @@
       ],
       "correctIndex": 0,
       "explanation": "La media, la mediana y la moda son medidas de tendencia central o centralización que resumen el centro de una distribución.",
-      "source": "teoria",
-      "year": "2026-2027"
-    },
-    {
-      "id": "est-t4-01",
-      "tema": "Bloque 1, 2 y 3: Teoría, Variable Aleatoria",
-      "question": "Las variables aleatorias discretas toman siempre:",
-      "options": [
-        "Un conjunto no numerable de valores.",
-        "Ninguna de las demás respuestas es correcta.",
-        "Un conjunto de valores en un intervalo.",
-        "Un conjunto infinito de valores."
-      ],
-      "correctIndex": 0,
-      "explanation": "Las variables aleatorias discretas toman un conjunto finito o infinito numerable de valores.",
+      "difficulty": "facil",
       "source": "teoria",
       "year": "2026-2027"
     },
     {
       "id": "est-t5-01",
-      "tema": "Bloque 4: Inferencia Estadística",
-      "question": "Una muestra aleatoria simple (m.a.s.) de tamaño n extraída de una población X se caracteriza por:",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
+      "question": "Una muestra aleatoria simple (m.a.s.) de tamaño $n$ extraída de una población $X$ se caracteriza por:",
       "options": [
-        "Estar formada por variables aleatorias independientes e idénticamente distribuidas a X.",
+        "Estar formada por variables aleatorias independientes e idénticamente distribuidas a $X$.",
         "Estar formada por variables aleatorias dependientes con la misma media.",
-        "Tener siempre tamaño mayor que 30.",
+        "Tener siempre tamaño mayor que $30$.",
         "Coincidir exactamente con la distribución empírica de la población."
       ],
       "correctIndex": 0,
-      "explanation": "Una m.a.s. (X1, ..., Xn) está formada por variables aleatorias independientes e idénticamente distribuidas (i.i.d.) a la población X.",
+      "explanation": "Una m.a.s. $(X_1, \\dots, X_n)$ está formada por variables aleatorias independientes e idénticamente distribuidas (i.i.d.) a la población $X$.",
+      "difficulty": "facil",
       "source": "teoria",
       "year": "2026-2027"
     },
     {
       "id": "est-t5-40",
-      "tema": "Bloque 4: Inferencia Estadística",
+      "tema": "Tema 4: Estimación, intervalos de confianza y contrastes",
       "question": "El estadístico de contraste de bondad de ajuste o independencia de Pearson se define como:",
       "options": [
-        "χ^2 = Σ (Oi - Ei)^2 / Ei.",
-        "χ^2 = Σ (Oi - Ei) / Ei.",
-        "χ^2 = Σ (Oi + Ei)^2 / Oi.",
-        "χ^2 = Σ (Oi - Ei)^2 / n."
+        "$\\chi^2 = \\sum \\frac{(O_i - E_i)^2}{E_i}$.",
+        "$\\chi^2 = \\sum \\frac{O_i - E_i}{E_i}$.",
+        "$\\chi^2 = \\sum \\frac{(O_i + E_i)^2}{O_i}$.",
+        "$\\chi^2 = \\sum \\frac{(O_i - E_i)^2}{n}$."
       ],
       "correctIndex": 0,
-      "explanation": "El estadístico de Pearson suma los cuadrados de las diferencias entre frecuencias observadas y esperadas, ponderadas por las esperadas: Σ (Oi - Ei)^2 / Ei.",
+      "explanation": "El estadístico de Pearson suma los cuadrados de las diferencias entre frecuencias observadas y esperadas, ponderadas por las esperadas: $\\sum (O_i - E_i)^2 / E_i$.",
+      "difficulty": "media",
       "source": "teoria",
       "year": "2026-2027"
     }
-  ],
-  "author": "Roberto Espejo"
+  ]
 }

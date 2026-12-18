@@ -78,7 +78,7 @@
           "description": "Estadística descriptiva, probabilidad, variables aleatorias, distribuciones notables e inferencia estadística.",
           "accentColor": "violet",
           "testTrust": "current",
-          "testNote": "140 preguntas basadas en los formularios, boletines y tests de la asignatura del curso actual (temas 1–4). Opciones revisadas para que sean plausibles y de longitud similar, sin pistas por descarte.",
+          "testNote": "156 preguntas organizadas por tema: 140 basadas en formularios y boletines del curso actual (temas 1–4) + 16 preguntas de teoría del banco Roberto Espejo reubicadas en sus temas correspondientes (Temas 1, 3 y 4).",
           "temas": [
             "Tema 1: Estadística descriptiva y regresión",
             "Tema 2: Probabilidad y teorema de Bayes",
